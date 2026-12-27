@@ -1,0 +1,6632 @@
+{
+ "validate_std": {
+  "dataset_id": "karaone",
+  "n_subjects": 14,
+  "n_trials": 7652,
+  "n_channels": 69,
+  "sfreq": 500.0,
+  "trials_by_condition_label": {
+   "imagined|diy": 174,
+   "imagined|gnaw": 174,
+   "imagined|iy": 173,
+   "imagined|knew": 174,
+   "imagined|m": 174,
+   "imagined|n": 174,
+   "imagined|pat": 174,
+   "imagined|piy": 174,
+   "imagined|pot": 174,
+   "imagined|tiy": 174,
+   "imagined|uw": 174,
+   "overt|diy": 174,
+   "overt|gnaw": 174,
+   "overt|iy": 173,
+   "overt|knew": 174,
+   "overt|m": 174,
+   "overt|n": 174,
+   "overt|pat": 174,
+   "overt|piy": 174,
+   "overt|pot": 174,
+   "overt|tiy": 174,
+   "overt|uw": 174,
+   "perceived|diy": 174,
+   "perceived|gnaw": 174,
+   "perceived|iy": 173,
+   "perceived|knew": 174,
+   "perceived|m": 174,
+   "perceived|n": 174,
+   "perceived|pat": 174,
+   "perceived|piy": 174,
+   "perceived|pot": 174,
+   "perceived|tiy": 174,
+   "perceived|uw": 174,
+   "rest|": 1913
+  },
+  "bad_fraction": 0.03737584945112389,
+  "median_eeg_sd_uV": {
+   "X/MM05.npy": 14.67251968383789,
+   "X/MM08.npy": 6.939131259918213,
+   "X/MM09.npy": 8.836198806762695,
+   "X/MM10.npy": 10.048107147216797,
+   "X/MM11.npy": 7.335606098175049,
+   "X/MM12.npy": 9.410202026367188,
+   "X/MM14.npy": 13.257530212402344,
+   "X/MM15.npy": 11.89289665222168,
+   "X/MM16.npy": 13.718421936035156,
+   "X/MM18.npy": 8.313787460327148,
+   "X/MM19.npy": 10.447010040283203,
+   "X/MM20.npy": 9.663406372070312,
+   "X/MM21.npy": 5.531866073608398,
+   "X/P02.npy": 8.16023063659668
+  },
+  "label_repeat_rate_mean": 0.1714738901017062,
+  "label_repeat_expected_mean": 0.09091287478327861
+ },
+ "verification": {
+  "erp": {
+   "channels": [
+    "FCZ",
+    "CZ",
+    "FC1",
+    "FC2",
+    "C1",
+    "C2"
+   ],
+   "filter": "1-30 Hz zero-phase (verification only)",
+   "baseline_s": [
+    -0.2,
+    0.0
+   ],
+   "n_subjects": 14,
+   "windows_s": {
+    "N1": [
+     0.08,
+     0.16
+    ],
+    "P2": [
+     0.16,
+     0.28
+    ]
+   },
+   "grand_avg_min_latency_s": 0.10599999999999998,
+   "grand_avg_min_uV": -2.176960199980068,
+   "grand_avg_max_latency_s": 0.19599999999999995,
+   "grand_avg_max_uV": 4.743391860506408,
+   "N1_perceived_uV": -0.7066389765097548,
+   "N1_vs_0": {
+    "t": -1.7972925729241336,
+    "p": 0.09554619971879574
+   },
+   "P2_perceived_uV": 3.1875254191070312,
+   "P2_vs_0": {
+    "t": 5.6197890189262365,
+    "p": 8.342526087265834e-05
+   },
+   "P2_minus_N1": {
+    "perceived": 3.894164395616785,
+    "imagined_onset": 0.5114798135980857,
+    "overt_onset": 1.1815629774265655
+   },
+   "P2_minus_N1_perceived_vs_imagined": {
+    "t": 5.37037943472034,
+    "p": 0.00012745259631834365
+   },
+   "P2_minus_N1_perceived_vs_overt": {
+    "t": 6.09699301908601,
+    "p": 3.7987877494597506e-05
+   },
+   "subjects_perceived_gt_imagined": 13,
+   "gfp_post_over_pre": {
+    "perceived": 5.981455098092402,
+    "imagined": 3.0925180490103608
+   },
+   "gfp_perceived_vs_imagined": {
+    "t": 8.045468295091815,
+    "p": 2.1015143937070893e-06
+   },
+   "grand_avg_fc_perceived_uV_every_20ms": {
+    "-0.200": 0.14181622980784725,
+    "-0.180": 0.08847073651794805,
+    "-0.160": 0.01222190378748023,
+    "-0.140": 0.03278040072146369,
+    "-0.120": 0.17938652642270322,
+    "-0.100": 0.07132704324779605,
+    "-0.080": 0.03196889366544211,
+    "-0.060": -0.0661084499381457,
+    "-0.040": -0.1651632294759931,
+    "-0.020": -0.18240251279494193,
+    "0.000": -0.16744108930470433,
+    "0.020": -0.04705449937115288,
+    "0.040": -0.1726487388296071,
+    "0.060": -0.7474463639416283,
+    "0.080": -1.4511239627185604,
+    "0.100": -2.0913431932385245,
+    "0.120": -1.5082598502907325,
+    "0.140": 0.5225128503617413,
+    "0.160": 2.664526452523847,
+    "0.180": 4.290149679323863,
+    "0.200": 4.714726205697956,
+    "0.220": 3.9705466491163546,
+    "0.240": 2.9292376750019677,
+    "0.260": 1.6273562941685793,
+    "0.280": 0.3084852573372377,
+    "0.300": -0.4289430397222291,
+    "0.320": -0.4633307568513558,
+    "0.340": -0.2762392314910906,
+    "0.360": -0.4639868199479342,
+    "0.380": -0.7098615713943806,
+    "0.400": -0.9302049254719996,
+    "0.420": -0.6953525778806454,
+    "0.440": -0.40151383649728334,
+    "0.460": -0.24647035458613864,
+    "0.480": -0.16447396213484128
+   },
+   "grand_avg_fc_imagined_uV_every_20ms": {
+    "-0.200": 0.07388067694666653,
+    "-0.180": 0.055740480793255096,
+    "-0.160": -0.02864507278290211,
+    "-0.140": -0.14247343274211316,
+    "-0.120": 0.002632584315502209,
+    "-0.100": -0.008412974957565737,
+    "-0.080": -0.08229219767384342,
+    "-0.060": 0.10929255190918528,
+    "-0.040": 0.038350954205154664,
+    "-0.020": 0.010969168720664989,
+    "0.000": -0.05600081770085039,
+    "0.020": -0.020103598819387503,
+    "0.040": 0.20098922746356634,
+    "0.060": 0.27478603968120247,
+    "0.080": 0.17173799671978937,
+    "0.100": -0.155889146699059,
+    "0.120": -0.1971111492852676,
+    "0.140": 0.026243238965322064,
+    "0.160": 0.27997851178689365,
+    "0.180": 0.7232897786738494,
+    "0.200": 0.9779629707267841,
+    "0.220": 0.9589379324215181,
+    "0.240": 0.4350216059675382,
+    "0.260": -0.13627448271617762,
+    "0.280": -0.580344781300076,
+    "0.300": -0.5976956463035624,
+    "0.320": -0.4545418750659399,
+    "0.340": -0.3285786582010161,
+    "0.360": -0.39490187084376555,
+    "0.380": -0.6517011898193161,
+    "0.400": -0.5994422247122303,
+    "0.420": -0.48504725947694605,
+    "0.440": -0.29833440846247566,
+    "0.460": -0.06391456142010195,
+    "0.480": 0.037770734889663087
+   },
+   "grand_avg_fc_rest_uV_every_20ms": {
+    "-0.200": 0.09438256936857269,
+    "-0.180": 0.08962065137424743,
+    "-0.160": -0.052579863718575384,
+    "-0.140": -0.024700954203645837,
+    "-0.120": 0.06364953324941972,
+    "-0.100": -0.019355072934805078,
+    "-0.080": -0.13331808593677508,
+    "-0.060": -0.08786637011358474,
+    "-0.040": 0.08082278509999066,
+    "-0.020": 0.0311571047816289,
+    "0.000": -0.04106170096821582,
+    "0.020": -0.23916308687642354,
+    "0.040": -0.0853618324767179,
+    "0.060": 0.24166289289459658,
+    "0.080": 0.18807072966807153,
+    "0.100": 0.07147470261771202,
+    "0.120": 0.5640834129369307,
+    "0.140": 0.9914000920830681,
+    "0.160": 1.4150948180705942,
+    "0.180": 1.6948534127507748,
+    "0.200": 1.7518225220734185,
+    "0.220": 1.5687378171669644,
+    "0.240": 0.9975132695419769,
+    "0.260": 0.47399603314636446,
+    "0.280": 0.4275265611116254,
+    "0.300": 0.14606591546856704,
+    "0.320": -0.04774193747048167,
+    "0.340": 0.08884557788457752,
+    "0.360": -0.05647727506305662,
+    "0.380": -0.20273600408503642,
+    "0.400": -0.3562036013820254,
+    "0.420": -0.3103277828667314,
+    "0.440": -0.22278516854836566,
+    "0.460": -0.13812340593683053,
+    "0.480": -0.014885163473562005
+   },
+   "grand_avg_occipital_perceived_uV_every_20ms": {
+    "-0.200": -0.1547533428032654,
+    "-0.180": -0.15319338205670616,
+    "-0.160": -0.014701922839674222,
+    "-0.140": -0.16086048535202238,
+    "-0.120": -0.24728752358299957,
+    "-0.100": -0.2573579381952231,
+    "-0.080": -0.060588447468044114,
+    "-0.060": 0.06123351353624352,
+    "-0.040": 0.29948600592358077,
+    "-0.020": 0.42025418875173853,
+    "0.000": 0.40856645459330293,
+    "0.020": 0.04920966062017532,
+    "0.040": 0.10253530087302708,
+    "0.060": 0.8520772063243545,
+    "0.080": 2.1539026246226234,
+    "0.100": 1.8319912650474417,
+    "0.120": 1.0774765771468955,
+    "0.140": 0.3548550908848362,
+    "0.160": -0.6977102012936802,
+    "0.180": -2.264366754725822,
+    "0.200": -2.4295570935928503,
+    "0.220": -1.369106112190787,
+    "0.240": -0.11255789206689906,
+    "0.260": 0.9648016769420668,
+    "0.280": 1.790441328168619,
+    "0.300": 2.1426286998373434,
+    "0.320": 1.852374905535404,
+    "0.340": 1.2896490015517323,
+    "0.360": 1.2289466826351294,
+    "0.380": 1.533409861646486,
+    "0.400": 1.9417111930719912,
+    "0.420": 1.8158731259050775,
+    "0.440": 1.2113395875361395,
+    "0.460": 0.6179570361260927,
+    "0.480": 0.16990837478993445
+   },
+   "subjects_skipped": [],
+   "bad_channels_excluded": true
+  },
+  "hf_power": {
+   "all_30_45": {
+    "subjects_skipped": [],
+    "window_s": [
+     0.0,
+     2.0
+    ],
+    "temporal_channels": [
+     "T7",
+     "T8",
+     "FT7",
+     "FT8",
+     "TP7",
+     "TP8"
+    ],
+    "mean_log10_ratio_overt_minus_imagined": 0.2606363809701123,
+    "ratio": 1.8223692596569037,
+    "n_subjects_overt_gt_imagined": 13,
+    "n_subjects": 14,
+    "t": 5.979352787400972,
+    "p": 4.5981998652424914e-05,
+    "wilcoxon_p": 0.000244140625,
+    "aux_log10_ratio": {
+     "VEO": 0.2258720812768523,
+     "HEO": 0.22002969370877823,
+     "EKG": 0.20851616981523238
+    },
+    "top5_channels": [
+     [
+      0.36873810675680746,
+      "CB1"
+     ],
+     [
+      0.358945290124386,
+      "P7"
+     ],
+     [
+      0.35591243214561524,
+      "O1"
+     ],
+     [
+      0.35487998195692033,
+      "PO7"
+     ],
+     [
+      0.3354554171507419,
+      "PO8"
+     ]
+    ]
+   },
+   "all_70_150_no_line": {
+    "subjects_skipped": [],
+    "window_s": [
+     0.0,
+     2.0
+    ],
+    "temporal_channels": [
+     "T7",
+     "T8",
+     "FT7",
+     "FT8",
+     "TP7",
+     "TP8"
+    ],
+    "mean_log10_ratio_overt_minus_imagined": 0.3791897543352653,
+    "ratio": 2.3943616855777248,
+    "n_subjects_overt_gt_imagined": 13,
+    "n_subjects": 14,
+    "t": 5.842252338530087,
+    "p": 5.7584836068141405e-05,
+    "wilcoxon_p": 0.000244140625,
+    "aux_log10_ratio": {
+     "VEO": 0.30255448188407763,
+     "HEO": 0.2964464037018758,
+     "EKG": 0.5465639102239769
+    },
+    "top5_channels": [
+     [
+      0.6007198944955309,
+      "PO7"
+     ],
+     [
+      0.5611531500775898,
+      "P7"
+     ],
+     [
+      0.5350567349168897,
+      "P5"
+     ],
+     [
+      0.5173579475802276,
+      "PO5"
+     ],
+     [
+      0.5112340253868415,
+      "O1"
+     ]
+    ]
+   },
+   "good_30_45": {
+    "subjects_skipped": [],
+    "window_s": [
+     0.0,
+     2.0
+    ],
+    "temporal_channels": [
+     "T7",
+     "T8",
+     "FT7",
+     "FT8",
+     "TP7",
+     "TP8"
+    ],
+    "mean_log10_ratio_overt_minus_imagined": 0.24525308941015447,
+    "ratio": 1.7589483599148992,
+    "n_subjects_overt_gt_imagined": 13,
+    "n_subjects": 14,
+    "t": 5.665499899206242,
+    "p": 7.726327405419993e-05,
+    "wilcoxon_p": 0.000244140625,
+    "aux_log10_ratio": {
+     "VEO": 0.21576718646092963,
+     "HEO": 0.2116697294300285,
+     "EKG": 0.19688866672321673
+    },
+    "top5_channels": [
+     [
+      0.3618105975634745,
+      "CB1"
+     ],
+     [
+      0.3485538339431428,
+      "P7"
+     ],
+     [
+      0.3471257631764678,
+      "O1"
+     ],
+     [
+      0.3466034696508528,
+      "PO7"
+     ],
+     [
+      0.3253988075209931,
+      "PO8"
+     ]
+    ]
+   },
+   "good_70_150_no_line": {
+    "subjects_skipped": [],
+    "window_s": [
+     0.0,
+     2.0
+    ],
+    "temporal_channels": [
+     "T7",
+     "T8",
+     "FT7",
+     "FT8",
+     "TP7",
+     "TP8"
+    ],
+    "mean_log10_ratio_overt_minus_imagined": 0.3644051132202642,
+    "ratio": 2.3142225081382732,
+    "n_subjects_overt_gt_imagined": 13,
+    "n_subjects": 14,
+    "t": 5.717822872562644,
+    "p": 7.079192689090018e-05,
+    "wilcoxon_p": 0.000244140625,
+    "aux_log10_ratio": {
+     "VEO": 0.29040828609905606,
+     "HEO": 0.2860658812183962,
+     "EKG": 0.5399579275829748
+    },
+    "top5_channels": [
+     [
+      0.5942766115929963,
+      "PO7"
+     ],
+     [
+      0.5514856939859553,
+      "P7"
+     ],
+     [
+      0.5213271138824175,
+      "P5"
+     ],
+     [
+      0.5080543539987677,
+      "PO5"
+     ],
+     [
+      0.5025431724159299,
+      "O1"
+     ]
+    ]
+   }
+  },
+  "label_order": {
+   "imagined_repeat_rate_mean": 0.17147389010170616,
+   "expected_iid_mean_overall": 0.09091287478327859,
+   "expected_within_block_note": "within the phonemic block expected 1/7, within the word block 1/4",
+   "blocking": [
+    {
+     "subject": "MM05",
+     "n": 165,
+     "first_word": 105,
+     "n_words": 60,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.10576923076923077,
+     "repeat_rate_word_block": 0.2542372881355932
+    },
+    {
+     "subject": "MM08",
+     "n": 131,
+     "first_word": 83,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.0975609756097561,
+     "repeat_rate_word_block": 0.2553191489361702
+    },
+    {
+     "subject": "MM09",
+     "n": 132,
+     "first_word": 84,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.1927710843373494,
+     "repeat_rate_word_block": 0.3404255319148936
+    },
+    {
+     "subject": "MM10",
+     "n": 132,
+     "first_word": 84,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.10843373493975904,
+     "repeat_rate_word_block": 0.2765957446808511
+    },
+    {
+     "subject": "MM11",
+     "n": 132,
+     "first_word": 84,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.12048192771084337,
+     "repeat_rate_word_block": 0.2978723404255319
+    },
+    {
+     "subject": "MM12",
+     "n": 132,
+     "first_word": 84,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.07228915662650602,
+     "repeat_rate_word_block": 0.2978723404255319
+    },
+    {
+     "subject": "MM14",
+     "n": 132,
+     "first_word": 84,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.14457831325301204,
+     "repeat_rate_word_block": 0.2553191489361702
+    },
+    {
+     "subject": "MM15",
+     "n": 132,
+     "first_word": 84,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.1686746987951807,
+     "repeat_rate_word_block": 0.1702127659574468
+    },
+    {
+     "subject": "MM16",
+     "n": 132,
+     "first_word": 84,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.1566265060240964,
+     "repeat_rate_word_block": 0.10638297872340426
+    },
+    {
+     "subject": "MM18",
+     "n": 132,
+     "first_word": 84,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.10843373493975904,
+     "repeat_rate_word_block": 0.2127659574468085
+    },
+    {
+     "subject": "MM19",
+     "n": 132,
+     "first_word": 84,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.12048192771084337,
+     "repeat_rate_word_block": 0.23404255319148937
+    },
+    {
+     "subject": "MM20",
+     "n": 132,
+     "first_word": 84,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.12048192771084337,
+     "repeat_rate_word_block": 0.425531914893617
+    },
+    {
+     "subject": "MM21",
+     "n": 132,
+     "first_word": 84,
+     "n_words": 48,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.0963855421686747,
+     "repeat_rate_word_block": 0.1702127659574468
+    },
+    {
+     "subject": "P02",
+     "n": 165,
+     "first_word": 105,
+     "n_words": 60,
+     "strictly_blocked": true,
+     "repeat_rate_phonemic_block": 0.18269230769230768,
+     "repeat_rate_word_block": 0.22033898305084745
+    }
+   ],
+   "all_strictly_blocked": true,
+   "repeat_rate_phonemic_block_mean": 0.12826150487772586,
+   "repeat_rate_word_block_mean": 0.2512235330482716
+  },
+  "timing": {
+   "photodiode_onset_fraction_by_condition": {
+    "imagined": 1.0,
+    "overt": 1.0,
+    "perceived": 0.9994772608468374,
+    "rest": 0.9796131730266597
+   },
+   "shift_vs_epoch_inds_ms_median_by_condition": {
+    "imagined": -10.0,
+    "overt": -86.0,
+    "perceived": 2.0,
+    "rest": -2.0
+   },
+   "photodiode_rise_10_90_ms_median_by_condition": {
+    "imagined": 64.0,
+    "overt": 56.0,
+    "perceived": 55.0,
+    "rest": 65.0
+   },
+   "speaking_inds_consistent_fraction_by_subject": {
+    "MM05": 1.0,
+    "MM08": 1.0,
+    "MM09": 1.0,
+    "MM10": 1.0,
+    "MM11": 1.0,
+    "MM12": 1.0,
+    "MM14": 1.0,
+    "MM15": 0.826,
+    "MM16": 0.098,
+    "MM18": 1.0,
+    "MM19": 1.0,
+    "MM20": 0.697,
+    "MM21": 1.0,
+    "P02": 1.0
+   },
+   "stage_dur_s_median": {
+    "imagined": 5.007,
+    "overt": 2.377,
+    "perceived": 2.013,
+    "rest": 5.002
+   }
+  },
+  "signal_quality_imagined_good_rows": {
+   "MM05": {
+    "median_sd_1_40Hz_uV": 7.36,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 64
+   },
+   "MM08": {
+    "median_sd_1_40Hz_uV": 5.12,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 63
+   },
+   "MM09": {
+    "median_sd_1_40Hz_uV": 5.38,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 63
+   },
+   "MM10": {
+    "median_sd_1_40Hz_uV": 5.43,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 64
+   },
+   "MM11": {
+    "median_sd_1_40Hz_uV": 4.36,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 64
+   },
+   "MM12": {
+    "median_sd_1_40Hz_uV": 5.5,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 62
+   },
+   "MM14": {
+    "median_sd_1_40Hz_uV": 4.9,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 63
+   },
+   "MM15": {
+    "median_sd_1_40Hz_uV": 5.7,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 63
+   },
+   "MM16": {
+    "median_sd_1_40Hz_uV": 6.17,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 64
+   },
+   "MM18": {
+    "median_sd_1_40Hz_uV": 5.86,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 64
+   },
+   "MM19": {
+    "median_sd_1_40Hz_uV": 5.38,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 64
+   },
+   "MM20": {
+    "median_sd_1_40Hz_uV": 5.67,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 63
+   },
+   "MM21": {
+    "median_sd_1_40Hz_uV": 4.24,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 64
+   },
+   "P02": {
+    "median_sd_1_40Hz_uV": 4.42,
+    "common_mode_fraction_1_40Hz": 0.0,
+    "n_good_eeg_channels": 62
+   }
+  },
+  "bad_fraction_by_condition": {
+   "imagined": 0.0146,
+   "overt": 0.0392,
+   "perceived": 0.0162,
+   "rest": 0.0795
+  },
+  "bad_reason_counts": {
+   "": 7366,
+   "artifact": 245,
+   "timing": 30,
+   "timing,artifact": 11
+  },
+  "bad_fraction_by_subject": {
+   "MM05": 0.0894,
+   "MM08": 0.0267,
+   "MM09": 0.0303,
+   "MM10": 0.161,
+   "MM11": 0.0246,
+   "MM12": 0.0057,
+   "MM14": 0.0114,
+   "MM15": 0.0303,
+   "MM16": 0.0265,
+   "MM18": 0.0303,
+   "MM19": 0.0189,
+   "MM20": 0.0492,
+   "MM21": 0.0076,
+   "P02": 0.0061
+  },
+  "per_subject_erp_P2_minus_N1": {
+   "MM05": [
+    0.7208297276512379,
+    -0.1886412212588523
+   ],
+   "MM08": [
+    6.391462892231591,
+    1.4490602085196258
+   ],
+   "MM09": [
+    2.199348009742492,
+    -0.09466471495842113
+   ],
+   "MM10": [
+    7.926128983475381,
+    0.846666887462612
+   ],
+   "MM11": [
+    4.23996124637023,
+    0.7431352920144577
+   ],
+   "MM12": [
+    2.761614197675298,
+    0.7451979349914746
+   ],
+   "MM14": [
+    4.53315387044328,
+    0.9288030034948491
+   ],
+   "MM15": [
+    0.5810566781731931,
+    -0.32934151412494594
+   ],
+   "MM16": [
+    3.4980557565491557,
+    0.4895994534661774
+   ],
+   "MM18": [
+    2.9987537968526996,
+    -0.15203335928259912
+   ],
+   "MM19": [
+    8.145170146327859,
+    2.1755854144496536
+   ],
+   "MM20": [
+    9.05714773860916,
+    1.2028301999780693
+   ],
+   "MM21": [
+    2.1706885835121357,
+    -0.13483578647865838
+   ],
+   "P02": [
+    -0.705070088978714,
+    -0.5206444079002421
+   ]
+  }
+ },
+ "qc_per_subject": [
+  {
+   "subject": "MM05",
+   "cnt": "Acquisition 232 Data.cnt",
+   "n_samples_1k": 2477400,
+   "duration_s": 2477.4,
+   "meas_date": "2014-09-07 13:23:00+00:00",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 165,
+   "n_labels": 165,
+   "n_speaking_inds": 330,
+   "hint_file_matches_labels": true,
+   "p_file_len": 165,
+   "p_file_vs_labels_ops": [],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "164",
+   "first_word_trial": 105,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/uw/": 15,
+    "/tiy/": 15,
+    "/iy/": 15,
+    "/m/": 15,
+    "/n/": 15,
+    "/piy/": 15,
+    "/diy/": 15,
+    "gnaw": 15,
+    "pat": 15,
+    "knew": 15,
+    "pot": 15
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": 0.1331602475708188,
+   "heo_f7f8_corr": -0.41348033685576985,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": 794.5876806601882,
+      "think": 831.6818668507038,
+      "stimulus": 822.4502820521593
+     },
+     "within_sd": 29.257033190749834,
+     "separation": 0.5389301051055403
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 17920.352410934862,
+      "think": 17913.134990092367,
+      "stimulus": 17957.782291118056
+     },
+     "within_sd": 152.4722189389593,
+     "separation": 0.12834388654803205
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": 1015.3064808435736,
+      "think": 1090.166241209954,
+      "stimulus": 1080.9346564114094
+     },
+     "within_sd": 198.41094769328214,
+     "separation": 0.16797009096192728,
+     "rr_cv": 1.6079265427408926,
+     "hr_bpm": 111.73184357541899
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 14794.36995115131,
+      "think": 21092.660641707476,
+      "stimulus": 13955.134969465433
+     },
+     "within_sd": 156.94775276246585,
+     "separation": 20.29549223760049
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 1.0,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9757575757575757,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     -13.0,
+     -17.0,
+     -8.200000000000017
+    ],
+    "perceived": [
+     5.0,
+     5.0,
+     6.0
+    ],
+    "imagined": [
+     -47.0,
+     -52.0,
+     -42.0
+    ],
+    "overt": [
+     -68.0,
+     -71.0,
+     -65.0
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 79.0,
+    "perceived": 65.0,
+    "imagined": 72.0,
+    "overt": 59.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.967,
+     4.983,
+     5.002,
+     5.003,
+     5.019
+    ],
+    "perceived": [
+     1.996,
+     1.997,
+     2.013,
+     2.03,
+     2.047
+    ],
+    "imagined": [
+     4.972,
+     4.988,
+     5.005,
+     5.022,
+     5.039
+    ],
+    "overt": [
+     1.744,
+     1.914,
+     2.278,
+     3.01,
+     28.824
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.014,
+    "word": 2.013
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121,
+    161
+   ],
+   "avg_ref_residual_ratio_before": 1.0747415344810146e-05,
+   "bad_channels_pass1": [],
+   "bad_channels": [],
+   "car_channels_excluded": [],
+   "car_n_channels": 64,
+   "common_mode_removed_sd_uV": [
+    0.0
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 48.63,
+    "FPZ": 50.35,
+    "FP2": 54.74,
+    "AF3": 29.84,
+    "AF4": 28.68,
+    "F7": 19.63,
+    "F5": 16.68,
+    "F3": 19.24,
+    "F1": 13.97,
+    "FZ": 13.63,
+    "F2": 13.41,
+    "F4": 14.65,
+    "F6": 15.88,
+    "F8": 25.31,
+    "FT7": 12.61,
+    "FC5": 10.67,
+    "FC3": 7.57,
+    "FC1": 6.92,
+    "FCZ": 9.53,
+    "FC2": 7.49,
+    "FC4": 10.96,
+    "FC6": 10.44,
+    "FT8": 10.64,
+    "T7": 12.0,
+    "C5": 11.68,
+    "C3": 7.89,
+    "C1": 5.65,
+    "CZ": 6.11,
+    "C2": 7.95,
+    "C4": 6.69,
+    "C6": 9.41,
+    "T8": 11.86,
+    "M1": 8.59,
+    "TP7": 12.13,
+    "CP5": 10.59,
+    "CP3": 8.3,
+    "CP1": 7.18,
+    "CPZ": 7.35,
+    "CP2": 9.25,
+    "CP4": 9.23,
+    "CP6": 10.14,
+    "TP8": 16.05,
+    "M2": 8.6,
+    "P7": 12.42,
+    "P5": 11.2,
+    "P3": 9.62,
+    "P1": 12.45,
+    "PZ": 13.04,
+    "P2": 12.82,
+    "P4": 12.76,
+    "P6": 12.97,
+    "P8": 14.78,
+    "PO7": 15.28,
+    "PO5": 12.55,
+    "PO3": 12.9,
+    "POZ": 12.38,
+    "PO4": 13.32,
+    "PO6": 13.35,
+    "PO8": 15.85,
+    "CB1": 15.85,
+    "O1": 15.28,
+    "OZ": 13.8,
+    "O2": 15.04,
+    "CB2": 15.04
+   },
+   "chan_sd_uV": {
+    "FP1": 48.63,
+    "FPZ": 50.35,
+    "FP2": 54.74,
+    "AF3": 29.84,
+    "AF4": 28.68,
+    "F7": 19.63,
+    "F5": 16.68,
+    "F3": 19.24,
+    "F1": 13.97,
+    "FZ": 13.63,
+    "F2": 13.41,
+    "F4": 14.65,
+    "F6": 15.88,
+    "F8": 25.31,
+    "FT7": 12.61,
+    "FC5": 10.67,
+    "FC3": 7.57,
+    "FC1": 6.92,
+    "FCZ": 9.53,
+    "FC2": 7.49,
+    "FC4": 10.96,
+    "FC6": 10.44,
+    "FT8": 10.64,
+    "T7": 12.0,
+    "C5": 11.68,
+    "C3": 7.89,
+    "C1": 5.65,
+    "CZ": 6.11,
+    "C2": 7.95,
+    "C4": 6.69,
+    "C6": 9.41,
+    "T8": 11.86,
+    "M1": 8.59,
+    "TP7": 12.13,
+    "CP5": 10.59,
+    "CP3": 8.3,
+    "CP1": 7.18,
+    "CPZ": 7.35,
+    "CP2": 9.25,
+    "CP4": 9.23,
+    "CP6": 10.14,
+    "TP8": 16.05,
+    "M2": 8.6,
+    "P7": 12.42,
+    "P5": 11.2,
+    "P3": 9.62,
+    "P1": 12.45,
+    "PZ": 13.04,
+    "P2": 12.82,
+    "P4": 12.76,
+    "P6": 12.97,
+    "P8": 14.78,
+    "PO7": 15.28,
+    "PO5": 12.55,
+    "PO3": 12.9,
+    "POZ": 12.38,
+    "PO4": 13.32,
+    "PO6": 13.35,
+    "PO8": 15.85,
+    "CB1": 15.85,
+    "O1": 15.28,
+    "OZ": 13.8,
+    "O2": 15.04,
+    "CB2": 15.04
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     0.044,
+     "T8"
+    ],
+    [
+     0.035,
+     "T7"
+    ],
+    [
+     0.027,
+     "F8"
+    ],
+    [
+     0.026,
+     "FC6"
+    ],
+    [
+     0.024,
+     "FT7"
+    ]
+   ],
+   "bad_fraction": 0.0893939393939394,
+   "bad_timing_fraction": 0.006060606060606061,
+   "bad_artifact_fraction": 0.08333333333333333,
+   "bad_by_condition": {
+    "imagined": 0.0303,
+    "overt": 0.0485,
+    "perceived": 0.0182,
+    "rest": 0.2606
+   },
+   "extra_files": {
+    "MM05.txt": "/uw/ ooh\n/tiy/ tee\n/tiy/ tee\n/uw/ ooh\n/iy/ ee\n/m/ mmm\n/n/ nnn\n/iy/ ee\n/n/ nnn\n/piy/ pea\n/uw/ ooh\n/tiy/ tee\n/iy/ ee\n/diy/ dee\n/n/ nnn\n/iy/ ee\n/tiy/ tee\n/piy/ pea\n/tiy/ tee\n/n/ nnn\n/m/ mmm\n/m/ mmm\n/diy/ dee\n/uw/ ooh\n/piy/ pea\n/tiy/ tee\n/m/ mmm\n/n/ nnn\n/tiy/ tee\n/n/ nnn\n/piy/ pea\n/uw/ ooh\n/uw/ ooh\n/iy/ ee\n/m/ mmm\n/tiy/ tee\n/tiy/ tee\n/n/ nnn\n/diy/ dee\n/piy/ pea\n/iy/ ee\n/diy/ dee\n/uw/ ooh\n/diy/ dee\n/m/ mmm\n/uw/ ooh\n/uw/ ooh\n/piy/ pea\n/piy/ pea\n/piy/ pea\n/n/ nnn\n/n/ nnn\n/diy/ dee\n/piy/ pea\n/tiy/ tee\n/uw/ ooh\n/tiy/ tee\n/diy/ dee\n/iy/ ee\n/n/ nnn\n/m/ mmm\n/diy/ dee\n/m/ mmm\n/uw/ ooh\n/m/ mmm\n/piy/ pea\n/uw/ ooh\n/piy/ pea\n/m/ mmm\n/n/ nnn\n/tiy/ tee\n/iy/ ee\n/uw/ ooh\n/n/ nnn\n/iy/ ee\n/uw/ ooh\n/piy/ pea\n/tiy/ tee\n/n/ nnn\n/m/ mmm\n/diy/ dee\n/iy/ ee\n/diy/ dee\n/n/ nnn\n/tiy/ tee\n/n/ nnn\n/iy/ ee\n/iy/ ee\n/uw/ ooh\n/diy/ dee\n/m/ mmm\n/piy/ pea\n/iy/ ee\n/diy/ dee\n/diy/ dee\n/piy/ pea\n/m/ mmm\n/tiy/ tee\n/iy/ ee\n/piy/ pea\n/iy/ ee\n/m/ mmm\n/diy/ dee\n/diy/ dee\n/m/ mmm\ngnaw\ngnaw\ngnaw\npat\nknew\npat\npat\npot\npot\ngnaw\nknew\ngnaw\npot\nknew\npat\ngnaw\npot\ngnaw\nknew\npat\nknew\npat\ngnaw\nknew\npot\npot\nknew\nknew\ngnaw\ngnaw\npat\nknew\ngnaw\npat\npat\ngnaw\npot\npat\nknew\npot\nknew\npat\npot\nknew\nknew\npot\npot\npat\npot\npot\ngnaw\npot\npot\nknew\ngnaw\ngnaw\npat\npat\npat\nknew\n",
+    "MM05_p.txt": "/uw/\n/tiy/\n/tiy/\n/uw/\n/iy/\n/m/\n/n/\n/iy/\n/n/\n/piy/\n/uw/\n/tiy/\n/iy/\n/diy/\n/n/\n/iy/\n/tiy/\n/piy/\n/tiy/\n/n/\n/m/\n/m/\n/diy/\n/uw/\n/piy/\n/tiy/\n/m/\n/n/\n/tiy/\n/n/\n/piy/\n/uw/\n/uw/\n/iy/\n/m/\n/tiy/\n/tiy/\n/n/\n/diy/\n/piy/\n/iy/\n/diy/\n/uw/\n/diy/\n/m/\n/uw/\n/uw/\n/piy/\n/piy/\n/piy/\n/n/\n/n/\n/diy/\n/piy/\n/tiy/\n/uw/\n/tiy/\n/diy/\n/iy/\n/n/\n/m/\n/diy/\n/m/\n/uw/\n/m/\n/piy/\n/uw/\n/piy/\n/m/\n/n/\n/tiy/\n/iy/\n/uw/\n/n/\n/iy/\n/uw/\n/piy/\n/tiy/\n/n/\n/m/\n/diy/\n/iy/\n/diy/\n/n/\n/tiy/\n/n/\n/iy/\n/iy/\n/uw/\n/diy/\n/m/\n/piy/\n/iy/\n/diy/\n/diy/\n/piy/\n/m/\n/tiy/\n/iy/\n/piy/\n/iy/\n/m/\n/diy/\n/diy/\n/m/\ngnaw\ngnaw\ngnaw\npat\nknew\npat\npat\npot\npot\ngnaw\nknew\ngnaw\npot\nknew\npat\ngnaw\npot\ngnaw\nknew\npat\nknew\npat\ngnaw\nknew\npot\npot\nknew\nknew\ngnaw\ngnaw\npat\nknew\ngnaw\npat\npat\ngnaw\npot\npat\nknew\npot\nknew\npat\npot\nknew\nknew\npot\npot\npat\npot\npot\ngnaw\npot\npot\nknew\ngnaw\ngnaw\npat\npat\npat\nknew\n",
+    "MM05_ind.txt": "164\n"
+   }
+  },
+  {
+   "subject": "MM08",
+   "cnt": "Acquisition 261 Data.cnt",
+   "n_samples_1k": 2332000,
+   "duration_s": 2332.0,
+   "meas_date": "None",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 131,
+   "n_labels": 131,
+   "n_speaking_inds": 262,
+   "hint_file_matches_labels": false,
+   "p_file_len": 137,
+   "p_file_vs_labels_ops": [
+    [
+     "delete",
+     19,
+     20,
+     19,
+     19
+    ],
+    [
+     "delete",
+     26,
+     27,
+     25,
+     25
+    ],
+    [
+     "delete",
+     37,
+     39,
+     35,
+     35
+    ],
+    [
+     "delete",
+     54,
+     55,
+     50,
+     50
+    ],
+    [
+     "delete",
+     126,
+     127,
+     121,
+     121
+    ]
+   ],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 83,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/n/": 12,
+    "/m/": 12,
+    "/piy/": 12,
+    "/uw/": 12,
+    "/diy/": 12,
+    "/tiy/": 12,
+    "knew": 12,
+    "gnaw": 12,
+    "pot": 12,
+    "pat": 12,
+    "/iy/": 11
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": 0.10219358849010336,
+   "heo_f7f8_corr": 0.6378109919749091,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": -1138.3383291587234,
+      "think": -1183.6570181697607,
+      "stimulus": -1133.8064602576196
+     },
+     "within_sd": 18.780969101681055,
+     "separation": 1.1984352436549706
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 8581.177687738089,
+      "think": 8708.90925195068,
+      "stimulus": 8700.936519624665
+     },
+     "within_sd": 63.18089819974313,
+     "separation": 0.9247222206100004
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": -267.7159591577947,
+      "think": -318.4057520516217,
+      "stimulus": -329.4836538098752
+     },
+     "within_sd": 178.22788170066977,
+     "separation": 0.15087164397458622,
+     "rr_cv": 1.0990473529254416,
+     "hr_bpm": 92.02453987730061
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": -13737.605262212455,
+      "think": -20051.505723427978,
+      "stimulus": -12971.21587693691
+     },
+     "within_sd": 164.91209965543044,
+     "separation": 19.237562509663302
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": -1,
+    "perceived": 1,
+    "imagined": -1,
+    "overt": 1
+   },
+   "photodiode_polarity": "inverted",
+   "speaking_inds_consistent_fraction": 1.0,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9847328244274809,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     -1.0,
+     -10.5,
+     8.0
+    ],
+    "perceived": [
+     -5.0,
+     -9.0,
+     4.0
+    ],
+    "imagined": [
+     -3.0,
+     -16.0,
+     5.0
+    ],
+    "overt": [
+     -121.0,
+     -142.0,
+     -72.0
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 65.0,
+    "perceived": 54.0,
+    "imagined": 63.0,
+    "overt": 55.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.97,
+     4.97,
+     5.003,
+     5.004,
+     5.021
+    ],
+    "perceived": [
+     1.995,
+     1.996,
+     2.013,
+     2.029,
+     2.046
+    ],
+    "imagined": [
+     4.972,
+     4.989,
+     5.006,
+     5.023,
+     5.04
+    ],
+    "overt": [
+     1.743,
+     1.977,
+     2.327,
+     16.734,
+     105.076
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.013,
+    "word": 2.012
+   },
+   "rest_onset_not_found_trial_index": [
+    40,
+    80
+   ],
+   "avg_ref_residual_ratio_before": 1.5590139365612842e-05,
+   "bad_channels_pass1": [
+    "M1"
+   ],
+   "bad_channels": [
+    "M1"
+   ],
+   "car_channels_excluded": [
+    "M1"
+   ],
+   "car_n_channels": 63,
+   "common_mode_removed_sd_uV": [
+    0.175
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 46.57,
+    "FPZ": 45.62,
+    "FP2": 43.79,
+    "AF3": 29.35,
+    "AF4": 36.28,
+    "F7": 12.13,
+    "F5": 11.78,
+    "F3": 13.92,
+    "F1": 14.57,
+    "FZ": 14.11,
+    "F2": 15.23,
+    "F4": 45.96,
+    "F6": 16.26,
+    "F8": 14.75,
+    "FT7": 19.85,
+    "FC5": 7.87,
+    "FC3": 7.84,
+    "FC1": 11.8,
+    "FCZ": 10.6,
+    "FC2": 7.26,
+    "FC4": 13.91,
+    "FC6": 10.15,
+    "FT8": 12.39,
+    "T7": 14.02,
+    "C5": 7.7,
+    "C3": 7.61,
+    "C1": 8.53,
+    "CZ": 9.58,
+    "C2": 7.46,
+    "C4": 7.37,
+    "C6": 8.98,
+    "T8": 12.56,
+    "M1": 11.02,
+    "TP7": 10.06,
+    "CP5": 9.34,
+    "CP3": 9.15,
+    "CP1": 9.48,
+    "CPZ": 11.38,
+    "CP2": 9.08,
+    "CP4": 9.34,
+    "CP6": 9.62,
+    "TP8": 20.49,
+    "M2": 11.02,
+    "P7": 10.97,
+    "P5": 11.31,
+    "P3": 9.98,
+    "P1": 10.9,
+    "PZ": 11.06,
+    "P2": 13.6,
+    "P4": 10.33,
+    "P6": 11.31,
+    "P8": 11.75,
+    "PO7": 14.32,
+    "PO5": 11.71,
+    "PO3": 11.57,
+    "POZ": 12.09,
+    "PO4": 14.32,
+    "PO6": 12.46,
+    "PO8": 13.43,
+    "CB1": 14.02,
+    "O1": 13.0,
+    "OZ": 14.07,
+    "O2": 13.86,
+    "CB2": 14.69
+   },
+   "chan_sd_uV": {
+    "FP1": 34.44,
+    "FPZ": 34.43,
+    "FP2": 33.74,
+    "AF3": 20.58,
+    "AF4": 23.07,
+    "F7": 8.17,
+    "F5": 8.91,
+    "F3": 9.69,
+    "F1": 9.72,
+    "FZ": 10.77,
+    "F2": 10.32,
+    "F4": 16.87,
+    "F6": 11.64,
+    "F8": 10.55,
+    "FT7": 12.62,
+    "FC5": 5.26,
+    "FC3": 5.25,
+    "FC1": 8.46,
+    "FCZ": 7.36,
+    "FC2": 5.24,
+    "FC4": 8.34,
+    "FC6": 5.78,
+    "FT8": 7.27,
+    "T7": 8.52,
+    "C5": 5.28,
+    "C3": 4.99,
+    "C1": 5.03,
+    "CZ": 6.68,
+    "C2": 4.59,
+    "C4": 4.74,
+    "C6": 6.55,
+    "T8": 9.05,
+    "M1": 11.19,
+    "TP7": 8.0,
+    "CP5": 6.59,
+    "CP3": 6.37,
+    "CP1": 6.4,
+    "CPZ": 6.81,
+    "CP2": 6.26,
+    "CP4": 6.17,
+    "CP6": 7.06,
+    "TP8": 9.84,
+    "M2": 7.12,
+    "P7": 8.95,
+    "P5": 8.08,
+    "P3": 7.57,
+    "P1": 7.62,
+    "PZ": 7.59,
+    "P2": 8.95,
+    "P4": 7.2,
+    "P6": 8.22,
+    "P8": 8.94,
+    "PO7": 10.64,
+    "PO5": 9.21,
+    "PO3": 8.87,
+    "POZ": 8.99,
+    "PO4": 10.28,
+    "PO6": 9.55,
+    "PO8": 9.84,
+    "CB1": 10.75,
+    "O1": 9.74,
+    "OZ": 10.27,
+    "O2": 10.46,
+    "CB2": 10.94
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     0.431,
+     "M1"
+    ],
+    [
+     0.023,
+     "F4"
+    ],
+    [
+     0.006,
+     "AF4"
+    ],
+    [
+     0.0,
+     "TP8"
+    ],
+    [
+     0.0,
+     "TP7"
+    ]
+   ],
+   "bad_fraction": 0.026717557251908396,
+   "bad_timing_fraction": 0.003816793893129771,
+   "bad_artifact_fraction": 0.022900763358778626,
+   "bad_by_condition": {
+    "imagined": 0.0229,
+    "overt": 0.0229,
+    "perceived": 0.0153,
+    "rest": 0.0458
+   },
+   "extra_files": {
+    "MM08.txt": "/n/ nnn\n/m/ mmm\n/piy/ pea\n/uw/ ooh\n/diy/ dee\n/n/ nnn\n/uw/ ooh\n/piy/ pea\n/iy/ ee\n/m/ mmm\n/tiy/ tee\n/piy/ pea\n/n/ nnn\n/tiy/ tee\n/uw/ ooh\n/n/ nnn\n/piy/ pea\n/m/ mmm\n/uw/ ooh\n/tiy/ tee\n/iy/ ee\n/iy/ ee\n/n/ nnn\n/piy/ pea\n/tiy/ tee\n/m/ mmm\n/diy/ dee\n/piy/ pea\n/iy/ ee\n/m/ mmm\n/diy/ dee\n/piy/ pea\n/m/ mmm\n/uw/ ooh\n/tiy/ tee\n/n/ nnn\n/diy/ dee\n/uw/ ooh\n/diy/ dee\n/m/ mmm\n/uw/ ooh\n/m/ mmm\n/iy/ ee\n/iy/ ee\n/m/ mmm\n/n/ nnn\n/uw/ ooh\n/uw/ ooh\n/n/ nnn\n/piy/ pea\n/piy/ pea\n/tiy/ tee\n/tiy/ tee\n/iy/ ee\n/n/ nnn\n/tiy/ tee\n/piy/ pea\n/uw/ ooh\n/tiy/ tee\n/diy/ dee\n/tiy/ tee\n/diy/ dee\n/diy/ dee\n/piy/ pea\n/tiy/ tee\n/m/ mmm\n/iy/ ee\n/diy/ dee\n/uw/ ooh\n/n/ nnn\n/iy/ ee\n/m/ mmm\n/diy/ dee\n/diy/ dee\n/iy/ ee\n/n/ nnn\n/piy/ pea\n/n/ nnn\n/m/ mmm\n/iy/ ee\n/iy/ ee\n/diy/ dee\n/uw/ ooh\n/tiy/ tee\nknew\ngnaw\npot\npat\npot\nknew\npat\ngnaw\npat\nknew\nknew\npat\npat\npot\ngnaw\npot\ngnaw\ngnaw\ngnaw\ngnaw\npat\npot\npat\ngnaw\npot\npat\npot\nknew\nknew\npat\npat\npot\nknew\ngnaw\nknew\npot\npat\npat\nknew\nknew\nknew\ngnaw\ngnaw\nknew\npot\ngnaw\npot\npot\n",
+    "MM08_p.txt": "/n/\n/m/\n/piy/\n/uw/\n/diy/\n/n/\n/uw/\n/piy/\n/m/\n/tiy/\n/piy/\n/n/\n/tiy/\n/uw/\n/n/\n/piy/\n/m/\n/uw/\n/tiy/\n/tiy/\n/iy/\n/iy/\n/n/\n/piy/\n/tiy/\n/m/\n/diy/\n/diy/\n/piy/\n/iy/\n/m/\n/diy/\n/piy/\n/m/\n/uw/\n/tiy/\n/n/\n/diy/\n/diy/\n/diy/\n/uw/\n/diy/\n/m/\n/uw/\n/m/\n/iy/\n/iy/\n/m/\n/n/\n/uw/\n/uw/\n/n/\n/piy/\n/piy/\n/tiy/\n/tiy/\n/tiy/\n/iy/\n/n/\n/tiy/\n/piy/\n/uw/\n/tiy/\n/diy/\n/tiy/\n/diy/\n/diy/\n/piy/\n/tiy/\n/m/\n/iy/\n/diy/\n/uw/\n/n/\n/iy/\n/m/\n/diy/\n/diy/\n/iy/\n/n/\n/piy/\n/n/\n/m/\n/iy/\n/iy/\n/diy/\n/uw/\n/tiy/\nknew\ngnaw\npot\npat\npot\nknew\npat\ngnaw\npat\nknew\nknew\npat\npat\npot\ngnaw\npot\ngnaw\ngnaw\ngnaw\ngnaw\npat\npot\npat\ngnaw\npot\npat\npot\nknew\nknew\npat\npat\npot\nknew\ngnaw\nknew\npot\npat\npat\npat\nknew\nknew\nknew\ngnaw\ngnaw\nknew\npot\ngnaw\npot\npot\n",
+    "MM08_ind.txt": "131\n"
+   }
+  },
+  {
+   "subject": "MM09",
+   "cnt": "Acquisition 263 Data.cnt",
+   "n_samples_1k": 1904400,
+   "duration_s": 1904.4,
+   "meas_date": "2014-06-08 13:50:59+00:00",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 132,
+   "n_labels": 132,
+   "n_speaking_inds": 264,
+   "hint_file_matches_labels": true,
+   "p_file_len": 132,
+   "p_file_vs_labels_ops": [],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 84,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/n/": 12,
+    "/tiy/": 12,
+    "/piy/": 12,
+    "/iy/": 12,
+    "/m/": 12,
+    "/diy/": 12,
+    "/uw/": 12,
+    "gnaw": 12,
+    "pat": 12,
+    "knew": 12,
+    "pot": 12
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": 0.6013015760191198,
+   "heo_f7f8_corr": -0.3273262065333321,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": 25172.349734678864,
+      "think": 24986.962727224454,
+      "stimulus": 25070.886225393042
+     },
+     "within_sd": 35.16417876822058,
+     "separation": 2.1555106052180006
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": -14805.783546902238,
+      "think": -14855.298410821704,
+      "stimulus": -14998.555822195483
+     },
+     "within_sd": 74.75056378629128,
+     "separation": 1.0935280926684883
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": -39492.04838018864,
+      "think": -39651.251256214455,
+      "stimulus": -39638.159190500155
+     },
+     "within_sd": 143.25212743989786,
+     "separation": 0.5037365805873496,
+     "rr_cv": 2.25687136211462,
+     "hr_bpm": 133.03769401330376
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": -13412.82132430002,
+      "think": -18534.50457053259,
+      "stimulus": -12729.432278713211
+     },
+     "within_sd": 132.84039033071934,
+     "separation": 19.501057839256614
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": -1,
+    "perceived": 1,
+    "imagined": -1,
+    "overt": 1
+   },
+   "photodiode_polarity": "inverted",
+   "speaking_inds_consistent_fraction": 1.0,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9772727272727273,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     4.5,
+     -1.0,
+     7.0
+    ],
+    "perceived": [
+     -2.0,
+     -5.0,
+     0.0
+    ],
+    "imagined": [
+     -2.0,
+     -14.45,
+     5.0
+    ],
+    "overt": [
+     -108.0,
+     -115.45,
+     -101.0
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 64.0,
+    "perceived": 55.0,
+    "imagined": 64.0,
+    "overt": 57.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     3.338,
+     4.971,
+     4.988,
+     5.005,
+     5.021
+    ],
+    "perceived": [
+     1.994,
+     1.995,
+     2.012,
+     2.029,
+     2.045
+    ],
+    "imagined": [
+     4.974,
+     4.99,
+     5.007,
+     5.024,
+     5.025
+    ],
+    "overt": [
+     1.557,
+     1.757,
+     2.008,
+     2.524,
+     22.461
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.012,
+    "word": 2.012
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121
+   ],
+   "avg_ref_residual_ratio_before": 1.8717948278497612e-06,
+   "bad_channels_pass1": [
+    "M1"
+   ],
+   "bad_channels": [
+    "M1"
+   ],
+   "car_channels_excluded": [
+    "M1"
+   ],
+   "car_n_channels": 63,
+   "common_mode_removed_sd_uV": [
+    108.857
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 110.22,
+    "FPZ": 110.29,
+    "FP2": 111.1,
+    "AF3": 110.03,
+    "AF4": 109.79,
+    "F7": 109.49,
+    "F5": 109.44,
+    "F3": 109.51,
+    "F1": 109.52,
+    "FZ": 109.65,
+    "F2": 109.46,
+    "F4": 109.25,
+    "F6": 109.19,
+    "F8": 109.65,
+    "FT7": 109.5,
+    "FC5": 109.13,
+    "FC3": 109.24,
+    "FC1": 109.38,
+    "FCZ": 109.33,
+    "FC2": 109.31,
+    "FC4": 109.33,
+    "FC6": 109.47,
+    "FT8": 109.66,
+    "T7": 109.61,
+    "C5": 109.32,
+    "C3": 109.3,
+    "C1": 109.23,
+    "CZ": 109.17,
+    "C2": 109.45,
+    "C4": 109.27,
+    "C6": 109.22,
+    "T8": 109.47,
+    "M1": 6858.0,
+    "TP7": 109.23,
+    "CP5": 108.99,
+    "CP3": 109.18,
+    "CP1": 109.14,
+    "CPZ": 109.13,
+    "CP2": 109.2,
+    "CP4": 109.18,
+    "CP6": 109.41,
+    "TP8": 109.39,
+    "M2": 109.48,
+    "P7": 109.23,
+    "P5": 109.11,
+    "P3": 109.15,
+    "P1": 109.07,
+    "PZ": 109.15,
+    "P2": 109.41,
+    "P4": 109.48,
+    "P6": 110.62,
+    "P8": 109.34,
+    "PO7": 109.37,
+    "PO5": 109.33,
+    "PO3": 109.24,
+    "POZ": 109.21,
+    "PO4": 115.96,
+    "PO6": 109.91,
+    "PO8": 109.08,
+    "CB1": 109.58,
+    "O1": 109.38,
+    "OZ": 111.68,
+    "O2": 109.33,
+    "CB2": 110.15
+   },
+   "chan_sd_uV": {
+    "FP1": 14.83,
+    "FPZ": 16.08,
+    "FP2": 20.44,
+    "AF3": 13.96,
+    "AF4": 12.11,
+    "F7": 10.41,
+    "F5": 9.37,
+    "F3": 9.57,
+    "F1": 9.62,
+    "FZ": 10.54,
+    "F2": 10.15,
+    "F4": 8.49,
+    "F6": 7.96,
+    "F8": 11.49,
+    "FT7": 9.71,
+    "FC5": 6.84,
+    "FC3": 7.5,
+    "FC1": 8.79,
+    "FCZ": 8.37,
+    "FC2": 7.82,
+    "FC4": 8.84,
+    "FC6": 10.22,
+    "FT8": 12.34,
+    "T7": 11.35,
+    "C5": 8.58,
+    "C3": 7.3,
+    "C1": 8.46,
+    "CZ": 7.11,
+    "C2": 10.01,
+    "C4": 8.53,
+    "C6": 7.64,
+    "T8": 10.93,
+    "M1": 6966.85,
+    "TP7": 9.49,
+    "CP5": 7.08,
+    "CP3": 7.67,
+    "CP1": 7.98,
+    "CPZ": 7.03,
+    "CP2": 7.56,
+    "CP4": 7.64,
+    "CP6": 9.88,
+    "TP8": 9.23,
+    "M2": 7.24,
+    "P7": 9.04,
+    "P5": 8.49,
+    "P3": 8.32,
+    "P1": 8.04,
+    "PZ": 8.46,
+    "P2": 9.22,
+    "P4": 10.0,
+    "P6": 20.15,
+    "P8": 9.37,
+    "PO7": 10.55,
+    "PO5": 9.43,
+    "PO3": 9.52,
+    "POZ": 7.9,
+    "PO4": 44.3,
+    "PO6": 12.7,
+    "PO8": 9.21,
+    "CB1": 12.2,
+    "O1": 10.26,
+    "OZ": 27.16,
+    "O2": 9.76,
+    "CB2": 17.17
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     0.989,
+     "M1"
+    ],
+    [
+     0.019,
+     "FC5"
+    ],
+    [
+     0.017,
+     "C5"
+    ],
+    [
+     0.015,
+     "FT7"
+    ],
+    [
+     0.011,
+     "T7"
+    ]
+   ],
+   "bad_fraction": 0.030303030303030304,
+   "bad_timing_fraction": 0.007575757575757576,
+   "bad_artifact_fraction": 0.02462121212121212,
+   "bad_by_condition": {
+    "imagined": 0.0152,
+    "overt": 0.0152,
+    "perceived": 0.0076,
+    "rest": 0.0833
+   },
+   "extra_files": {
+    "MM09.txt": "/n/ nnn\n/tiy/ tee\n/tiy/ tee\n/n/ nnn\n/piy/ pea\n/iy/ ee\n/m/ mmm\n/piy/ pea\n/diy/ dee\n/diy/ dee\n/tiy/ tee\n/tiy/ tee\n/piy/ pea\n/m/ mmm\n/tiy/ tee\n/n/ nnn\n/n/ nnn\n/iy/ ee\n/iy/ ee\n/n/ nnn\n/uw/ ooh\n/n/ nnn\n/piy/ pea\n/tiy/ tee\n/diy/ dee\n/n/ nnn\n/uw/ ooh\n/iy/ ee\n/iy/ ee\n/m/ mmm\n/piy/ pea\n/diy/ dee\n/tiy/ tee\n/piy/ pea\n/tiy/ tee\n/n/ nnn\n/uw/ ooh\n/n/ nnn\n/diy/ dee\n/diy/ dee\n/n/ nnn\n/diy/ dee\n/diy/ dee\n/uw/ ooh\n/m/ mmm\n/iy/ ee\n/iy/ ee\n/uw/ ooh\n/iy/ ee\n/tiy/ tee\n/m/ mmm\n/diy/ dee\n/diy/ dee\n/iy/ ee\n/uw/ ooh\n/uw/ ooh\n/tiy/ tee\n/tiy/ tee\n/n/ nnn\n/uw/ ooh\n/piy/ pea\n/piy/ pea\n/m/ mmm\n/m/ mmm\n/piy/ pea\n/iy/ ee\n/m/ mmm\n/piy/ pea\n/diy/ dee\n/uw/ ooh\n/m/ mmm\n/tiy/ tee\n/m/ mmm\n/piy/ pea\n/iy/ ee\n/diy/ dee\n/uw/ ooh\n/uw/ ooh\n/piy/ pea\n/iy/ ee\n/n/ nnn\n/m/ mmm\n/m/ mmm\n/uw/ ooh\ngnaw\npat\nknew\nknew\npot\npat\npat\npat\npot\ngnaw\nknew\npat\npat\npot\nknew\npot\npot\npat\npot\npot\npot\nknew\nknew\npot\npat\nknew\npot\ngnaw\ngnaw\ngnaw\npat\npot\ngnaw\npot\nknew\ngnaw\ngnaw\ngnaw\npat\npat\nknew\nknew\npat\ngnaw\ngnaw\nknew\nknew\ngnaw\n",
+    "MM09_p.txt": "/n/\n/tiy/\n/tiy/\n/n/\n/piy/\n/iy/\n/m/\n/piy/\n/diy/\n/diy/\n/tiy/\n/tiy/\n/piy/\n/m/\n/tiy/\n/n/\n/n/\n/iy/\n/iy/\n/n/\n/uw/\n/n/\n/piy/\n/tiy/\n/diy/\n/n/\n/uw/\n/iy/\n/iy/\n/m/\n/piy/\n/diy/\n/tiy/\n/piy/\n/tiy/\n/n/\n/uw/\n/n/\n/diy/\n/diy/\n/n/\n/diy/\n/diy/\n/uw/\n/m/\n/iy/\n/iy/\n/uw/\n/iy/\n/tiy/\n/m/\n/diy/\n/diy/\n/iy/\n/uw/\n/uw/\n/tiy/\n/tiy/\n/n/\n/uw/\n/piy/\n/piy/\n/m/\n/m/\n/piy/\n/iy/\n/m/\n/piy/\n/diy/\n/uw/\n/m/\n/tiy/\n/m/\n/piy/\n/iy/\n/diy/\n/uw/\n/uw/\n/piy/\n/iy/\n/n/\n/m/\n/m/\n/uw/\ngnaw\npat\nknew\nknew\npot\npat\npat\npat\npot\ngnaw\nknew\npat\npat\npot\nknew\npot\npot\npat\npot\npot\npot\nknew\nknew\npot\npat\nknew\npot\ngnaw\ngnaw\ngnaw\npat\npot\ngnaw\npot\nknew\ngnaw\ngnaw\ngnaw\npat\npat\nknew\nknew\npat\ngnaw\ngnaw\nknew\nknew\ngnaw\n",
+    "MM09_ind.txt": "131\n"
+   }
+  },
+  {
+   "subject": "MM10",
+   "cnt": "Acquisition 284 Data.cnt",
+   "n_samples_1k": 2066800,
+   "duration_s": 2066.8,
+   "meas_date": "None",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 132,
+   "n_labels": 132,
+   "n_speaking_inds": 264,
+   "hint_file_matches_labels": true,
+   "p_file_len": 134,
+   "p_file_vs_labels_ops": [
+    [
+     "delete",
+     45,
+     46,
+     45,
+     45
+    ],
+    [
+     "delete",
+     61,
+     62,
+     60,
+     60
+    ]
+   ],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 84,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/m/": 12,
+    "/iy/": 12,
+    "/n/": 12,
+    "/tiy/": 12,
+    "/uw/": 12,
+    "/diy/": 12,
+    "/piy/": 12,
+    "pat": 12,
+    "pot": 12,
+    "gnaw": 12,
+    "knew": 12
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": -0.15246049274640944,
+   "heo_f7f8_corr": -0.3695778056202277,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": 3838.8286532275374,
+      "think": 3857.12397582829,
+      "stimulus": 3804.503942476585
+     },
+     "within_sd": 14.763440700029733,
+     "separation": 1.477416537221956
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 6346.127084512263,
+      "think": 6342.434450592846,
+      "stimulus": 6356.575560034252
+     },
+     "within_sd": 23.13481805491146,
+     "separation": 0.2588594693068355
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": -939.7753324918448,
+      "think": 103.56159674003719,
+      "stimulus": 97.89676061365752
+     },
+     "within_sd": 399.5014205880607,
+     "separation": 1.227790333545157,
+     "rr_cv": 0.9450135544648677,
+     "hr_bpm": 87.3362445414847
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 10038.425309937445,
+      "think": 14231.57897243276,
+      "stimulus": 9498.923101960681
+     },
+     "within_sd": 109.79572672270538,
+     "separation": 19.26606058915603
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 1.0,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9772727272727273,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     -1.0,
+     -14.0,
+     7.0
+    ],
+    "perceived": [
+     0.0,
+     -10.0,
+     5.0
+    ],
+    "imagined": [
+     -2.0,
+     -16.0,
+     5.0
+    ],
+    "overt": [
+     -95.5,
+     -153.35,
+     -64.55000000000001
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 66.0,
+    "perceived": 55.0,
+    "imagined": 64.0,
+    "overt": 55.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.969,
+     4.97,
+     5.003,
+     5.004,
+     5.02
+    ],
+    "perceived": [
+     1.996,
+     1.996,
+     2.013,
+     2.046,
+     2.062
+    ],
+    "imagined": [
+     4.973,
+     4.989,
+     5.006,
+     5.023,
+     5.039
+    ],
+    "overt": [
+     1.559,
+     1.802,
+     2.194,
+     6.009,
+     69.78
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.013,
+    "word": 2.013
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121
+   ],
+   "avg_ref_residual_ratio_before": 2.9864797606306855e-05,
+   "bad_channels_pass1": [],
+   "bad_channels": [],
+   "car_channels_excluded": [],
+   "car_n_channels": 64,
+   "common_mode_removed_sd_uV": [
+    0.0
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 62.88,
+    "FPZ": 61.42,
+    "FP2": 13.81,
+    "AF3": 70.4,
+    "AF4": 11.5,
+    "F7": 10.68,
+    "F5": 9.12,
+    "F3": 8.23,
+    "F1": 9.85,
+    "FZ": 9.82,
+    "F2": 9.59,
+    "F4": 8.4,
+    "F6": 15.02,
+    "F8": 13.56,
+    "FT7": 10.91,
+    "FC5": 8.48,
+    "FC3": 6.33,
+    "FC1": 6.34,
+    "FCZ": 8.18,
+    "FC2": 6.86,
+    "FC4": 6.94,
+    "FC6": 8.22,
+    "FT8": 12.95,
+    "T7": 13.46,
+    "C5": 8.64,
+    "C3": 7.01,
+    "C1": 6.55,
+    "CZ": 7.64,
+    "C2": 8.09,
+    "C4": 6.6,
+    "C6": 12.32,
+    "T8": 30.97,
+    "M1": 16.2,
+    "TP7": 18.39,
+    "CP5": 9.45,
+    "CP3": 8.97,
+    "CP1": 8.64,
+    "CPZ": 8.25,
+    "CP2": 8.55,
+    "CP4": 8.96,
+    "CP6": 12.26,
+    "TP8": 10.72,
+    "M2": 15.7,
+    "P7": 10.99,
+    "P5": 7.87,
+    "P3": 9.94,
+    "P1": 10.47,
+    "PZ": 10.7,
+    "P2": 9.63,
+    "P4": 10.58,
+    "P6": 11.83,
+    "P8": 10.91,
+    "PO7": 11.48,
+    "PO5": 13.43,
+    "PO3": 10.1,
+    "POZ": 10.8,
+    "PO4": 11.56,
+    "PO6": 10.28,
+    "PO8": 10.9,
+    "CB1": 14.17,
+    "O1": 10.72,
+    "OZ": 10.45,
+    "O2": 9.08,
+    "CB2": 14.58
+   },
+   "chan_sd_uV": {
+    "FP1": 62.88,
+    "FPZ": 61.42,
+    "FP2": 13.81,
+    "AF3": 70.4,
+    "AF4": 11.5,
+    "F7": 10.68,
+    "F5": 9.12,
+    "F3": 8.23,
+    "F1": 9.85,
+    "FZ": 9.82,
+    "F2": 9.59,
+    "F4": 8.4,
+    "F6": 15.02,
+    "F8": 13.56,
+    "FT7": 10.91,
+    "FC5": 8.48,
+    "FC3": 6.33,
+    "FC1": 6.34,
+    "FCZ": 8.18,
+    "FC2": 6.86,
+    "FC4": 6.94,
+    "FC6": 8.22,
+    "FT8": 12.95,
+    "T7": 13.46,
+    "C5": 8.64,
+    "C3": 7.01,
+    "C1": 6.55,
+    "CZ": 7.64,
+    "C2": 8.09,
+    "C4": 6.6,
+    "C6": 12.32,
+    "T8": 30.97,
+    "M1": 16.2,
+    "TP7": 18.39,
+    "CP5": 9.45,
+    "CP3": 8.97,
+    "CP1": 8.64,
+    "CPZ": 8.25,
+    "CP2": 8.55,
+    "CP4": 8.96,
+    "CP6": 12.26,
+    "TP8": 10.72,
+    "M2": 15.7,
+    "P7": 10.99,
+    "P5": 7.87,
+    "P3": 9.94,
+    "P1": 10.47,
+    "PZ": 10.7,
+    "P2": 9.63,
+    "P4": 10.58,
+    "P6": 11.83,
+    "P8": 10.91,
+    "PO7": 11.48,
+    "PO5": 13.43,
+    "PO3": 10.1,
+    "POZ": 10.8,
+    "PO4": 11.56,
+    "PO6": 10.28,
+    "PO8": 10.9,
+    "CB1": 14.17,
+    "O1": 10.72,
+    "OZ": 10.45,
+    "O2": 9.08,
+    "CB2": 14.58
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     0.089,
+     "F6"
+    ],
+    [
+     0.072,
+     "FC6"
+    ],
+    [
+     0.066,
+     "F8"
+    ],
+    [
+     0.057,
+     "M2"
+    ],
+    [
+     0.032,
+     "FT8"
+    ]
+   ],
+   "bad_fraction": 0.16098484848484848,
+   "bad_timing_fraction": 0.005681818181818182,
+   "bad_artifact_fraction": 0.1590909090909091,
+   "bad_by_condition": {
+    "imagined": 0.0455,
+    "overt": 0.2348,
+    "perceived": 0.0833,
+    "rest": 0.2803
+   },
+   "extra_files": {
+    "MM10.txt": "/m/ mmm\n/iy/ ee\n/m/ mmm\n/n/ nnn\n/tiy/ tee\n/uw/ ooh\n/m/ mmm\n/tiy/ tee\n/m/ mmm\n/m/ mmm\n/tiy/ tee\n/n/ nnn\n/iy/ ee\n/diy/ dee\n/tiy/ tee\n/diy/ dee\n/tiy/ tee\n/n/ nnn\n/m/ mmm\n/diy/ dee\n/m/ mmm\n/tiy/ tee\n/piy/ pea\n/n/ nnn\n/uw/ ooh\n/iy/ ee\n/n/ nnn\n/diy/ dee\n/piy/ pea\n/tiy/ tee\n/iy/ ee\n/iy/ ee\n/m/ mmm\n/piy/ pea\n/diy/ dee\n/piy/ pea\n/uw/ ooh\n/iy/ ee\n/tiy/ tee\n/n/ nnn\n/piy/ pea\n/iy/ ee\n/iy/ ee\n/diy/ dee\n/piy/ pea\n/uw/ ooh\n/diy/ dee\n/piy/ pea\n/tiy/ tee\n/n/ nnn\n/iy/ ee\n/tiy/ tee\n/uw/ ooh\n/m/ mmm\n/iy/ ee\n/tiy/ tee\n/piy/ pea\n/diy/ dee\n/uw/ ooh\n/iy/ ee\n/tiy/ tee\n/iy/ ee\n/piy/ pea\n/uw/ ooh\n/m/ mmm\n/piy/ pea\n/piy/ pea\n/diy/ dee\n/uw/ ooh\n/diy/ dee\n/m/ mmm\n/m/ mmm\n/uw/ ooh\n/uw/ ooh\n/n/ nnn\n/uw/ ooh\n/diy/ dee\n/diy/ dee\n/n/ nnn\n/uw/ ooh\n/n/ nnn\n/n/ nnn\n/n/ nnn\n/piy/ pea\npat\npot\ngnaw\npat\ngnaw\ngnaw\npot\npot\nknew\ngnaw\npot\npat\npat\nknew\ngnaw\nknew\nknew\npot\npat\npot\npat\nknew\ngnaw\nknew\nknew\npot\npot\npot\ngnaw\npat\nknew\npat\npat\npat\ngnaw\npot\nknew\npot\ngnaw\ngnaw\ngnaw\ngnaw\npat\nknew\nknew\npat\npot\nknew\n",
+    "MM10_p.txt": "/m/\n/iy/\n/m/\n/n/\n/tiy/\n/uw/\n/m/\n/tiy/\n/m/\n/m/\n/tiy/\n/n/\n/iy/\n/diy/\n/tiy/\n/diy/\n/tiy/\n/n/\n/m/\n/diy/\n/m/\n/tiy/\n/piy/\n/n/\n/uw/\n/iy/\n/n/\n/diy/\n/piy/\n/tiy/\n/iy/\n/iy/\n/m/\n/piy/\n/diy/\n/piy/\n/uw/\n/iy/\n/tiy/\n/n/\n/piy/\n/iy/\n/iy/\n/diy/\n/piy/\n/piy/\n/uw/\n/diy/\n/piy/\n/tiy/\n/n/\n/iy/\n/tiy/\n/uw/\n/m/\n/iy/\n/tiy/\n/piy/\n/diy/\n/uw/\n/iy/\n/tiy/\n/tiy/\n/iy/\n/piy/\n/uw/\n/m/\n/piy/\n/piy/\n/diy/\n/uw/\n/diy/\n/m/\n/m/\n/uw/\n/uw/\n/n/\n/uw/\n/diy/\n/diy/\n/n/\n/uw/\n/n/\n/n/\n/n/\n/piy/\npat\npot\ngnaw\npat\ngnaw\ngnaw\npot\npot\nknew\ngnaw\npot\npat\npat\nknew\ngnaw\nknew\nknew\npot\npat\npot\npat\nknew\ngnaw\nknew\nknew\npot\npot\npot\ngnaw\npat\nknew\npat\npat\npat\ngnaw\npot\nknew\npot\ngnaw\ngnaw\ngnaw\ngnaw\npat\nknew\nknew\npat\npot\nknew\n",
+    "MM10_ind.txt": "131\n"
+   }
+  },
+  {
+   "subject": "MM11",
+   "cnt": "Acquisition 283 Data.cnt",
+   "n_samples_1k": 2366700,
+   "duration_s": 2366.7,
+   "meas_date": "None",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 132,
+   "n_labels": 132,
+   "n_speaking_inds": 264,
+   "hint_file_matches_labels": true,
+   "p_file_len": 135,
+   "p_file_vs_labels_ops": [
+    [
+     "delete",
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     "delete",
+     52,
+     53,
+     51,
+     51
+    ],
+    [
+     "delete",
+     97,
+     98,
+     95,
+     95
+    ]
+   ],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 84,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/iy/": 12,
+    "/n/": 12,
+    "/diy/": 12,
+    "/tiy/": 12,
+    "/m/": 12,
+    "/uw/": 12,
+    "/piy/": 12,
+    "gnaw": 12,
+    "pot": 12,
+    "knew": 12,
+    "pat": 12
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": 0.5793629419092313,
+   "heo_f7f8_corr": 0.4188351596051166,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": -6345.1200025342405,
+      "think": -6427.868571728467,
+      "stimulus": -6408.734014146029
+     },
+     "within_sd": 17.886435061217213,
+     "separation": 1.9775523869166876
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": -25270.708074532446,
+      "think": -25251.741363946345,
+      "stimulus": -25270.959845026955
+     },
+     "within_sd": 20.37705910777492,
+     "separation": 0.44171844572117824
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": 44076.033773655065,
+      "think": 43396.840902976684,
+      "stimulus": 43142.55270352587
+     },
+     "within_sd": 285.05190743647063,
+     "separation": 1.382317349830952,
+     "rr_cv": 0.9280608898701106,
+     "hr_bpm": 86.58008658008659
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 9678.225655797867,
+      "think": 13844.859492871909,
+      "stimulus": 9131.631912225857
+     },
+     "within_sd": 112.228274485083,
+     "separation": 18.755212804380452
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 1.0,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9772727272727273,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     0.0,
+     -11.0,
+     10.0
+    ],
+    "perceived": [
+     1.0,
+     -11.0,
+     5.0
+    ],
+    "imagined": [
+     4.0,
+     3.0,
+     6.0
+    ],
+    "overt": [
+     -87.5,
+     -164.45,
+     -60.55000000000001
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 64.0,
+    "perceived": 53.0,
+    "imagined": 61.0,
+    "overt": 55.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.97,
+     4.971,
+     5.003,
+     5.012,
+     5.021
+    ],
+    "perceived": [
+     1.995,
+     1.995,
+     2.012,
+     2.029,
+     2.046
+    ],
+    "imagined": [
+     4.973,
+     4.99,
+     5.007,
+     5.024,
+     5.04
+    ],
+    "overt": [
+     1.925,
+     2.185,
+     2.61,
+     7.679,
+     167.588
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.012,
+    "word": 2.012
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121
+   ],
+   "avg_ref_residual_ratio_before": 4.924637476834284e-05,
+   "bad_channels_pass1": [],
+   "bad_channels": [],
+   "car_channels_excluded": [],
+   "car_n_channels": 64,
+   "common_mode_removed_sd_uV": [
+    0.0
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 22.34,
+    "FPZ": 17.82,
+    "FP2": 12.74,
+    "AF3": 10.27,
+    "AF4": 10.27,
+    "F7": 9.18,
+    "F5": 14.29,
+    "F3": 7.72,
+    "F1": 9.87,
+    "FZ": 7.64,
+    "F2": 6.87,
+    "F4": 6.52,
+    "F6": 6.82,
+    "F8": 7.06,
+    "FT7": 8.1,
+    "FC5": 6.68,
+    "FC3": 6.25,
+    "FC1": 5.52,
+    "FCZ": 6.54,
+    "FC2": 5.4,
+    "FC4": 5.93,
+    "FC6": 5.76,
+    "FT8": 8.65,
+    "T7": 16.11,
+    "C5": 6.01,
+    "C3": 4.2,
+    "C1": 6.18,
+    "CZ": 5.17,
+    "C2": 4.75,
+    "C4": 4.47,
+    "C6": 7.96,
+    "T8": 10.38,
+    "M1": 13.37,
+    "TP7": 8.42,
+    "CP5": 5.71,
+    "CP3": 4.52,
+    "CP1": 4.53,
+    "CPZ": 5.49,
+    "CP2": 5.01,
+    "CP4": 4.76,
+    "CP6": 6.74,
+    "TP8": 7.11,
+    "M2": 13.36,
+    "P7": 7.84,
+    "P5": 5.8,
+    "P3": 5.39,
+    "P1": 6.08,
+    "PZ": 6.73,
+    "P2": 5.98,
+    "P4": 5.74,
+    "P6": 5.52,
+    "P8": 6.86,
+    "PO7": 7.82,
+    "PO5": 6.72,
+    "PO3": 5.89,
+    "POZ": 7.11,
+    "PO4": 6.69,
+    "PO6": 6.54,
+    "PO8": 8.57,
+    "CB1": 9.1,
+    "O1": 8.11,
+    "OZ": 8.14,
+    "O2": 8.01,
+    "CB2": 11.27
+   },
+   "chan_sd_uV": {
+    "FP1": 22.34,
+    "FPZ": 17.82,
+    "FP2": 12.74,
+    "AF3": 10.27,
+    "AF4": 10.27,
+    "F7": 9.18,
+    "F5": 14.29,
+    "F3": 7.72,
+    "F1": 9.87,
+    "FZ": 7.64,
+    "F2": 6.87,
+    "F4": 6.52,
+    "F6": 6.82,
+    "F8": 7.06,
+    "FT7": 8.1,
+    "FC5": 6.68,
+    "FC3": 6.25,
+    "FC1": 5.52,
+    "FCZ": 6.54,
+    "FC2": 5.4,
+    "FC4": 5.93,
+    "FC6": 5.76,
+    "FT8": 8.65,
+    "T7": 16.11,
+    "C5": 6.01,
+    "C3": 4.2,
+    "C1": 6.18,
+    "CZ": 5.17,
+    "C2": 4.75,
+    "C4": 4.47,
+    "C6": 7.96,
+    "T8": 10.38,
+    "M1": 13.37,
+    "TP7": 8.42,
+    "CP5": 5.71,
+    "CP3": 4.52,
+    "CP1": 4.53,
+    "CPZ": 5.49,
+    "CP2": 5.01,
+    "CP4": 4.76,
+    "CP6": 6.74,
+    "TP8": 7.11,
+    "M2": 13.36,
+    "P7": 7.84,
+    "P5": 5.8,
+    "P3": 5.39,
+    "P1": 6.08,
+    "PZ": 6.73,
+    "P2": 5.98,
+    "P4": 5.74,
+    "P6": 5.52,
+    "P8": 6.86,
+    "PO7": 7.82,
+    "PO5": 6.72,
+    "PO3": 5.89,
+    "POZ": 7.11,
+    "PO4": 6.69,
+    "PO6": 6.54,
+    "PO8": 8.57,
+    "CB1": 9.1,
+    "O1": 8.11,
+    "OZ": 8.14,
+    "O2": 8.01,
+    "CB2": 11.27
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     0.013,
+     "M2"
+    ],
+    [
+     0.013,
+     "FT8"
+    ],
+    [
+     0.006,
+     "FC6"
+    ],
+    [
+     0.004,
+     "T8"
+    ],
+    [
+     0.004,
+     "FC5"
+    ]
+   ],
+   "bad_fraction": 0.02462121212121212,
+   "bad_timing_fraction": 0.005681818181818182,
+   "bad_artifact_fraction": 0.020833333333333332,
+   "bad_by_condition": {
+    "imagined": 0.0076,
+    "overt": 0.0227,
+    "perceived": 0.0152,
+    "rest": 0.053
+   },
+   "extra_files": {
+    "MM11.txt": "/iy/ ee\n/n/ nnn\n/n/ nnn\n/iy/ ee\n/n/ nnn\n/diy/ dee\n/diy/ dee\n/tiy/ tee\n/m/ mmm\n/iy/ ee\n/uw/ ooh\n/tiy/ tee\n/piy/ pea\n/iy/ ee\n/piy/ pea\n/uw/ ooh\n/iy/ ee\n/diy/ dee\n/piy/ pea\n/m/ mmm\n/iy/ ee\n/diy/ dee\n/piy/ pea\n/diy/ dee\n/m/ mmm\n/iy/ ee\n/m/ mmm\n/iy/ ee\n/n/ nnn\n/uw/ ooh\n/m/ mmm\n/m/ mmm\n/piy/ pea\n/tiy/ tee\n/n/ nnn\n/uw/ ooh\n/diy/ dee\n/n/ nnn\n/m/ mmm\n/m/ mmm\n/uw/ ooh\n/n/ nnn\n/diy/ dee\n/tiy/ tee\n/uw/ ooh\n/diy/ dee\n/diy/ dee\n/piy/ pea\n/uw/ ooh\n/tiy/ tee\n/tiy/ tee\n/piy/ pea\n/diy/ dee\n/iy/ ee\n/iy/ ee\n/piy/ pea\n/n/ nnn\n/uw/ ooh\n/uw/ ooh\n/iy/ ee\n/n/ nnn\n/diy/ dee\n/tiy/ tee\n/piy/ pea\n/tiy/ tee\n/diy/ dee\n/n/ nnn\n/tiy/ tee\n/n/ nnn\n/tiy/ tee\n/m/ mmm\n/piy/ pea\n/m/ mmm\n/m/ mmm\n/iy/ ee\n/uw/ ooh\n/tiy/ tee\n/piy/ pea\n/n/ nnn\n/piy/ pea\n/tiy/ tee\n/uw/ ooh\n/uw/ ooh\n/m/ mmm\ngnaw\npot\npot\npot\ngnaw\npot\nknew\npat\npot\nknew\nknew\npot\npot\npat\nknew\ngnaw\npat\nknew\nknew\npat\nknew\npat\npat\npat\ngnaw\ngnaw\nknew\npot\npot\ngnaw\npat\npot\nknew\nknew\ngnaw\ngnaw\nknew\npot\npat\ngnaw\ngnaw\ngnaw\npat\npat\ngnaw\nknew\npot\npat\n",
+    "MM11_p.txt": "/iy/\n/n/\n/n/\n/n/\n/iy/\n/n/\n/diy/\n/diy/\n/tiy/\n/m/\n/iy/\n/uw/\n/tiy/\n/piy/\n/iy/\n/piy/\n/uw/\n/iy/\n/diy/\n/piy/\n/m/\n/iy/\n/diy/\n/piy/\n/diy/\n/m/\n/iy/\n/m/\n/iy/\n/n/\n/uw/\n/m/\n/m/\n/piy/\n/tiy/\n/n/\n/uw/\n/diy/\n/n/\n/m/\n/m/\n/uw/\n/n/\n/diy/\n/tiy/\n/uw/\n/diy/\n/diy/\n/piy/\n/uw/\n/tiy/\n/tiy/\n/tiy/\n/piy/\n/diy/\n/iy/\n/iy/\n/piy/\n/n/\n/uw/\n/uw/\n/iy/\n/n/\n/diy/\n/tiy/\n/piy/\n/tiy/\n/diy/\n/n/\n/tiy/\n/n/\n/tiy/\n/m/\n/piy/\n/m/\n/m/\n/iy/\n/uw/\n/tiy/\n/piy/\n/n/\n/piy/\n/tiy/\n/uw/\n/uw/\n/m/\ngnaw\npot\npot\npot\ngnaw\npot\nknew\npat\npot\nknew\nknew\nknew\npot\npot\npat\nknew\ngnaw\npat\nknew\nknew\npat\nknew\npat\npat\npat\ngnaw\ngnaw\nknew\npot\npot\ngnaw\npat\npot\nknew\nknew\ngnaw\ngnaw\nknew\npot\npat\ngnaw\ngnaw\ngnaw\npat\npat\ngnaw\nknew\npot\npat\n",
+    "MM11_ind.txt": "131\n"
+   }
+  },
+  {
+   "subject": "MM12",
+   "cnt": "Acquisition 283 Data.cnt",
+   "n_samples_1k": 2090900,
+   "duration_s": 2090.9,
+   "meas_date": "2014-03-09 15:01:39+00:00",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 132,
+   "n_labels": 132,
+   "n_speaking_inds": 264,
+   "hint_file_matches_labels": true,
+   "p_file_len": 132,
+   "p_file_vs_labels_ops": [],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 84,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/iy/": 12,
+    "/m/": 12,
+    "/n/": 12,
+    "/piy/": 12,
+    "/tiy/": 12,
+    "/diy/": 12,
+    "/uw/": 12,
+    "pat": 12,
+    "pot": 12,
+    "knew": 12,
+    "gnaw": 12
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": 0.7678105703187548,
+   "heo_f7f8_corr": -0.8828650393042644,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": 750.7796146161853,
+      "think": 731.1415160447358,
+      "stimulus": 730.8897455502301
+     },
+     "within_sd": 25.002554580830513,
+     "separation": 0.3726578515556105
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 3041.7232676222916,
+      "think": 3042.226808611303,
+      "stimulus": 3051.542316908017
+     },
+     "within_sd": 91.9670857664628,
+     "separation": 0.049090834717231586
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": 2530.4613167792554,
+      "think": 2536.0002676583827,
+      "stimulus": 2569.5696669258177
+     },
+     "within_sd": 105.64090321346546,
+     "separation": 0.16356271811095438,
+     "rr_cv": 1.1032464177798558,
+     "hr_bpm": 81.9672131147541
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 18438.328241631385,
+      "think": 25638.79653749987,
+      "stimulus": 17473.2919361908
+     },
+     "within_sd": 191.05673885070837,
+     "separation": 19.06846929764943
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 1.0,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9772727272727273,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     -2.0,
+     -13.0,
+     6.0
+    ],
+    "perceived": [
+     2.0,
+     -7.0,
+     6.0
+    ],
+    "imagined": [
+     -3.0,
+     -17.0,
+     -0.5500000000000114
+    ],
+    "overt": [
+     -83.0,
+     -127.9,
+     -61.55000000000001
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 66.0,
+    "perceived": 55.0,
+    "imagined": 64.0,
+    "overt": 57.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.971,
+     4.987,
+     5.004,
+     5.005,
+     5.022
+    ],
+    "perceived": [
+     1.995,
+     1.995,
+     2.012,
+     2.029,
+     2.046
+    ],
+    "imagined": [
+     4.974,
+     4.99,
+     5.007,
+     5.024,
+     5.041
+    ],
+    "overt": [
+     1.925,
+     2.127,
+     2.434,
+     3.067,
+     46.389
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.012,
+    "word": 2.012
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121
+   ],
+   "avg_ref_residual_ratio_before": 1.3325596418619521e-06,
+   "bad_channels_pass1": [
+    "M1",
+    "M2"
+   ],
+   "bad_channels": [
+    "M1",
+    "M2"
+   ],
+   "car_channels_excluded": [
+    "M1",
+    "M2"
+   ],
+   "car_n_channels": 62,
+   "common_mode_removed_sd_uV": [
+    130.101
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 133.33,
+    "FPZ": 133.67,
+    "FP2": 133.25,
+    "AF3": 131.43,
+    "AF4": 131.24,
+    "F7": 130.58,
+    "F5": 130.36,
+    "F3": 130.38,
+    "F1": 130.59,
+    "FZ": 130.82,
+    "F2": 130.73,
+    "F4": 130.77,
+    "F6": 130.67,
+    "F8": 130.56,
+    "FT7": 130.47,
+    "FC5": 130.27,
+    "FC3": 130.36,
+    "FC1": 130.33,
+    "FCZ": 130.51,
+    "FC2": 130.24,
+    "FC4": 130.22,
+    "FC6": 130.74,
+    "FT8": 130.3,
+    "T7": 130.69,
+    "C5": 130.49,
+    "C3": 130.29,
+    "C1": 130.33,
+    "CZ": 130.27,
+    "C2": 130.2,
+    "C4": 130.28,
+    "C6": 130.14,
+    "T8": 130.25,
+    "M1": 4627.71,
+    "TP7": 130.56,
+    "CP5": 130.37,
+    "CP3": 130.27,
+    "CP1": 130.17,
+    "CPZ": 130.21,
+    "CP2": 130.11,
+    "CP4": 130.19,
+    "CP6": 130.07,
+    "TP8": 130.48,
+    "M2": 6693.41,
+    "P7": 130.74,
+    "P5": 130.5,
+    "P3": 130.39,
+    "P1": 130.45,
+    "PZ": 130.17,
+    "P2": 130.15,
+    "P4": 130.12,
+    "P6": 130.2,
+    "P8": 130.39,
+    "PO7": 130.57,
+    "PO5": 130.58,
+    "PO3": 130.42,
+    "POZ": 130.36,
+    "PO4": 130.21,
+    "PO6": 130.21,
+    "PO8": 130.45,
+    "CB1": 130.73,
+    "O1": 130.7,
+    "OZ": 130.57,
+    "O2": 130.35,
+    "CB2": 130.72
+   },
+   "chan_sd_uV": {
+    "FP1": 29.56,
+    "FPZ": 29.82,
+    "FP2": 29.85,
+    "AF3": 19.27,
+    "AF4": 18.86,
+    "F7": 10.13,
+    "F5": 8.41,
+    "F3": 8.46,
+    "F1": 9.94,
+    "FZ": 11.32,
+    "F2": 11.23,
+    "F4": 11.18,
+    "F6": 12.87,
+    "F8": 13.62,
+    "FT7": 7.28,
+    "FC5": 4.9,
+    "FC3": 4.77,
+    "FC1": 5.2,
+    "FCZ": 7.98,
+    "FC2": 5.32,
+    "FC4": 6.18,
+    "FC6": 7.82,
+    "FT8": 7.38,
+    "T7": 8.84,
+    "C5": 7.04,
+    "C3": 4.55,
+    "C1": 5.64,
+    "CZ": 6.08,
+    "C2": 6.36,
+    "C4": 5.72,
+    "C6": 5.28,
+    "T8": 8.1,
+    "M1": 4701.63,
+    "TP7": 9.24,
+    "CP5": 6.51,
+    "CP3": 5.99,
+    "CP1": 6.64,
+    "CPZ": 6.83,
+    "CP2": 5.97,
+    "CP4": 6.82,
+    "CP6": 6.6,
+    "TP8": 10.23,
+    "M2": 6798.64,
+    "P7": 10.59,
+    "P5": 7.61,
+    "P3": 7.09,
+    "P1": 8.99,
+    "PZ": 7.53,
+    "P2": 7.49,
+    "P4": 7.05,
+    "P6": 8.32,
+    "P8": 12.84,
+    "PO7": 10.47,
+    "PO5": 10.65,
+    "PO3": 9.62,
+    "POZ": 11.2,
+    "PO4": 9.58,
+    "PO6": 9.6,
+    "PO8": 11.25,
+    "CB1": 12.6,
+    "O1": 12.77,
+    "OZ": 11.85,
+    "O2": 10.37,
+    "CB2": 13.99
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     1.0,
+     "M2"
+    ],
+    [
+     1.0,
+     "M1"
+    ],
+    [
+     0.0,
+     "TP8"
+    ],
+    [
+     0.0,
+     "TP7"
+    ],
+    [
+     0.0,
+     "T8"
+    ]
+   ],
+   "bad_fraction": 0.005681818181818182,
+   "bad_timing_fraction": 0.005681818181818182,
+   "bad_artifact_fraction": 0.0,
+   "bad_by_condition": {
+    "imagined": 0.0,
+    "overt": 0.0,
+    "perceived": 0.0,
+    "rest": 0.0227
+   },
+   "extra_files": {
+    "MM12.txt": "/iy/ ee\n/m/ mmm\n/m/ mmm\n/n/ nnn\n/m/ mmm\n/piy/ pea\n/n/ nnn\n/piy/ pea\n/tiy/ tee\n/tiy/ tee\n/m/ mmm\n/n/ nnn\n/iy/ ee\n/diy/ dee\n/tiy/ tee\n/piy/ pea\n/uw/ ooh\n/tiy/ tee\n/diy/ dee\n/piy/ pea\n/m/ mmm\n/diy/ dee\n/piy/ pea\n/uw/ ooh\n/m/ mmm\n/diy/ dee\n/m/ mmm\n/diy/ dee\n/tiy/ tee\n/iy/ ee\n/tiy/ tee\n/iy/ ee\n/uw/ ooh\n/uw/ ooh\n/n/ nnn\n/iy/ ee\n/uw/ ooh\n/uw/ ooh\n/tiy/ tee\n/piy/ pea\n/n/ nnn\n/piy/ pea\n/m/ mmm\n/tiy/ tee\n/n/ nnn\n/iy/ ee\n/n/ nnn\n/iy/ ee\n/n/ nnn\n/m/ mmm\n/iy/ ee\n/tiy/ tee\n/diy/ dee\n/diy/ dee\n/uw/ ooh\n/diy/ dee\n/iy/ ee\n/diy/ dee\n/uw/ ooh\n/piy/ pea\n/tiy/ tee\n/piy/ pea\n/n/ nnn\n/m/ mmm\n/uw/ ooh\n/uw/ ooh\n/piy/ pea\n/n/ nnn\n/m/ mmm\n/uw/ ooh\n/diy/ dee\n/tiy/ tee\n/piy/ pea\n/tiy/ tee\n/iy/ ee\n/piy/ pea\n/iy/ ee\n/n/ nnn\n/iy/ ee\n/diy/ dee\n/uw/ ooh\n/m/ mmm\n/n/ nnn\n/diy/ dee\npat\npat\npot\npot\npot\npat\nknew\ngnaw\npot\ngnaw\nknew\npat\npot\ngnaw\npot\ngnaw\npat\npat\nknew\nknew\npat\npat\ngnaw\npot\nknew\ngnaw\ngnaw\nknew\ngnaw\npat\npat\npat\ngnaw\nknew\nknew\npot\npot\nknew\nknew\nknew\npot\ngnaw\npot\npat\nknew\npot\ngnaw\ngnaw\n",
+    "MM12_p.txt": "/iy/\n/m/\n/m/\n/n/\n/m/\n/piy/\n/n/\n/piy/\n/tiy/\n/tiy/\n/m/\n/n/\n/iy/\n/diy/\n/tiy/\n/piy/\n/uw/\n/tiy/\n/diy/\n/piy/\n/m/\n/diy/\n/piy/\n/uw/\n/m/\n/diy/\n/m/\n/diy/\n/tiy/\n/iy/\n/tiy/\n/iy/\n/uw/\n/uw/\n/n/\n/iy/\n/uw/\n/uw/\n/tiy/\n/piy/\n/n/\n/piy/\n/m/\n/tiy/\n/n/\n/iy/\n/n/\n/iy/\n/n/\n/m/\n/iy/\n/tiy/\n/diy/\n/diy/\n/uw/\n/diy/\n/iy/\n/diy/\n/uw/\n/piy/\n/tiy/\n/piy/\n/n/\n/m/\n/uw/\n/uw/\n/piy/\n/n/\n/m/\n/uw/\n/diy/\n/tiy/\n/piy/\n/tiy/\n/iy/\n/piy/\n/iy/\n/n/\n/iy/\n/diy/\n/uw/\n/m/\n/n/\n/diy/\npat\npat\npot\npot\npot\npat\nknew\ngnaw\npot\ngnaw\nknew\npat\npot\ngnaw\npot\ngnaw\npat\npat\nknew\nknew\npat\npat\ngnaw\npot\nknew\ngnaw\ngnaw\nknew\ngnaw\npat\npat\npat\ngnaw\nknew\nknew\npot\npot\nknew\nknew\nknew\npot\ngnaw\npot\npat\nknew\npot\ngnaw\ngnaw\n",
+    "MM12_ind.txt": "131\n"
+   }
+  },
+  {
+   "subject": "MM14",
+   "cnt": "Acquisition 283 Data.cnt",
+   "n_samples_1k": 2049600,
+   "duration_s": 2049.6,
+   "meas_date": "2014-10-09 13:44:44+00:00",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 132,
+   "n_labels": 132,
+   "n_speaking_inds": 264,
+   "hint_file_matches_labels": true,
+   "p_file_len": 133,
+   "p_file_vs_labels_ops": [
+    [
+     "delete",
+     83,
+     84,
+     83,
+     83
+    ]
+   ],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 84,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/iy/": 12,
+    "/piy/": 12,
+    "/tiy/": 12,
+    "/uw/": 12,
+    "/diy/": 12,
+    "/n/": 12,
+    "/m/": 12,
+    "pot": 12,
+    "gnaw": 12,
+    "knew": 12,
+    "pat": 12
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": 0.4985621186989073,
+   "heo_f7f8_corr": 0.8031869101874773,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": 5202.41765147075,
+      "think": 5204.431815426796,
+      "stimulus": 5237.833367697895
+     },
+     "within_sd": 25.345086786302033,
+     "separation": 0.6408032798446149
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 22509.28929079324,
+      "think": 22519.36011057347,
+      "stimulus": 22527.542651644908
+     },
+     "within_sd": 27.728661153167437,
+     "separation": 0.2692226154379719
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": -208614.0105015412,
+      "think": -208614.1783485375,
+      "stimulus": -208614.1783485375
+     },
+     "within_sd": 0.6159811013117884,
+     "separation": 0.12845172126850538,
+     "rr_cv": 0.4798270886482383,
+     "hr_bpm": 102.91595197255575
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 16152.75569250807,
+      "think": 22699.12424365058,
+      "stimulus": 15265.852163862437
+     },
+     "within_sd": 173.90841456161124,
+     "separation": 19.060991025042828
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 1.0,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9772727272727273,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     -5.0,
+     -23.0,
+     7.0
+    ],
+    "perceived": [
+     4.0,
+     -15.45,
+     6.449999999999989
+    ],
+    "imagined": [
+     -3.0,
+     -17.0,
+     1.0
+    ],
+    "overt": [
+     -74.0,
+     -192.35,
+     -53.55000000000001
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 66.0,
+    "perceived": 56.0,
+    "imagined": 64.0,
+    "overt": 57.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.971,
+     4.987,
+     5.004,
+     5.005,
+     5.022
+    ],
+    "perceived": [
+     1.995,
+     1.995,
+     2.012,
+     2.029,
+     2.045
+    ],
+    "imagined": [
+     4.973,
+     4.99,
+     5.007,
+     5.024,
+     5.041
+    ],
+    "overt": [
+     2.242,
+     2.377,
+     2.702,
+     3.32,
+     37.637
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.012,
+    "word": 2.012
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121
+   ],
+   "avg_ref_residual_ratio_before": 1.969043092428619e-06,
+   "bad_channels_pass1": [
+    "M2"
+   ],
+   "bad_channels": [
+    "M2"
+   ],
+   "car_channels_excluded": [
+    "M2"
+   ],
+   "car_n_channels": 63,
+   "common_mode_removed_sd_uV": [
+    100.762
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 102.85,
+    "FPZ": 104.81,
+    "FP2": 106.69,
+    "AF3": 102.92,
+    "AF4": 105.58,
+    "F7": 106.3,
+    "F5": 103.17,
+    "F3": 103.61,
+    "F1": 101.81,
+    "FZ": 105.15,
+    "F2": 101.97,
+    "F4": 103.35,
+    "F6": 101.62,
+    "F8": 105.78,
+    "FT7": 103.46,
+    "FC5": 101.37,
+    "FC3": 101.67,
+    "FC1": 101.42,
+    "FCZ": 103.4,
+    "FC2": 101.38,
+    "FC4": 101.17,
+    "FC6": 101.15,
+    "FT8": 102.28,
+    "T7": 101.73,
+    "C5": 101.57,
+    "C3": 101.66,
+    "C1": 101.38,
+    "CZ": 101.45,
+    "C2": 101.36,
+    "C4": 101.41,
+    "C6": 101.51,
+    "T8": 101.51,
+    "M1": 101.37,
+    "TP7": 101.64,
+    "CP5": 101.62,
+    "CP3": 101.49,
+    "CP1": 101.67,
+    "CPZ": 106.03,
+    "CP2": 101.41,
+    "CP4": 101.44,
+    "CP6": 101.58,
+    "TP8": 101.8,
+    "M2": 6348.03,
+    "P7": 101.5,
+    "P5": 101.56,
+    "P3": 101.51,
+    "P1": 101.46,
+    "PZ": 101.62,
+    "P2": 101.41,
+    "P4": 101.38,
+    "P6": 101.57,
+    "P8": 101.43,
+    "PO7": 101.5,
+    "PO5": 101.29,
+    "PO3": 101.39,
+    "POZ": 101.69,
+    "PO4": 105.42,
+    "PO6": 106.49,
+    "PO8": 104.59,
+    "CB1": 101.69,
+    "O1": 103.0,
+    "OZ": 101.34,
+    "O2": 106.47,
+    "CB2": 103.55
+   },
+   "chan_sd_uV": {
+    "FP1": 13.45,
+    "FPZ": 22.64,
+    "FP2": 32.43,
+    "AF3": 16.57,
+    "AF4": 27.37,
+    "F7": 27.61,
+    "F5": 17.65,
+    "F3": 16.94,
+    "F1": 10.62,
+    "FZ": 27.82,
+    "F2": 11.83,
+    "F4": 15.77,
+    "F6": 11.27,
+    "F8": 28.83,
+    "FT7": 16.17,
+    "FC5": 9.34,
+    "FC3": 10.31,
+    "FC1": 8.76,
+    "FCZ": 16.65,
+    "FC2": 9.01,
+    "FC4": 8.13,
+    "FC6": 7.57,
+    "FT8": 11.7,
+    "T7": 10.81,
+    "C5": 9.54,
+    "C3": 10.98,
+    "C1": 8.45,
+    "CZ": 8.31,
+    "C2": 7.27,
+    "C4": 8.73,
+    "C6": 9.97,
+    "T8": 10.63,
+    "M1": 9.26,
+    "TP7": 9.82,
+    "CP5": 11.22,
+    "CP3": 9.96,
+    "CP1": 9.76,
+    "CPZ": 30.32,
+    "CP2": 9.18,
+    "CP4": 9.85,
+    "CP6": 10.1,
+    "TP8": 11.26,
+    "M2": 6448.8,
+    "P7": 11.27,
+    "P5": 10.47,
+    "P3": 10.12,
+    "P1": 9.09,
+    "PZ": 10.17,
+    "P2": 9.09,
+    "P4": 10.32,
+    "P6": 10.2,
+    "P8": 9.03,
+    "PO7": 11.58,
+    "PO5": 9.14,
+    "PO3": 9.16,
+    "POZ": 9.1,
+    "PO4": 26.8,
+    "PO6": 31.39,
+    "PO8": 22.1,
+    "CB1": 11.75,
+    "O1": 16.06,
+    "OZ": 9.31,
+    "O2": 30.14,
+    "CB2": 17.34
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     1.0,
+     "M2"
+    ],
+    [
+     0.004,
+     "TP7"
+    ],
+    [
+     0.002,
+     "FT8"
+    ],
+    [
+     0.002,
+     "FT7"
+    ],
+    [
+     0.002,
+     "FP2"
+    ]
+   ],
+   "bad_fraction": 0.011363636363636364,
+   "bad_timing_fraction": 0.005681818181818182,
+   "bad_artifact_fraction": 0.005681818181818182,
+   "bad_by_condition": {
+    "imagined": 0.0,
+    "overt": 0.0076,
+    "perceived": 0.0076,
+    "rest": 0.0303
+   },
+   "extra_files": {
+    "MM14.txt": "/iy/ ee\n/piy/ pea\n/tiy/ tee\n/piy/ pea\n/uw/ ooh\n/diy/ dee\n/tiy/ tee\n/uw/ ooh\n/n/ nnn\n/iy/ ee\n/diy/ dee\n/iy/ ee\n/iy/ ee\n/m/ mmm\n/piy/ pea\n/n/ nnn\n/n/ nnn\n/diy/ dee\n/tiy/ tee\n/m/ mmm\n/diy/ dee\n/diy/ dee\n/iy/ ee\n/tiy/ tee\n/uw/ ooh\n/n/ nnn\n/tiy/ tee\n/uw/ ooh\n/m/ mmm\n/tiy/ tee\n/m/ mmm\n/tiy/ tee\n/diy/ dee\n/diy/ dee\n/uw/ ooh\n/n/ nnn\n/piy/ pea\n/piy/ pea\n/iy/ ee\n/n/ nnn\n/n/ nnn\n/n/ nnn\n/n/ nnn\n/piy/ pea\n/iy/ ee\n/m/ mmm\n/uw/ ooh\n/iy/ ee\n/diy/ dee\n/m/ mmm\n/tiy/ tee\n/uw/ ooh\n/piy/ pea\n/m/ mmm\n/m/ mmm\n/piy/ pea\n/uw/ ooh\n/m/ mmm\n/diy/ dee\n/uw/ ooh\n/uw/ ooh\n/iy/ ee\n/uw/ ooh\n/piy/ pea\n/diy/ dee\n/n/ nnn\n/piy/ pea\n/uw/ ooh\n/tiy/ tee\n/iy/ ee\n/piy/ pea\n/tiy/ tee\n/n/ nnn\n/n/ nnn\n/m/ mmm\n/tiy/ tee\n/diy/ dee\n/tiy/ tee\n/piy/ pea\n/m/ mmm\n/diy/ dee\n/iy/ ee\n/iy/ ee\n/m/ mmm\npot\npot\ngnaw\ngnaw\nknew\nknew\nknew\nknew\ngnaw\npat\nknew\npot\nknew\npot\npot\nknew\ngnaw\ngnaw\nknew\npat\npot\npot\npat\npat\npat\ngnaw\npat\npot\nknew\ngnaw\npat\nknew\npot\ngnaw\npot\npat\npat\npat\ngnaw\nknew\npot\ngnaw\npat\npot\nknew\ngnaw\npat\ngnaw\n",
+    "MM14_p.txt": "/iy/\n/piy/\n/tiy/\n/piy/\n/uw/\n/diy/\n/tiy/\n/uw/\n/n/\n/iy/\n/diy/\n/iy/\n/iy/\n/m/\n/piy/\n/n/\n/n/\n/diy/\n/tiy/\n/m/\n/diy/\n/diy/\n/iy/\n/tiy/\n/uw/\n/n/\n/tiy/\n/uw/\n/m/\n/tiy/\n/m/\n/tiy/\n/diy/\n/diy/\n/uw/\n/n/\n/piy/\n/piy/\n/iy/\n/n/\n/n/\n/n/\n/n/\n/piy/\n/iy/\n/m/\n/uw/\n/iy/\n/diy/\n/m/\n/tiy/\n/uw/\n/piy/\n/m/\n/m/\n/piy/\n/uw/\n/m/\n/diy/\n/uw/\n/uw/\n/iy/\n/uw/\n/piy/\n/diy/\n/n/\n/piy/\n/uw/\n/tiy/\n/iy/\n/piy/\n/tiy/\n/n/\n/n/\n/m/\n/tiy/\n/diy/\n/tiy/\n/piy/\n/m/\n/diy/\n/iy/\n/iy/\n/iy/\n/m/\npot\npot\ngnaw\ngnaw\nknew\nknew\nknew\nknew\ngnaw\npat\nknew\npot\nknew\npot\npot\nknew\ngnaw\ngnaw\nknew\npat\npot\npot\npat\npat\npat\ngnaw\npat\npot\nknew\ngnaw\npat\nknew\npot\ngnaw\npot\npat\npat\npat\ngnaw\nknew\npot\ngnaw\npat\npot\nknew\ngnaw\npat\ngnaw\n",
+    "MM14_ind.txt": "131\n"
+   }
+  },
+  {
+   "subject": "MM15",
+   "cnt": "Acquisition 283 Data.cnt",
+   "n_samples_1k": 1965600,
+   "duration_s": 1965.6,
+   "meas_date": "None",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 132,
+   "n_labels": 132,
+   "n_speaking_inds": 264,
+   "hint_file_matches_labels": true,
+   "p_file_len": 133,
+   "p_file_vs_labels_ops": [
+    [
+     "delete",
+     16,
+     17,
+     16,
+     16
+    ]
+   ],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 84,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/iy/": 12,
+    "/n/": 12,
+    "/tiy/": 12,
+    "/piy/": 12,
+    "/diy/": 12,
+    "/uw/": 12,
+    "/m/": 12,
+    "knew": 12,
+    "gnaw": 12,
+    "pot": 12,
+    "pat": 12
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": 0.898964494929836,
+   "heo_f7f8_corr": 0.22489059517328958,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": 6120.708568431436,
+      "think": 6162.502470519393,
+      "stimulus": 6164.768404969946
+     },
+     "within_sd": 19.334346259669104,
+     "separation": 1.0477237301733426
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 7719.619055539369,
+      "think": 7753.188454806804,
+      "stimulus": 7780.547515209763
+     },
+     "within_sd": 47.48425855688687,
+     "separation": 0.5247417542150887
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": 4015.2358463779087,
+      "think": 3732.833275040611,
+      "stimulus": 3772.864783667028
+     },
+     "within_sd": 126.58935703684838,
+     "separation": 0.9855909143902284,
+     "rr_cv": 0.7436860596973371,
+     "hr_bpm": 77.92207792207792
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 13191.09544213861,
+      "think": 15815.718923863024,
+      "stimulus": 12856.156760947777
+     },
+     "within_sd": 59.69718087343659,
+     "separation": 22.166689202613647
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 0.8257575757575758,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9772727272727273,
+    "perceived": 0.9924242424242424,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     -2.0,
+     -76.24999999999999,
+     64.19999999999982
+    ],
+    "perceived": [
+     3.0,
+     -46.599999999999994,
+     51.79999999999998
+    ],
+    "imagined": [
+     -14.5,
+     -64.45,
+     29.74999999999983
+    ],
+    "overt": [
+     -145.0,
+     -247.4,
+     -78.40000000000006
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 109.5,
+    "perceived": 94.0,
+    "imagined": 114.0,
+    "overt": 84.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.867,
+     4.974,
+     5.002,
+     5.005,
+     5.02
+    ],
+    "perceived": [
+     1.994,
+     2.0,
+     2.017,
+     2.035,
+     2.076
+    ],
+    "imagined": [
+     4.953,
+     4.986,
+     5.003,
+     5.02,
+     5.036
+    ],
+    "overt": [
+     1.625,
+     1.807,
+     2.076,
+     2.583,
+     33.707
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.017,
+    "word": 2.018
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121
+   ],
+   "avg_ref_residual_ratio_before": 1.3921897678559577e-06,
+   "bad_channels_pass1": [
+    "M2"
+   ],
+   "bad_channels": [
+    "M2"
+   ],
+   "car_channels_excluded": [
+    "M2"
+   ],
+   "car_n_channels": 63,
+   "common_mode_removed_sd_uV": [
+    81.164
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 84.79,
+    "FPZ": 84.75,
+    "FP2": 84.74,
+    "AF3": 83.56,
+    "AF4": 84.4,
+    "F7": 82.02,
+    "F5": 82.89,
+    "F3": 82.06,
+    "F1": 81.82,
+    "FZ": 82.37,
+    "F2": 81.84,
+    "F4": 81.63,
+    "F6": 82.35,
+    "F8": 82.73,
+    "FT7": 81.84,
+    "FC5": 81.53,
+    "FC3": 81.5,
+    "FC1": 81.61,
+    "FCZ": 81.47,
+    "FC2": 81.47,
+    "FC4": 81.52,
+    "FC6": 81.61,
+    "FT8": 81.73,
+    "T7": 82.21,
+    "C5": 81.61,
+    "C3": 81.4,
+    "C1": 81.59,
+    "CZ": 81.47,
+    "C2": 81.46,
+    "C4": 81.4,
+    "C6": 81.57,
+    "T8": 82.96,
+    "M1": 82.49,
+    "TP7": 81.73,
+    "CP5": 81.56,
+    "CP3": 81.94,
+    "CP1": 81.56,
+    "CPZ": 82.18,
+    "CP2": 82.06,
+    "CP4": 81.55,
+    "CP6": 81.58,
+    "TP8": 82.29,
+    "M2": 5113.31,
+    "P7": 81.8,
+    "P5": 81.66,
+    "P3": 81.66,
+    "P1": 81.67,
+    "PZ": 81.75,
+    "P2": 82.16,
+    "P4": 81.85,
+    "P6": 81.75,
+    "P8": 82.04,
+    "PO7": 81.92,
+    "PO5": 82.9,
+    "PO3": 81.68,
+    "POZ": 81.92,
+    "PO4": 81.99,
+    "PO6": 81.99,
+    "PO8": 82.04,
+    "CB1": 81.93,
+    "O1": 81.85,
+    "OZ": 81.9,
+    "O2": 81.84,
+    "CB2": 82.1
+   },
+   "chan_sd_uV": {
+    "FP1": 22.56,
+    "FPZ": 22.49,
+    "FP2": 22.56,
+    "AF3": 17.87,
+    "AF4": 20.9,
+    "F7": 10.54,
+    "F5": 15.83,
+    "F3": 10.91,
+    "F1": 8.75,
+    "FZ": 12.07,
+    "F2": 8.97,
+    "F4": 8.07,
+    "F6": 11.89,
+    "F8": 12.9,
+    "FT7": 9.22,
+    "FC5": 6.99,
+    "FC3": 6.32,
+    "FC1": 7.13,
+    "FCZ": 6.24,
+    "FC2": 5.73,
+    "FC4": 6.68,
+    "FC6": 7.62,
+    "FT8": 8.57,
+    "T7": 11.9,
+    "C5": 6.79,
+    "C3": 4.9,
+    "C1": 6.8,
+    "CZ": 5.8,
+    "C2": 5.83,
+    "C4": 6.21,
+    "C6": 6.95,
+    "T8": 14.45,
+    "M1": 12.6,
+    "TP7": 8.25,
+    "CP5": 6.61,
+    "CP3": 9.43,
+    "CP1": 6.19,
+    "CPZ": 12.41,
+    "CP2": 10.25,
+    "CP4": 6.34,
+    "CP6": 6.5,
+    "TP8": 11.27,
+    "M2": 5194.47,
+    "P7": 8.34,
+    "P5": 7.07,
+    "P3": 7.32,
+    "P1": 7.07,
+    "PZ": 8.34,
+    "P2": 11.4,
+    "P4": 8.83,
+    "P6": 7.63,
+    "P8": 10.08,
+    "PO7": 9.19,
+    "PO5": 13.84,
+    "PO3": 7.8,
+    "POZ": 9.4,
+    "PO4": 9.14,
+    "PO6": 9.19,
+    "PO8": 9.31,
+    "CB1": 9.61,
+    "O1": 9.18,
+    "OZ": 9.38,
+    "O2": 8.76,
+    "CB2": 9.35
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     1.0,
+     "M2"
+    ],
+    [
+     0.023,
+     "AF4"
+    ],
+    [
+     0.009,
+     "F8"
+    ],
+    [
+     0.0,
+     "TP8"
+    ],
+    [
+     0.0,
+     "TP7"
+    ]
+   ],
+   "bad_fraction": 0.030303030303030304,
+   "bad_timing_fraction": 0.007575757575757576,
+   "bad_artifact_fraction": 0.022727272727272728,
+   "bad_by_condition": {
+    "imagined": 0.0152,
+    "overt": 0.0076,
+    "perceived": 0.0227,
+    "rest": 0.0758
+   },
+   "extra_files": {
+    "MM15.txt": "/iy/ ee\n/iy/ ee\n/n/ nnn\n/tiy/ tee\n/tiy/ tee\n/piy/ pea\n/diy/ dee\n/iy/ ee\n/uw/ ooh\n/diy/ dee\n/diy/ dee\n/n/ nnn\n/m/ mmm\n/m/ mmm\n/m/ mmm\n/tiy/ tee\n/m/ mmm\n/diy/ dee\n/tiy/ tee\n/diy/ dee\n/piy/ pea\n/uw/ ooh\n/diy/ dee\n/m/ mmm\n/tiy/ tee\n/piy/ pea\n/tiy/ tee\n/n/ nnn\n/piy/ pea\n/piy/ pea\n/uw/ ooh\n/piy/ pea\n/tiy/ tee\n/n/ nnn\n/iy/ ee\n/diy/ dee\n/diy/ dee\n/uw/ ooh\n/m/ mmm\n/piy/ pea\n/uw/ ooh\n/tiy/ tee\n/iy/ ee\n/uw/ ooh\n/m/ mmm\n/m/ mmm\n/iy/ ee\n/diy/ dee\n/iy/ ee\n/tiy/ tee\n/diy/ dee\n/n/ nnn\n/m/ mmm\n/piy/ pea\n/piy/ pea\n/n/ nnn\n/m/ mmm\n/piy/ pea\n/tiy/ tee\n/uw/ ooh\n/uw/ ooh\n/diy/ dee\n/uw/ ooh\n/iy/ ee\n/iy/ ee\n/m/ mmm\n/uw/ ooh\n/iy/ ee\n/uw/ ooh\n/piy/ pea\n/tiy/ tee\n/uw/ ooh\n/tiy/ tee\n/diy/ dee\n/piy/ pea\n/n/ nnn\n/n/ nnn\n/n/ nnn\n/iy/ ee\n/n/ nnn\n/n/ nnn\n/m/ mmm\n/iy/ ee\n/n/ nnn\nknew\ngnaw\nknew\ngnaw\ngnaw\npot\ngnaw\nknew\nknew\nknew\npot\nknew\npot\npat\npot\nknew\npat\npat\npot\ngnaw\npat\nknew\nknew\npat\ngnaw\npot\ngnaw\npat\npot\npot\npat\ngnaw\npot\npat\npat\ngnaw\npat\npot\ngnaw\nknew\ngnaw\nknew\npat\npat\nknew\npot\ngnaw\npot\n",
+    "MM15_p.txt": "/iy/\n/iy/\n/n/\n/tiy/\n/tiy/\n/piy/\n/diy/\n/iy/\n/uw/\n/diy/\n/diy/\n/n/\n/m/\n/m/\n/m/\n/tiy/\n/m/\n/m/\n/diy/\n/tiy/\n/diy/\n/piy/\n/uw/\n/diy/\n/m/\n/tiy/\n/piy/\n/tiy/\n/n/\n/piy/\n/piy/\n/uw/\n/piy/\n/tiy/\n/n/\n/iy/\n/diy/\n/diy/\n/uw/\n/m/\n/piy/\n/uw/\n/tiy/\n/iy/\n/uw/\n/m/\n/m/\n/iy/\n/diy/\n/iy/\n/tiy/\n/diy/\n/n/\n/m/\n/piy/\n/piy/\n/n/\n/m/\n/piy/\n/tiy/\n/uw/\n/uw/\n/diy/\n/uw/\n/iy/\n/iy/\n/m/\n/uw/\n/iy/\n/uw/\n/piy/\n/tiy/\n/uw/\n/tiy/\n/diy/\n/piy/\n/n/\n/n/\n/n/\n/iy/\n/n/\n/n/\n/m/\n/iy/\n/n/\nknew\ngnaw\nknew\ngnaw\ngnaw\npot\ngnaw\nknew\nknew\nknew\npot\nknew\npot\npat\npot\nknew\npat\npat\npot\ngnaw\npat\nknew\nknew\npat\ngnaw\npot\ngnaw\npat\npot\npot\npat\ngnaw\npot\npat\npat\ngnaw\npat\npot\ngnaw\nknew\ngnaw\nknew\npat\npat\nknew\npot\ngnaw\npot\n",
+    "MM15_ind.txt": "131\n"
+   }
+  },
+  {
+   "subject": "MM16",
+   "cnt": "Acquisition 283 Data.cnt",
+   "n_samples_1k": 2055200,
+   "duration_s": 2055.2,
+   "meas_date": "2014-01-10 11:57:09+00:00",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 132,
+   "n_labels": 132,
+   "n_speaking_inds": 264,
+   "hint_file_matches_labels": true,
+   "p_file_len": 132,
+   "p_file_vs_labels_ops": [],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 84,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/piy/": 12,
+    "/uw/": 12,
+    "/tiy/": 12,
+    "/diy/": 12,
+    "/m/": 12,
+    "/n/": 12,
+    "/iy/": 12,
+    "gnaw": 12,
+    "knew": 12,
+    "pat": 12,
+    "pot": 12
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": 0.0661099175309441,
+   "heo_f7f8_corr": 0.49815228121348026,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": -14134.227714557199,
+      "think": -14108.0435831286,
+      "stimulus": -14112.15583453886
+     },
+     "within_sd": 27.12608601141947,
+     "separation": 0.42384592512538044
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 16413.08638382703,
+      "think": 16404.694034010172,
+      "stimulus": 16419.968110676855
+     },
+     "within_sd": 25.049119993755546,
+     "separation": 0.24934101290744748
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": 215293.1460267864,
+      "think": 215292.64248579738,
+      "stimulus": 215293.1460267864
+     },
+     "within_sd": 1.6503056457413912,
+     "separation": 0.14383487028134587,
+     "rr_cv": 0.48846786332823755,
+     "hr_bpm": 89.68609865470852
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 16922.166323717684,
+      "think": 24070.098509732634,
+      "stimulus": 15966.613373570142
+     },
+     "within_sd": 195.08366093523424,
+     "separation": 18.535116287538557
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 0.09848484848484848,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9772727272727273,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     -4.0,
+     -15.0,
+     0.0
+    ],
+    "perceived": [
+     -3.0,
+     -11.2,
+     3.3999999999999986
+    ],
+    "imagined": [
+     -3.0,
+     -17.0,
+     4.0
+    ],
+    "overt": [
+     -105.0,
+     -156.2,
+     -73.80000000000001
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 61.0,
+    "perceived": 50.0,
+    "imagined": 59.0,
+    "overt": 54.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.97,
+     4.987,
+     5.004,
+     5.021,
+     5.022
+    ],
+    "perceived": [
+     1.994,
+     1.995,
+     2.012,
+     2.029,
+     2.045
+    ],
+    "imagined": [
+     4.973,
+     4.99,
+     5.007,
+     5.024,
+     5.041
+    ],
+    "overt": [
+     1.976,
+     2.177,
+     2.526,
+     3.413,
+     55.487
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.012,
+    "word": 2.012
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121
+   ],
+   "avg_ref_residual_ratio_before": 1.2927667629349374e-05,
+   "bad_channels_pass1": [],
+   "bad_channels": [],
+   "car_channels_excluded": [],
+   "car_n_channels": 64,
+   "common_mode_removed_sd_uV": [
+    0.0
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 32.54,
+    "FPZ": 32.37,
+    "FP2": 24.09,
+    "AF3": 17.3,
+    "AF4": 17.9,
+    "F7": 15.68,
+    "F5": 12.11,
+    "F3": 9.37,
+    "F1": 14.57,
+    "FZ": 13.35,
+    "F2": 12.97,
+    "F4": 10.44,
+    "F6": 11.23,
+    "F8": 12.97,
+    "FT7": 13.61,
+    "FC5": 11.07,
+    "FC3": 7.38,
+    "FC1": 6.67,
+    "FCZ": 6.72,
+    "FC2": 6.67,
+    "FC4": 7.31,
+    "FC6": 9.27,
+    "FT8": 13.29,
+    "T7": 15.61,
+    "C5": 10.07,
+    "C3": 6.85,
+    "C1": 6.74,
+    "CZ": 7.27,
+    "C2": 6.95,
+    "C4": 6.62,
+    "C6": 9.58,
+    "T8": 14.95,
+    "M1": 7.84,
+    "TP7": 10.24,
+    "CP5": 7.75,
+    "CP3": 7.58,
+    "CP1": 8.06,
+    "CPZ": 7.69,
+    "CP2": 9.76,
+    "CP4": 6.36,
+    "CP6": 6.89,
+    "TP8": 10.59,
+    "M2": 7.99,
+    "P7": 11.66,
+    "P5": 9.87,
+    "P3": 8.17,
+    "P1": 8.26,
+    "PZ": 8.58,
+    "P2": 7.59,
+    "P4": 7.45,
+    "P6": 8.34,
+    "P8": 10.87,
+    "PO7": 9.76,
+    "PO5": 9.76,
+    "PO3": 9.73,
+    "POZ": 10.06,
+    "PO4": 9.18,
+    "PO6": 8.98,
+    "PO8": 9.25,
+    "CB1": 12.2,
+    "O1": 11.02,
+    "OZ": 9.99,
+    "O2": 9.95,
+    "CB2": 10.01
+   },
+   "chan_sd_uV": {
+    "FP1": 32.54,
+    "FPZ": 32.37,
+    "FP2": 24.09,
+    "AF3": 17.3,
+    "AF4": 17.9,
+    "F7": 15.68,
+    "F5": 12.11,
+    "F3": 9.37,
+    "F1": 14.57,
+    "FZ": 13.35,
+    "F2": 12.97,
+    "F4": 10.44,
+    "F6": 11.23,
+    "F8": 12.97,
+    "FT7": 13.61,
+    "FC5": 11.07,
+    "FC3": 7.38,
+    "FC1": 6.67,
+    "FCZ": 6.72,
+    "FC2": 6.67,
+    "FC4": 7.31,
+    "FC6": 9.27,
+    "FT8": 13.29,
+    "T7": 15.61,
+    "C5": 10.07,
+    "C3": 6.85,
+    "C1": 6.74,
+    "CZ": 7.27,
+    "C2": 6.95,
+    "C4": 6.62,
+    "C6": 9.58,
+    "T8": 14.95,
+    "M1": 7.84,
+    "TP7": 10.24,
+    "CP5": 7.75,
+    "CP3": 7.58,
+    "CP1": 8.06,
+    "CPZ": 7.69,
+    "CP2": 9.76,
+    "CP4": 6.36,
+    "CP6": 6.89,
+    "TP8": 10.59,
+    "M2": 7.99,
+    "P7": 11.66,
+    "P5": 9.87,
+    "P3": 8.17,
+    "P1": 8.26,
+    "PZ": 8.58,
+    "P2": 7.59,
+    "P4": 7.45,
+    "P6": 8.34,
+    "P8": 10.87,
+    "PO7": 9.76,
+    "PO5": 9.76,
+    "PO3": 9.73,
+    "POZ": 10.06,
+    "PO4": 9.18,
+    "PO6": 8.98,
+    "PO8": 9.25,
+    "CB1": 12.2,
+    "O1": 11.02,
+    "OZ": 9.99,
+    "O2": 9.95,
+    "CB2": 10.01
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     0.023,
+     "FPZ"
+    ],
+    [
+     0.023,
+     "FP1"
+    ],
+    [
+     0.009,
+     "AF3"
+    ],
+    [
+     0.002,
+     "T8"
+    ],
+    [
+     0.002,
+     "O1"
+    ]
+   ],
+   "bad_fraction": 0.026515151515151516,
+   "bad_timing_fraction": 0.005681818181818182,
+   "bad_artifact_fraction": 0.02462121212121212,
+   "bad_by_condition": {
+    "imagined": 0.0227,
+    "overt": 0.0076,
+    "perceived": 0.0152,
+    "rest": 0.0606
+   },
+   "extra_files": {
+    "MM16.txt": "/piy/ pea\n/uw/ ooh\n/piy/ pea\n/tiy/ tee\n/diy/ dee\n/piy/ pea\n/m/ mmm\n/diy/ dee\n/m/ mmm\n/n/ nnn\n/piy/ pea\n/piy/ pea\n/n/ nnn\n/n/ nnn\n/n/ nnn\n/m/ mmm\n/uw/ ooh\n/n/ nnn\n/m/ mmm\n/iy/ ee\n/iy/ ee\n/tiy/ tee\n/m/ mmm\n/diy/ dee\n/diy/ dee\n/tiy/ tee\n/tiy/ tee\n/n/ nnn\n/m/ mmm\n/n/ nnn\n/tiy/ tee\n/uw/ ooh\n/diy/ dee\n/uw/ ooh\n/uw/ ooh\n/piy/ pea\n/tiy/ tee\n/n/ nnn\n/tiy/ tee\n/uw/ ooh\n/piy/ pea\n/m/ mmm\n/m/ mmm\n/iy/ ee\n/tiy/ tee\n/uw/ ooh\n/tiy/ tee\n/iy/ ee\n/piy/ pea\n/piy/ pea\n/diy/ dee\n/piy/ pea\n/iy/ ee\n/iy/ ee\n/diy/ dee\n/iy/ ee\n/diy/ dee\n/iy/ ee\n/m/ mmm\n/tiy/ tee\n/m/ mmm\n/piy/ pea\n/diy/ dee\n/tiy/ tee\n/diy/ dee\n/n/ nnn\n/diy/ dee\n/m/ mmm\n/tiy/ tee\n/m/ mmm\n/uw/ ooh\n/uw/ ooh\n/iy/ ee\n/piy/ pea\n/uw/ ooh\n/n/ nnn\n/uw/ ooh\n/iy/ ee\n/iy/ ee\n/iy/ ee\n/uw/ ooh\n/n/ nnn\n/diy/ dee\n/n/ nnn\ngnaw\ngnaw\nknew\ngnaw\npat\nknew\ngnaw\npot\nknew\npot\npat\npat\npat\npot\ngnaw\ngnaw\npat\ngnaw\npot\nknew\npot\nknew\ngnaw\npot\nknew\npat\npot\nknew\npat\npot\npat\npot\npot\nknew\npat\nknew\npot\ngnaw\nknew\ngnaw\npat\nknew\ngnaw\npat\npot\nknew\npat\ngnaw\n",
+    "MM16_p.txt": "/piy/\n/uw/\n/piy/\n/tiy/\n/diy/\n/piy/\n/m/\n/diy/\n/m/\n/n/\n/piy/\n/piy/\n/n/\n/n/\n/n/\n/m/\n/uw/\n/n/\n/m/\n/iy/\n/iy/\n/tiy/\n/m/\n/diy/\n/diy/\n/tiy/\n/tiy/\n/n/\n/m/\n/n/\n/tiy/\n/uw/\n/diy/\n/uw/\n/uw/\n/piy/\n/tiy/\n/n/\n/tiy/\n/uw/\n/piy/\n/m/\n/m/\n/iy/\n/tiy/\n/uw/\n/tiy/\n/iy/\n/piy/\n/piy/\n/diy/\n/piy/\n/iy/\n/iy/\n/diy/\n/iy/\n/diy/\n/iy/\n/m/\n/tiy/\n/m/\n/piy/\n/diy/\n/tiy/\n/diy/\n/n/\n/diy/\n/m/\n/tiy/\n/m/\n/uw/\n/uw/\n/iy/\n/piy/\n/uw/\n/n/\n/uw/\n/iy/\n/iy/\n/iy/\n/uw/\n/n/\n/diy/\n/n/\ngnaw\ngnaw\nknew\ngnaw\npat\nknew\ngnaw\npot\nknew\npot\npat\npat\npat\npot\ngnaw\ngnaw\npat\ngnaw\npot\nknew\npot\nknew\ngnaw\npot\nknew\npat\npot\nknew\npat\npot\npat\npot\npot\nknew\npat\nknew\npot\ngnaw\nknew\ngnaw\npat\nknew\ngnaw\npat\npot\nknew\npat\ngnaw\n",
+    "MM16_ind.txt": "131\n",
+    "colour_values.txt": "Initial setup (up to 200000):\nspeaking = colour < 16000;\nclearing = (colour > 16000) & (colour < 19000);\nthinking = colour > 19000;\n\nfrom 191000 to 650000:\nspeaking is now less than 16500\n"
+   }
+  },
+  {
+   "subject": "MM18",
+   "cnt": "Acquisition 283 Data.cnt",
+   "n_samples_1k": 2096400,
+   "duration_s": 2096.4,
+   "meas_date": "2014-10-10 13:59:23+00:00",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 132,
+   "n_labels": 132,
+   "n_speaking_inds": 264,
+   "hint_file_matches_labels": true,
+   "p_file_len": 134,
+   "p_file_vs_labels_ops": [
+    [
+     "delete",
+     34,
+     35,
+     34,
+     34
+    ],
+    [
+     "delete",
+     125,
+     126,
+     124,
+     124
+    ]
+   ],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 84,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/tiy/": 12,
+    "/iy/": 12,
+    "/piy/": 12,
+    "/m/": 12,
+    "/n/": 12,
+    "/diy/": 12,
+    "/uw/": 12,
+    "pot": 12,
+    "knew": 12,
+    "pat": 12,
+    "gnaw": 12
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": -0.4142726788345443,
+   "heo_f7f8_corr": -0.29035650404459973,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": 4036.0488739237185,
+      "think": 4049.140939638018,
+      "stimulus": 4082.542491909116
+     },
+     "within_sd": 31.00196312349509,
+     "separation": 0.6314204862799124
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 10068.218151787296,
+      "think": 10132.251780889928,
+      "stimulus": 10144.378726375287
+     },
+     "within_sd": 49.058135494955145,
+     "separation": 0.681088005523015
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": 8333.43552114442,
+      "think": 8188.080022316425,
+      "stimulus": 8013.435222627595
+     },
+     "within_sd": 115.09530969018203,
+     "separation": 1.1366393182109331,
+     "rr_cv": 1.1321557077540303,
+     "hr_bpm": 97.5609756097561
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 15776.778420712797,
+      "think": 22020.85453145206,
+      "stimulus": 14917.821416957302
+     },
+     "within_sd": 169.01096718998951,
+     "separation": 18.72912395706776
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 1.0,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9772727272727273,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     -5.0,
+     -14.45,
+     0.0
+    ],
+    "perceived": [
+     4.0,
+     1.0,
+     5.0
+    ],
+    "imagined": [
+     -4.0,
+     -17.0,
+     -2.0
+    ],
+    "overt": [
+     -72.0,
+     -90.45,
+     -62.0
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 62.0,
+    "perceived": 53.0,
+    "imagined": 62.0,
+    "overt": 56.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.971,
+     4.988,
+     5.005,
+     5.022,
+     5.022
+    ],
+    "perceived": [
+     1.994,
+     1.995,
+     2.012,
+     2.029,
+     2.045
+    ],
+    "imagined": [
+     4.974,
+     4.991,
+     5.008,
+     5.025,
+     5.041
+    ],
+    "overt": [
+     1.657,
+     2.151,
+     2.409,
+     5.899,
+     76.043
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.012,
+    "word": 2.012
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121
+   ],
+   "avg_ref_residual_ratio_before": 2.4674865502045333e-05,
+   "bad_channels_pass1": [],
+   "bad_channels": [],
+   "car_channels_excluded": [],
+   "car_n_channels": 64,
+   "common_mode_removed_sd_uV": [
+    0.0
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 18.43,
+    "FPZ": 18.26,
+    "FP2": 18.43,
+    "AF3": 12.39,
+    "AF4": 11.3,
+    "F7": 10.89,
+    "F5": 9.61,
+    "F3": 7.98,
+    "F1": 7.09,
+    "FZ": 7.76,
+    "F2": 8.78,
+    "F4": 8.48,
+    "F6": 10.0,
+    "F8": 13.57,
+    "FT7": 10.76,
+    "FC5": 7.91,
+    "FC3": 6.37,
+    "FC1": 6.77,
+    "FCZ": 7.52,
+    "FC2": 6.36,
+    "FC4": 6.82,
+    "FC6": 7.5,
+    "FT8": 9.54,
+    "T7": 9.58,
+    "C5": 6.97,
+    "C3": 7.29,
+    "C1": 6.51,
+    "CZ": 6.37,
+    "C2": 5.64,
+    "C4": 5.44,
+    "C6": 6.95,
+    "T8": 9.42,
+    "M1": 7.64,
+    "TP7": 8.47,
+    "CP5": 7.91,
+    "CP3": 8.08,
+    "CP1": 7.16,
+    "CPZ": 8.51,
+    "CP2": 7.87,
+    "CP4": 6.19,
+    "CP6": 8.07,
+    "TP8": 8.8,
+    "M2": 7.65,
+    "P7": 8.87,
+    "P5": 7.79,
+    "P3": 8.82,
+    "P1": 9.19,
+    "PZ": 9.39,
+    "P2": 7.68,
+    "P4": 7.31,
+    "P6": 7.09,
+    "P8": 8.66,
+    "PO7": 8.86,
+    "PO5": 8.84,
+    "PO3": 9.86,
+    "POZ": 9.37,
+    "PO4": 8.3,
+    "PO6": 8.07,
+    "PO8": 9.16,
+    "CB1": 13.86,
+    "O1": 10.51,
+    "OZ": 9.84,
+    "O2": 9.57,
+    "CB2": 11.17
+   },
+   "chan_sd_uV": {
+    "FP1": 18.43,
+    "FPZ": 18.26,
+    "FP2": 18.43,
+    "AF3": 12.39,
+    "AF4": 11.3,
+    "F7": 10.89,
+    "F5": 9.61,
+    "F3": 7.98,
+    "F1": 7.09,
+    "FZ": 7.76,
+    "F2": 8.78,
+    "F4": 8.48,
+    "F6": 10.0,
+    "F8": 13.57,
+    "FT7": 10.76,
+    "FC5": 7.91,
+    "FC3": 6.37,
+    "FC1": 6.77,
+    "FCZ": 7.52,
+    "FC2": 6.36,
+    "FC4": 6.82,
+    "FC6": 7.5,
+    "FT8": 9.54,
+    "T7": 9.58,
+    "C5": 6.97,
+    "C3": 7.29,
+    "C1": 6.51,
+    "CZ": 6.37,
+    "C2": 5.64,
+    "C4": 5.44,
+    "C6": 6.95,
+    "T8": 9.42,
+    "M1": 7.64,
+    "TP7": 8.47,
+    "CP5": 7.91,
+    "CP3": 8.08,
+    "CP1": 7.16,
+    "CPZ": 8.51,
+    "CP2": 7.87,
+    "CP4": 6.19,
+    "CP6": 8.07,
+    "TP8": 8.8,
+    "M2": 7.65,
+    "P7": 8.87,
+    "P5": 7.79,
+    "P3": 8.82,
+    "P1": 9.19,
+    "PZ": 9.39,
+    "P2": 7.68,
+    "P4": 7.31,
+    "P6": 7.09,
+    "P8": 8.66,
+    "PO7": 8.86,
+    "PO5": 8.84,
+    "PO3": 9.86,
+    "POZ": 9.37,
+    "PO4": 8.3,
+    "PO6": 8.07,
+    "PO8": 9.16,
+    "CB1": 13.86,
+    "O1": 10.51,
+    "OZ": 9.84,
+    "O2": 9.57,
+    "CB2": 11.17
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     0.009,
+     "FP1"
+    ],
+    [
+     0.009,
+     "F8"
+    ],
+    [
+     0.009,
+     "F6"
+    ],
+    [
+     0.008,
+     "FPZ"
+    ],
+    [
+     0.006,
+     "FT8"
+    ]
+   ],
+   "bad_fraction": 0.030303030303030304,
+   "bad_timing_fraction": 0.005681818181818182,
+   "bad_artifact_fraction": 0.02462121212121212,
+   "bad_by_condition": {
+    "imagined": 0.0227,
+    "overt": 0.0152,
+    "perceived": 0.0303,
+    "rest": 0.053
+   },
+   "extra_files": {
+    "MM18.txt": "/tiy/ tee\n/iy/ ee\n/piy/ pea\n/tiy/ tee\n/m/ mmm\n/tiy/ tee\n/m/ mmm\n/n/ nnn\n/diy/ dee\n/diy/ dee\n/m/ mmm\n/n/ nnn\n/piy/ pea\n/tiy/ tee\n/diy/ dee\n/n/ nnn\n/n/ nnn\n/tiy/ tee\n/tiy/ tee\n/piy/ pea\n/piy/ pea\n/m/ mmm\n/n/ nnn\n/tiy/ tee\n/m/ mmm\n/piy/ pea\n/uw/ ooh\n/m/ mmm\n/m/ mmm\n/n/ nnn\n/piy/ pea\n/uw/ ooh\n/iy/ ee\n/piy/ pea\n/uw/ ooh\n/m/ mmm\n/m/ mmm\n/n/ nnn\n/piy/ pea\n/piy/ pea\n/iy/ ee\n/piy/ pea\n/iy/ ee\n/m/ mmm\n/iy/ ee\n/uw/ ooh\n/diy/ dee\n/n/ nnn\n/diy/ dee\n/tiy/ tee\n/diy/ dee\n/uw/ ooh\n/diy/ dee\n/iy/ ee\n/m/ mmm\n/n/ nnn\n/uw/ ooh\n/iy/ ee\n/tiy/ tee\n/diy/ dee\n/uw/ ooh\n/uw/ ooh\n/diy/ dee\n/iy/ ee\n/m/ mmm\n/n/ nnn\n/uw/ ooh\n/iy/ ee\n/piy/ pea\n/tiy/ tee\n/iy/ ee\n/diy/ dee\n/n/ nnn\n/diy/ dee\n/iy/ ee\n/uw/ ooh\n/tiy/ tee\n/diy/ dee\n/tiy/ tee\n/iy/ ee\n/uw/ ooh\n/uw/ ooh\n/n/ nnn\n/piy/ pea\npot\nknew\npot\npat\npot\npat\npat\npat\ngnaw\npot\nknew\nknew\npot\ngnaw\nknew\npat\nknew\ngnaw\npot\npot\npot\ngnaw\npot\npat\nknew\ngnaw\ngnaw\nknew\ngnaw\npat\nknew\npot\ngnaw\npat\npat\nknew\nknew\nknew\ngnaw\npot\npat\nknew\npat\ngnaw\npot\ngnaw\ngnaw\npat\n",
+    "MM18_p.txt": "/tiy/\n/iy/\n/piy/\n/tiy/\n/m/\n/tiy/\n/m/\n/n/\n/diy/\n/diy/\n/m/\n/n/\n/piy/\n/tiy/\n/diy/\n/n/\n/n/\n/tiy/\n/tiy/\n/piy/\n/piy/\n/m/\n/n/\n/tiy/\n/m/\n/piy/\n/uw/\n/m/\n/m/\n/n/\n/piy/\n/uw/\n/iy/\n/piy/\n/uw/\n/uw/\n/m/\n/m/\n/n/\n/piy/\n/piy/\n/iy/\n/piy/\n/iy/\n/m/\n/iy/\n/uw/\n/diy/\n/n/\n/diy/\n/tiy/\n/diy/\n/uw/\n/diy/\n/iy/\n/m/\n/n/\n/uw/\n/iy/\n/tiy/\n/diy/\n/uw/\n/uw/\n/diy/\n/iy/\n/m/\n/n/\n/uw/\n/iy/\n/piy/\n/tiy/\n/iy/\n/diy/\n/n/\n/diy/\n/iy/\n/uw/\n/tiy/\n/diy/\n/tiy/\n/iy/\n/uw/\n/uw/\n/n/\n/piy/\npot\nknew\npot\npat\npot\npat\npat\npat\ngnaw\npot\nknew\nknew\npot\ngnaw\nknew\npat\nknew\ngnaw\npot\npot\npot\ngnaw\npot\npat\nknew\ngnaw\ngnaw\nknew\ngnaw\npat\nknew\npot\ngnaw\npat\npat\nknew\nknew\nknew\ngnaw\npot\npot\npat\nknew\npat\ngnaw\npot\ngnaw\ngnaw\npat\n",
+    "MM18_ind.txt": "131\n",
+    "colour_inds.txt": "initially:\nspeaking = colour < 15400;\nclearing = (colour > 15400) & (colour < 19000);\nthinking = colour > 19000;\n\nI still need to remove the extra prompts.\n"
+   }
+  },
+  {
+   "subject": "MM19",
+   "cnt": "Acquisition 283 Data.cnt",
+   "n_samples_1k": 2401700,
+   "duration_s": 2401.7,
+   "meas_date": "None",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 132,
+   "n_labels": 132,
+   "n_speaking_inds": 264,
+   "hint_file_matches_labels": true,
+   "p_file_len": 134,
+   "p_file_vs_labels_ops": [
+    [
+     "delete",
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     "delete",
+     35,
+     36,
+     34,
+     34
+    ]
+   ],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 84,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/uw/": 12,
+    "/n/": 12,
+    "/iy/": 12,
+    "/m/": 12,
+    "/piy/": 12,
+    "/diy/": 12,
+    "/tiy/": 12,
+    "pot": 12,
+    "knew": 12,
+    "gnaw": 12,
+    "pat": 12
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": -0.10608398612040502,
+   "heo_f7f8_corr": -0.6298009726314727,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": 4442.070758063346,
+      "think": 4486.214518100022,
+      "stimulus": 4487.976911561564
+     },
+     "within_sd": 12.469903773982598,
+     "separation": 1.7030732496663057
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 5317.896384950726,
+      "think": 5409.0373039618125,
+      "stimulus": 5432.787653943523
+     },
+     "within_sd": 89.3893680633222,
+     "separation": 0.5539893594957641
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": 4910.867418833077,
+      "think": 4854.974369052797,
+      "stimulus": 4782.5483901333055
+     },
+     "within_sd": 254.73646163229702,
+     "separation": 0.20621610905869125,
+     "rr_cv": 0.6821743857381884,
+     "hr_bpm": 84.03361344537815
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 15210.966196060179,
+      "think": 21142.343352623284,
+      "stimulus": 14422.672777762635
+     },
+     "within_sd": 160.0376010836299,
+     "separation": 18.7405736518251
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 1.0,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9772727272727273,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     -8.0,
+     -14.0,
+     -2.0
+    ],
+    "perceived": [
+     5.0,
+     3.0,
+     6.0
+    ],
+    "imagined": [
+     -10.0,
+     -17.0,
+     -7.0
+    ],
+    "overt": [
+     -66.5,
+     -78.0,
+     -58.0
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 62.0,
+    "perceived": 53.0,
+    "imagined": 61.0,
+    "overt": 55.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.971,
+     4.988,
+     5.005,
+     5.022,
+     5.022
+    ],
+    "perceived": [
+     1.994,
+     1.995,
+     2.011,
+     2.028,
+     2.029
+    ],
+    "imagined": [
+     4.974,
+     4.991,
+     5.008,
+     5.025,
+     5.025
+    ],
+    "overt": [
+     2.057,
+     2.158,
+     2.45,
+     3.038,
+     224.742
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.011,
+    "word": 2.011
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121
+   ],
+   "avg_ref_residual_ratio_before": 2.288668319019294e-05,
+   "bad_channels_pass1": [],
+   "bad_channels": [],
+   "car_channels_excluded": [],
+   "car_n_channels": 64,
+   "common_mode_removed_sd_uV": [
+    0.0
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 34.53,
+    "FPZ": 34.73,
+    "FP2": 36.28,
+    "AF3": 18.43,
+    "AF4": 19.1,
+    "F7": 9.3,
+    "F5": 8.73,
+    "F3": 8.95,
+    "F1": 8.21,
+    "FZ": 8.94,
+    "F2": 9.48,
+    "F4": 10.45,
+    "F6": 11.65,
+    "F8": 12.83,
+    "FT7": 6.5,
+    "FC5": 5.13,
+    "FC3": 5.49,
+    "FC1": 5.88,
+    "FCZ": 6.22,
+    "FC2": 5.56,
+    "FC4": 5.11,
+    "FC6": 5.59,
+    "FT8": 6.39,
+    "T7": 7.47,
+    "C5": 5.79,
+    "C3": 5.56,
+    "C1": 5.94,
+    "CZ": 6.07,
+    "C2": 5.37,
+    "C4": 4.99,
+    "C6": 6.0,
+    "T8": 7.75,
+    "M1": 7.09,
+    "TP7": 7.97,
+    "CP5": 6.52,
+    "CP3": 6.71,
+    "CP1": 6.81,
+    "CPZ": 7.01,
+    "CP2": 6.74,
+    "CP4": 6.42,
+    "CP6": 6.88,
+    "TP8": 8.42,
+    "M2": 7.25,
+    "P7": 8.47,
+    "P5": 7.67,
+    "P3": 8.07,
+    "P1": 9.09,
+    "PZ": 8.03,
+    "P2": 7.93,
+    "P4": 7.5,
+    "P6": 7.53,
+    "P8": 10.37,
+    "PO7": 9.22,
+    "PO5": 9.25,
+    "PO3": 9.27,
+    "POZ": 9.63,
+    "PO4": 9.66,
+    "PO6": 9.86,
+    "PO8": 11.31,
+    "CB1": 9.47,
+    "O1": 9.41,
+    "OZ": 9.02,
+    "O2": 10.22,
+    "CB2": 11.75
+   },
+   "chan_sd_uV": {
+    "FP1": 34.53,
+    "FPZ": 34.73,
+    "FP2": 36.28,
+    "AF3": 18.43,
+    "AF4": 19.1,
+    "F7": 9.3,
+    "F5": 8.73,
+    "F3": 8.95,
+    "F1": 8.21,
+    "FZ": 8.94,
+    "F2": 9.48,
+    "F4": 10.45,
+    "F6": 11.65,
+    "F8": 12.83,
+    "FT7": 6.5,
+    "FC5": 5.13,
+    "FC3": 5.49,
+    "FC1": 5.88,
+    "FCZ": 6.22,
+    "FC2": 5.56,
+    "FC4": 5.11,
+    "FC6": 5.59,
+    "FT8": 6.39,
+    "T7": 7.47,
+    "C5": 5.79,
+    "C3": 5.56,
+    "C1": 5.94,
+    "CZ": 6.07,
+    "C2": 5.37,
+    "C4": 4.99,
+    "C6": 6.0,
+    "T8": 7.75,
+    "M1": 7.09,
+    "TP7": 7.97,
+    "CP5": 6.52,
+    "CP3": 6.71,
+    "CP1": 6.81,
+    "CPZ": 7.01,
+    "CP2": 6.74,
+    "CP4": 6.42,
+    "CP6": 6.88,
+    "TP8": 8.42,
+    "M2": 7.25,
+    "P7": 8.47,
+    "P5": 7.67,
+    "P3": 8.07,
+    "P1": 9.09,
+    "PZ": 8.03,
+    "P2": 7.93,
+    "P4": 7.5,
+    "P6": 7.53,
+    "P8": 10.37,
+    "PO7": 9.22,
+    "PO5": 9.25,
+    "PO3": 9.27,
+    "POZ": 9.63,
+    "PO4": 9.66,
+    "PO6": 9.86,
+    "PO8": 11.31,
+    "CB1": 9.47,
+    "O1": 9.41,
+    "OZ": 9.02,
+    "O2": 10.22,
+    "CB2": 11.75
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     0.011,
+     "M2"
+    ],
+    [
+     0.006,
+     "FC4"
+    ],
+    [
+     0.006,
+     "F6"
+    ],
+    [
+     0.006,
+     "C4"
+    ],
+    [
+     0.004,
+     "FT8"
+    ]
+   ],
+   "bad_fraction": 0.01893939393939394,
+   "bad_timing_fraction": 0.005681818181818182,
+   "bad_artifact_fraction": 0.017045454545454544,
+   "bad_by_condition": {
+    "imagined": 0.0,
+    "overt": 0.0227,
+    "perceived": 0.0,
+    "rest": 0.053
+   },
+   "extra_files": {
+    "MM19.txt": "/uw/ ooh\n/n/ nnn\n/iy/ ee\n/m/ mmm\n/m/ mmm\n/n/ nnn\n/iy/ ee\n/piy/ pea\n/piy/ pea\n/n/ nnn\n/piy/ pea\n/uw/ ooh\n/uw/ ooh\n/piy/ pea\n/iy/ ee\n/uw/ ooh\n/diy/ dee\n/n/ nnn\n/n/ nnn\n/diy/ dee\n/diy/ dee\n/iy/ ee\n/m/ mmm\n/iy/ ee\n/n/ nnn\n/n/ nnn\n/diy/ dee\n/piy/ pea\n/iy/ ee\n/uw/ ooh\n/iy/ ee\n/tiy/ tee\n/m/ mmm\n/n/ nnn\n/m/ mmm\n/m/ mmm\n/diy/ dee\n/tiy/ tee\n/diy/ dee\n/tiy/ tee\n/piy/ pea\n/piy/ pea\n/uw/ ooh\n/n/ nnn\n/piy/ pea\n/tiy/ tee\n/n/ nnn\n/tiy/ tee\n/iy/ ee\n/uw/ ooh\n/m/ mmm\n/m/ mmm\n/iy/ ee\n/m/ mmm\n/piy/ pea\n/m/ mmm\n/uw/ ooh\n/tiy/ tee\n/diy/ dee\n/iy/ ee\n/tiy/ tee\n/uw/ ooh\n/diy/ dee\n/tiy/ tee\n/m/ mmm\n/tiy/ tee\n/piy/ pea\n/tiy/ tee\n/m/ mmm\n/piy/ pea\n/diy/ dee\n/n/ nnn\n/diy/ dee\n/tiy/ tee\n/piy/ pea\n/uw/ ooh\n/diy/ dee\n/tiy/ tee\n/n/ nnn\n/uw/ ooh\n/uw/ ooh\n/iy/ ee\n/diy/ dee\n/iy/ ee\npot\nknew\ngnaw\npot\npot\ngnaw\nknew\nknew\npot\nknew\ngnaw\npot\nknew\npat\npot\npat\ngnaw\nknew\nknew\npot\ngnaw\nknew\npot\nknew\nknew\ngnaw\ngnaw\npat\npat\ngnaw\nknew\npat\npot\ngnaw\npot\npot\ngnaw\npat\npat\npat\npat\ngnaw\npat\nknew\npot\npat\npat\ngnaw\n",
+    "MM19_p.txt": "/uw/\n/n/\n/n/\n/iy/\n/m/\n/m/\n/n/\n/iy/\n/piy/\n/piy/\n/n/\n/piy/\n/uw/\n/uw/\n/piy/\n/iy/\n/uw/\n/diy/\n/n/\n/n/\n/diy/\n/diy/\n/iy/\n/m/\n/iy/\n/n/\n/n/\n/diy/\n/piy/\n/iy/\n/uw/\n/iy/\n/tiy/\n/m/\n/n/\n/m/\n/m/\n/m/\n/diy/\n/tiy/\n/diy/\n/tiy/\n/piy/\n/piy/\n/uw/\n/n/\n/piy/\n/tiy/\n/n/\n/tiy/\n/iy/\n/uw/\n/m/\n/m/\n/iy/\n/m/\n/piy/\n/m/\n/uw/\n/tiy/\n/diy/\n/iy/\n/tiy/\n/uw/\n/diy/\n/tiy/\n/m/\n/tiy/\n/piy/\n/tiy/\n/m/\n/piy/\n/diy/\n/n/\n/diy/\n/tiy/\n/piy/\n/uw/\n/diy/\n/tiy/\n/n/\n/uw/\n/uw/\n/iy/\n/diy/\n/iy/\npot\nknew\ngnaw\npot\npot\ngnaw\nknew\nknew\npot\nknew\ngnaw\npot\nknew\npat\npot\npat\ngnaw\nknew\nknew\npot\ngnaw\nknew\npot\nknew\nknew\ngnaw\ngnaw\npat\npat\ngnaw\nknew\npat\npot\ngnaw\npot\npot\ngnaw\npat\npat\npat\npat\ngnaw\npat\nknew\npot\npat\npat\ngnaw\n",
+    "MM19_ind.txt": "131\n",
+    "colour_inds.txt": "at the beginning:\nspeaking = colour < 14900;\nclearing = (colour > 14900) & (colour < 19000);\nthinking = colour > 19000;\n"
+   }
+  },
+  {
+   "subject": "MM20",
+   "cnt": "Acquisition 283 Data.cnt",
+   "n_samples_1k": 2133600,
+   "duration_s": 2133.6,
+   "meas_date": "None",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 132,
+   "n_labels": 132,
+   "n_speaking_inds": 264,
+   "hint_file_matches_labels": true,
+   "p_file_len": 132,
+   "p_file_vs_labels_ops": [],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 84,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/tiy/": 12,
+    "/piy/": 12,
+    "/iy/": 12,
+    "/n/": 12,
+    "/diy/": 12,
+    "/uw/": 12,
+    "/m/": 12,
+    "gnaw": 12,
+    "knew": 12,
+    "pat": 12,
+    "pot": 12
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": 0.5033051725969993,
+   "heo_f7f8_corr": 0.7737654967078947,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": -1597.735558133572,
+      "think": -1730.8382262289522,
+      "stimulus": -1670.4552692966536
+     },
+     "within_sd": 23.451752447873336,
+     "separation": 2.3203674329299204
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 9526.995512098074,
+      "think": 9509.875118471682,
+      "stimulus": 9518.938856273888
+     },
+     "within_sd": 73.00120824872661,
+     "separation": 0.0957984287586432
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": -69.32080948725343,
+      "think": -618.3483345061541,
+      "stimulus": -641.4272965025157
+     },
+     "within_sd": 419.26434569031096,
+     "separation": 0.630680236831378,
+     "rr_cv": 0.9867310405720516,
+     "hr_bpm": 95.1625693893735
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 14815.68651968613,
+      "think": 20476.99785914272,
+      "stimulus": 14053.661156315356
+     },
+     "within_sd": 154.19563264719272,
+     "separation": 18.5823498095531
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 0.696969696969697,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9772727272727273,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     -3.0,
+     -14.0,
+     4.0
+    ],
+    "perceived": [
+     2.0,
+     -4.45,
+     6.0
+    ],
+    "imagined": [
+     -18.0,
+     -30.45,
+     -12.0
+    ],
+    "overt": [
+     -81.0,
+     -108.0,
+     -59.0
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 62.0,
+    "perceived": 53.0,
+    "imagined": 61.0,
+    "overt": 55.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.971,
+     4.988,
+     5.005,
+     5.022,
+     5.022
+    ],
+    "perceived": [
+     1.994,
+     1.995,
+     2.011,
+     2.028,
+     2.044
+    ],
+    "imagined": [
+     4.975,
+     4.991,
+     5.008,
+     5.025,
+     5.041
+    ],
+    "overt": [
+     1.924,
+     2.067,
+     2.367,
+     2.808,
+     100.435
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.011,
+    "word": 2.011
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121
+   ],
+   "avg_ref_residual_ratio_before": 2.4868112691644952e-06,
+   "bad_channels_pass1": [
+    "M2"
+   ],
+   "bad_channels": [
+    "M2"
+   ],
+   "car_channels_excluded": [
+    "M2"
+   ],
+   "car_n_channels": 63,
+   "common_mode_removed_sd_uV": [
+    81.87
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 86.86,
+    "FPZ": 85.45,
+    "FP2": 86.52,
+    "AF3": 83.28,
+    "AF4": 83.87,
+    "F7": 82.2,
+    "F5": 83.1,
+    "F3": 82.11,
+    "F1": 82.19,
+    "FZ": 82.09,
+    "F2": 82.26,
+    "F4": 82.68,
+    "F6": 83.53,
+    "F8": 83.41,
+    "FT7": 82.42,
+    "FC5": 82.84,
+    "FC3": 82.34,
+    "FC1": 82.01,
+    "FCZ": 81.95,
+    "FC2": 82.12,
+    "FC4": 82.34,
+    "FC6": 82.43,
+    "FT8": 85.62,
+    "T7": 81.91,
+    "C5": 82.43,
+    "C3": 82.09,
+    "C1": 82.21,
+    "CZ": 82.26,
+    "C2": 82.19,
+    "C4": 82.29,
+    "C6": 82.36,
+    "T8": 82.21,
+    "M1": 82.59,
+    "TP7": 81.97,
+    "CP5": 82.19,
+    "CP3": 82.15,
+    "CP1": 82.08,
+    "CPZ": 81.99,
+    "CP2": 81.99,
+    "CP4": 82.07,
+    "CP6": 82.27,
+    "TP8": 82.22,
+    "M2": 5157.79,
+    "P7": 81.85,
+    "P5": 81.97,
+    "P3": 82.38,
+    "P1": 81.94,
+    "PZ": 82.32,
+    "P2": 82.17,
+    "P4": 82.09,
+    "P6": 82.48,
+    "P8": 82.31,
+    "PO7": 81.95,
+    "PO5": 82.21,
+    "PO3": 82.04,
+    "POZ": 82.1,
+    "PO4": 82.15,
+    "PO6": 82.13,
+    "PO8": 82.14,
+    "CB1": 82.08,
+    "O1": 82.23,
+    "OZ": 82.34,
+    "O2": 82.2,
+    "CB2": 82.2
+   },
+   "chan_sd_uV": {
+    "FP1": 32.92,
+    "FPZ": 31.26,
+    "FP2": 34.45,
+    "AF3": 18.71,
+    "AF4": 23.0,
+    "F7": 14.17,
+    "F5": 21.29,
+    "F3": 10.96,
+    "F1": 8.71,
+    "FZ": 9.23,
+    "F2": 11.19,
+    "F4": 16.96,
+    "F6": 23.84,
+    "F8": 16.1,
+    "FT7": 12.02,
+    "FC5": 12.33,
+    "FC3": 7.86,
+    "FC1": 7.04,
+    "FCZ": 6.71,
+    "FC2": 8.45,
+    "FC4": 10.63,
+    "FC6": 9.71,
+    "FT8": 13.5,
+    "T7": 11.08,
+    "C5": 12.15,
+    "C3": 7.99,
+    "C1": 7.78,
+    "CZ": 6.96,
+    "C2": 7.29,
+    "C4": 7.69,
+    "C6": 10.43,
+    "T8": 8.92,
+    "M1": 7.5,
+    "TP7": 8.24,
+    "CP5": 8.21,
+    "CP3": 8.26,
+    "CP1": 6.55,
+    "CPZ": 6.0,
+    "CP2": 7.58,
+    "CP4": 8.12,
+    "CP6": 8.54,
+    "TP8": 8.85,
+    "M2": 5239.66,
+    "P7": 9.47,
+    "P5": 7.24,
+    "P3": 13.44,
+    "P1": 7.31,
+    "PZ": 8.62,
+    "P2": 7.63,
+    "P4": 8.77,
+    "P6": 10.87,
+    "P8": 11.51,
+    "PO7": 8.98,
+    "PO5": 11.25,
+    "PO3": 8.27,
+    "POZ": 8.98,
+    "PO4": 9.51,
+    "PO6": 9.54,
+    "PO8": 9.57,
+    "CB1": 11.42,
+    "O1": 10.68,
+    "OZ": 9.18,
+    "O2": 10.12,
+    "CB2": 10.27
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     0.911,
+     "M2"
+    ],
+    [
+     0.028,
+     "FC4"
+    ],
+    [
+     0.023,
+     "F6"
+    ],
+    [
+     0.021,
+     "FC6"
+    ],
+    [
+     0.019,
+     "F8"
+    ]
+   ],
+   "bad_fraction": 0.04924242424242424,
+   "bad_timing_fraction": 0.005681818181818182,
+   "bad_artifact_fraction": 0.04924242424242424,
+   "bad_by_condition": {
+    "imagined": 0.0227,
+    "overt": 0.1136,
+    "perceived": 0.0152,
+    "rest": 0.0455
+   },
+   "extra_files": {
+    "MM20.txt": "/tiy/ tee\n/tiy/ tee\n/piy/ pea\n/iy/ ee\n/piy/ pea\n/n/ nnn\n/diy/ dee\n/diy/ dee\n/tiy/ tee\n/uw/ ooh\n/piy/ pea\n/tiy/ tee\n/piy/ pea\n/iy/ ee\n/tiy/ tee\n/diy/ dee\n/m/ mmm\n/uw/ ooh\n/iy/ ee\n/m/ mmm\n/diy/ dee\n/n/ nnn\n/uw/ ooh\n/n/ nnn\n/n/ nnn\n/piy/ pea\n/tiy/ tee\n/uw/ ooh\n/uw/ ooh\n/tiy/ tee\n/piy/ pea\n/piy/ pea\n/uw/ ooh\n/iy/ ee\n/uw/ ooh\n/iy/ ee\n/m/ mmm\n/iy/ ee\n/m/ mmm\n/piy/ pea\n/iy/ ee\n/m/ mmm\n/diy/ dee\n/iy/ ee\n/m/ mmm\n/n/ nnn\n/uw/ ooh\n/tiy/ tee\n/diy/ dee\n/diy/ dee\n/m/ mmm\n/uw/ ooh\n/iy/ ee\n/iy/ ee\n/n/ nnn\n/tiy/ tee\n/piy/ pea\n/m/ mmm\n/diy/ dee\n/m/ mmm\n/n/ nnn\n/tiy/ tee\n/m/ mmm\n/n/ nnn\n/tiy/ tee\n/m/ mmm\n/iy/ ee\n/diy/ dee\n/m/ mmm\n/n/ nnn\n/n/ nnn\n/uw/ ooh\n/n/ nnn\n/piy/ pea\n/diy/ dee\n/diy/ dee\n/iy/ ee\n/piy/ pea\n/uw/ ooh\n/uw/ ooh\n/diy/ dee\n/piy/ pea\n/n/ nnn\n/tiy/ tee\ngnaw\nknew\npat\nknew\nknew\nknew\nknew\nknew\ngnaw\nknew\npat\npot\npot\npot\npat\npot\npat\npat\npat\ngnaw\ngnaw\npot\ngnaw\ngnaw\npot\npot\npot\ngnaw\ngnaw\npot\npat\npat\nknew\nknew\ngnaw\npat\npat\npat\npot\npot\nknew\nknew\npot\npat\ngnaw\nknew\ngnaw\ngnaw\n",
+    "MM20_p.txt": "/tiy/\n/tiy/\n/piy/\n/iy/\n/piy/\n/n/\n/diy/\n/diy/\n/tiy/\n/uw/\n/piy/\n/tiy/\n/piy/\n/iy/\n/tiy/\n/diy/\n/m/\n/uw/\n/iy/\n/m/\n/diy/\n/n/\n/uw/\n/n/\n/n/\n/piy/\n/tiy/\n/uw/\n/uw/\n/tiy/\n/piy/\n/piy/\n/uw/\n/iy/\n/uw/\n/iy/\n/m/\n/iy/\n/m/\n/piy/\n/iy/\n/m/\n/diy/\n/iy/\n/m/\n/n/\n/uw/\n/tiy/\n/diy/\n/diy/\n/m/\n/uw/\n/iy/\n/iy/\n/n/\n/tiy/\n/piy/\n/m/\n/diy/\n/m/\n/n/\n/tiy/\n/m/\n/n/\n/tiy/\n/m/\n/iy/\n/diy/\n/m/\n/n/\n/n/\n/uw/\n/n/\n/piy/\n/diy/\n/diy/\n/iy/\n/piy/\n/uw/\n/uw/\n/diy/\n/piy/\n/n/\n/tiy/\ngnaw\nknew\npat\nknew\nknew\nknew\nknew\nknew\ngnaw\nknew\npat\npot\npot\npot\npat\npot\npat\npat\npat\ngnaw\ngnaw\npot\ngnaw\ngnaw\npot\npot\npot\ngnaw\ngnaw\npot\npat\npat\nknew\nknew\ngnaw\npat\npat\npat\npot\npot\nknew\nknew\npot\npat\ngnaw\nknew\ngnaw\ngnaw\n",
+    "MM20_ind.txt": "131\n",
+    "colour_inds.txt": "initial values:\n\n% The different conditions during the EEG recording.\nspeaking = colour < 14500;\nclearing = (colour > 14500) & (colour < 19000);\nthinking = colour > 19000;\n"
+   }
+  },
+  {
+   "subject": "MM21",
+   "cnt": "Acquisition 01 Data.cnt",
+   "n_samples_1k": 2072700,
+   "duration_s": 2072.7,
+   "meas_date": "None",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 132,
+   "n_labels": 132,
+   "n_speaking_inds": 264,
+   "hint_file_matches_labels": true,
+   "p_file_len": 133,
+   "p_file_vs_labels_ops": [
+    [
+     "delete",
+     57,
+     58,
+     57,
+     57
+    ]
+   ],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "131",
+   "first_word_trial": 84,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/uw/": 12,
+    "/n/": 12,
+    "/diy/": 12,
+    "/m/": 12,
+    "/piy/": 12,
+    "/iy/": 12,
+    "/tiy/": 12,
+    "pot": 12,
+    "pat": 12,
+    "gnaw": 12,
+    "knew": 12
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": 0.8013854105292733,
+   "heo_f7f8_corr": 0.11386666863714044,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": -4762.9942150600245,
+      "think": -4735.97084864974,
+      "stimulus": -4676.720858942716
+     },
+     "within_sd": 29.3799569148088,
+     "separation": 1.2263707849439125
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 21732.493391744792,
+      "think": 21828.837567642327,
+      "stimulus": 21762.244271845557
+     },
+     "within_sd": 37.24593050926403,
+     "separation": 1.0814484514221976
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": 981.2335405871271,
+      "think": -1217.394264433533,
+      "stimulus": -1260.0274015031755
+     },
+     "within_sd": 247.77317589434355,
+     "separation": 4.224172112740234,
+     "rr_cv": 0.8997544297422928,
+     "hr_bpm": 77.92207792207792
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 12878.060793969778,
+      "think": 17968.52449888363,
+      "stimulus": 12144.569419976324
+     },
+     "within_sd": 137.45616241804285,
+     "separation": 18.84180651064802
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 1.0,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 0.9772727272727273,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     -2.0,
+     -11.45,
+     5.449999999999989
+    ],
+    "perceived": [
+     2.0,
+     -9.45,
+     4.0
+    ],
+    "imagined": [
+     -10.0,
+     -17.45,
+     -4.0
+    ],
+    "overt": [
+     -85.5,
+     -137.45,
+     -68.55000000000001
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 64.0,
+    "perceived": 55.0,
+    "imagined": 64.0,
+    "overt": 57.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.972,
+     4.988,
+     5.005,
+     5.021,
+     5.022
+    ],
+    "perceived": [
+     1.994,
+     1.995,
+     2.012,
+     2.028,
+     2.078
+    ],
+    "imagined": [
+     4.974,
+     4.991,
+     5.008,
+     5.025,
+     5.042
+    ],
+    "overt": [
+     1.907,
+     2.108,
+     2.342,
+     2.731,
+     31.716
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.012,
+    "word": 2.011
+   },
+   "rest_onset_not_found_trial_index": [
+    41,
+    81,
+    121
+   ],
+   "avg_ref_residual_ratio_before": 2.8592354740925738e-05,
+   "bad_channels_pass1": [],
+   "bad_channels": [],
+   "car_channels_excluded": [],
+   "car_n_channels": 64,
+   "common_mode_removed_sd_uV": [
+    0.0
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 15.69,
+    "FPZ": 15.5,
+    "FP2": 19.8,
+    "AF3": 12.51,
+    "AF4": 13.29,
+    "F7": 10.76,
+    "F5": 12.05,
+    "F3": 10.19,
+    "F1": 8.12,
+    "FZ": 7.64,
+    "F2": 7.51,
+    "F4": 8.7,
+    "F6": 9.63,
+    "F8": 8.3,
+    "FT7": 8.3,
+    "FC5": 8.99,
+    "FC3": 7.76,
+    "FC1": 4.93,
+    "FCZ": 4.72,
+    "FC2": 4.61,
+    "FC4": 4.97,
+    "FC6": 5.74,
+    "FT8": 7.92,
+    "T7": 14.52,
+    "C5": 6.05,
+    "C3": 4.72,
+    "C1": 4.04,
+    "CZ": 4.09,
+    "C2": 4.33,
+    "C4": 4.37,
+    "C6": 5.69,
+    "T8": 11.1,
+    "M1": 4.96,
+    "TP7": 13.35,
+    "CP5": 5.71,
+    "CP3": 4.42,
+    "CP1": 4.06,
+    "CPZ": 4.47,
+    "CP2": 4.4,
+    "CP4": 4.64,
+    "CP6": 5.46,
+    "TP8": 8.12,
+    "M2": 5.01,
+    "P7": 7.93,
+    "P5": 5.66,
+    "P3": 4.88,
+    "P1": 4.64,
+    "PZ": 4.84,
+    "P2": 4.75,
+    "P4": 5.07,
+    "P6": 5.73,
+    "P8": 9.02,
+    "PO7": 7.54,
+    "PO5": 6.05,
+    "PO3": 5.64,
+    "POZ": 5.86,
+    "PO4": 6.02,
+    "PO6": 6.11,
+    "PO8": 7.19,
+    "CB1": 7.51,
+    "O1": 6.2,
+    "OZ": 6.41,
+    "O2": 6.34,
+    "CB2": 6.94
+   },
+   "chan_sd_uV": {
+    "FP1": 15.69,
+    "FPZ": 15.5,
+    "FP2": 19.8,
+    "AF3": 12.51,
+    "AF4": 13.29,
+    "F7": 10.76,
+    "F5": 12.05,
+    "F3": 10.19,
+    "F1": 8.12,
+    "FZ": 7.64,
+    "F2": 7.51,
+    "F4": 8.7,
+    "F6": 9.63,
+    "F8": 8.3,
+    "FT7": 8.3,
+    "FC5": 8.99,
+    "FC3": 7.76,
+    "FC1": 4.93,
+    "FCZ": 4.72,
+    "FC2": 4.61,
+    "FC4": 4.97,
+    "FC6": 5.74,
+    "FT8": 7.92,
+    "T7": 14.52,
+    "C5": 6.05,
+    "C3": 4.72,
+    "C1": 4.04,
+    "CZ": 4.09,
+    "C2": 4.33,
+    "C4": 4.37,
+    "C6": 5.69,
+    "T8": 11.1,
+    "M1": 4.96,
+    "TP7": 13.35,
+    "CP5": 5.71,
+    "CP3": 4.42,
+    "CP1": 4.06,
+    "CPZ": 4.47,
+    "CP2": 4.4,
+    "CP4": 4.64,
+    "CP6": 5.46,
+    "TP8": 8.12,
+    "M2": 5.01,
+    "P7": 7.93,
+    "P5": 5.66,
+    "P3": 4.88,
+    "P1": 4.64,
+    "PZ": 4.84,
+    "P2": 4.75,
+    "P4": 5.07,
+    "P6": 5.73,
+    "P8": 9.02,
+    "PO7": 7.54,
+    "PO5": 6.05,
+    "PO3": 5.64,
+    "POZ": 5.86,
+    "PO4": 6.02,
+    "PO6": 6.11,
+    "PO8": 7.19,
+    "CB1": 7.51,
+    "O1": 6.2,
+    "OZ": 6.41,
+    "O2": 6.34,
+    "CB2": 6.94
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     0.002,
+     "FC6"
+    ],
+    [
+     0.0,
+     "TP8"
+    ],
+    [
+     0.0,
+     "TP7"
+    ],
+    [
+     0.0,
+     "T8"
+    ],
+    [
+     0.0,
+     "T7"
+    ]
+   ],
+   "bad_fraction": 0.007575757575757576,
+   "bad_timing_fraction": 0.005681818181818182,
+   "bad_artifact_fraction": 0.001893939393939394,
+   "bad_by_condition": {
+    "imagined": 0.0,
+    "overt": 0.0076,
+    "perceived": 0.0,
+    "rest": 0.0227
+   },
+   "extra_files": {
+    "MM21.txt": "/uw/ ooh\n/n/ nnn\n/diy/ dee\n/diy/ dee\n/uw/ ooh\n/m/ mmm\n/piy/ pea\n/iy/ ee\n/m/ mmm\n/n/ nnn\n/tiy/ tee\n/m/ mmm\n/piy/ pea\n/m/ mmm\n/uw/ ooh\n/uw/ ooh\n/iy/ ee\n/diy/ dee\n/n/ nnn\n/uw/ ooh\n/uw/ ooh\n/piy/ pea\n/iy/ ee\n/tiy/ tee\n/uw/ ooh\n/iy/ ee\n/n/ nnn\n/piy/ pea\n/diy/ dee\n/tiy/ tee\n/uw/ ooh\n/piy/ pea\n/iy/ ee\n/piy/ pea\n/n/ nnn\n/uw/ ooh\n/diy/ dee\n/tiy/ tee\n/m/ mmm\n/n/ nnn\n/n/ nnn\n/m/ mmm\n/m/ mmm\n/n/ nnn\n/n/ nnn\n/tiy/ tee\n/iy/ ee\n/piy/ pea\n/tiy/ tee\n/m/ mmm\n/diy/ dee\n/diy/ dee\n/tiy/ tee\n/diy/ dee\n/n/ nnn\n/piy/ pea\n/diy/ dee\n/n/ nnn\n/iy/ ee\n/piy/ pea\n/tiy/ tee\n/iy/ ee\n/iy/ ee\n/tiy/ tee\n/uw/ ooh\n/tiy/ tee\n/iy/ ee\n/m/ mmm\n/piy/ pea\n/uw/ ooh\n/tiy/ tee\n/iy/ ee\n/m/ mmm\n/diy/ dee\n/m/ mmm\n/iy/ ee\n/piy/ pea\n/diy/ dee\n/n/ nnn\n/piy/ pea\n/uw/ ooh\n/tiy/ tee\n/m/ mmm\n/diy/ dee\npot\npat\ngnaw\npat\ngnaw\ngnaw\nknew\npot\nknew\npat\npot\npat\nknew\npat\ngnaw\npot\ngnaw\nknew\nknew\npat\npot\nknew\npot\ngnaw\nknew\npot\npot\npat\npat\npat\nknew\nknew\ngnaw\npot\ngnaw\nknew\npat\nknew\ngnaw\npot\npat\ngnaw\npat\nknew\ngnaw\ngnaw\npot\npot\n",
+    "MM21_p.txt": "/uw/\n/n/\n/diy/\n/diy/\n/uw/\n/m/\n/piy/\n/iy/\n/m/\n/n/\n/tiy/\n/m/\n/piy/\n/m/\n/uw/\n/uw/\n/iy/\n/diy/\n/n/\n/uw/\n/uw/\n/piy/\n/iy/\n/tiy/\n/uw/\n/iy/\n/n/\n/piy/\n/diy/\n/tiy/\n/uw/\n/piy/\n/iy/\n/piy/\n/n/\n/uw/\n/diy/\n/tiy/\n/m/\n/n/\n/n/\n/m/\n/m/\n/n/\n/n/\n/tiy/\n/iy/\n/piy/\n/tiy/\n/m/\n/diy/\n/diy/\n/tiy/\n/diy/\n/n/\n/piy/\n/diy/\n/n/\n/n/\n/iy/\n/piy/\n/tiy/\n/iy/\n/iy/\n/tiy/\n/uw/\n/tiy/\n/iy/\n/m/\n/piy/\n/uw/\n/tiy/\n/iy/\n/m/\n/diy/\n/m/\n/iy/\n/piy/\n/diy/\n/n/\n/piy/\n/uw/\n/tiy/\n/m/\n/diy/\npot\npat\ngnaw\npat\ngnaw\ngnaw\nknew\npot\nknew\npat\npot\npat\nknew\npat\ngnaw\npot\ngnaw\nknew\nknew\npat\npot\nknew\npot\ngnaw\nknew\npot\npot\npat\npat\npat\nknew\nknew\ngnaw\npot\ngnaw\nknew\npat\nknew\ngnaw\npot\npat\ngnaw\npat\nknew\ngnaw\ngnaw\npot\npot\n",
+    "MM21_ind.txt": "131\n",
+    "colour_inds.txt": "initial thresholds for the different colours:\nspeaking = colour < 12700;\nclearing = (colour > 12700) & (colour < 16000);\nthinking = colour > 16000;\n\nfrom 670000:1300000:\nspeaking = colour < 12500;\nclearing = (colour > 12500) & (colour < 16000);\nthinking = colour > 16000;\n\nfrom 1300000:1900000, till end:\nspeaking = colour < 12400;\nclearing = (colour > 12400) & (colour < 16000);\nthinking = colour > 16000;\n"
+   }
+  },
+  {
+   "subject": "P02",
+   "cnt": "EEG_SPEECH_TEST_20140530.cnt",
+   "n_samples_1k": 2757400,
+   "duration_s": 2757.4,
+   "meas_date": "None",
+   "ch_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2",
+    "VEO",
+    "HEO",
+    "EKG",
+    "EMG",
+    "Trigger"
+   ],
+   "n_trials": 165,
+   "n_labels": 165,
+   "n_speaking_inds": 330,
+   "hint_file_matches_labels": true,
+   "p_file_len": 165,
+   "p_file_vs_labels_ops": [],
+   "p_file_is_labels_plus_deletions": true,
+   "ind_file": "164",
+   "first_word_trial": 105,
+   "blocked_phonemic_then_word": true,
+   "prompt_counts": {
+    "/piy/": 15,
+    "/diy/": 15,
+    "/iy/": 15,
+    "/m/": 15,
+    "/n/": 15,
+    "/tiy/": 15,
+    "/uw/": 15,
+    "pat": 15,
+    "pot": 15,
+    "gnaw": 15,
+    "knew": 15
+   },
+   "ecg_heartbeat_detected": false,
+   "veo_fp1_corr": -0.07553039802815158,
+   "heo_f7f8_corr": -0.7451201204446387,
+   "aux": {
+    "VEO": {
+     "stage_medians": {
+      "rest": 48.172087948769324,
+      "think": 70.49573846161364,
+      "stimulus": 65.96386956050992
+     },
+     "within_sd": 19.72605968552565,
+     "separation": 0.4884202008471633
+    },
+    "HEO": {
+     "stage_medians": {
+      "rest": 21001.519722696394,
+      "think": 21026.864619143304,
+      "stimulus": 21041.970848813653
+     },
+     "within_sd": 9.270380099608891,
+     "separation": 1.8003040533915762
+    },
+    "EKG": {
+     "stage_medians": {
+      "rest": 7105.466895941644,
+      "think": 7204.664470776916,
+      "stimulus": 7139.371989201753
+     },
+     "within_sd": 2704.1870492116527,
+     "separation": 0.01522359153255704,
+     "rr_cv": 0.8696219790271468,
+     "hr_bpm": 94.7867298578199
+    },
+    "EMG": {
+     "stage_medians": {
+      "rest": 8490.540309716014,
+      "think": 15030.194981005041,
+      "stimulus": 7636.031251363456
+     },
+     "within_sd": 164.5238555003255,
+     "separation": 20.074341646336283
+    }
+   },
+   "photodiode_channel": "EMG",
+   "photodiode_step_direction": {
+    "rest": 1,
+    "perceived": -1,
+    "imagined": 1,
+    "overt": -1
+   },
+   "photodiode_polarity": "normal",
+   "speaking_inds_consistent_fraction": 1.0,
+   "photodiode_found_fraction_by_stage": {
+    "rest": 1.0,
+    "perceived": 1.0,
+    "imagined": 1.0,
+    "overt": 1.0
+   },
+   "onset_shift_pd_minus_epoch_inds_ms": {
+    "rest": [
+     1.0,
+     -4.0,
+     8.0
+    ],
+    "perceived": [
+     -2.0,
+     -12.799999999999999,
+     3.0
+    ],
+    "imagined": [
+     -29.0,
+     -35.0,
+     -24.200000000000017
+    ],
+    "overt": [
+     -121.0,
+     -187.6,
+     -100.20000000000002
+    ]
+   },
+   "photodiode_rise_10_90_ms_median": {
+    "rest": 87.0,
+    "perceived": 71.0,
+    "imagined": 77.0,
+    "overt": 62.0
+   },
+   "stage_dur_s_pct_0_5_50_95_100": {
+    "rest": [
+     4.967,
+     4.968,
+     5.0,
+     5.001,
+     5.018
+    ],
+    "perceived": [
+     1.998,
+     2.014,
+     2.031,
+     3.318,
+     3.518
+    ],
+    "imagined": [
+     4.97,
+     4.987,
+     5.004,
+     5.021,
+     5.037
+    ],
+    "overt": [
+     1.945,
+     2.112,
+     2.53,
+     3.061,
+     159.652
+    ]
+   },
+   "stimulus_dur_s_median_by_prompt_type": {
+    "phonemic": 2.015,
+    "word": 3.284
+   },
+   "rest_onset_not_found_trial_index": [],
+   "avg_ref_residual_ratio_before": 2.5953090028032132e-05,
+   "bad_channels_pass1": [
+    "M2",
+    "O2"
+   ],
+   "bad_channels": [
+    "M2",
+    "O2"
+   ],
+   "car_channels_excluded": [
+    "M2",
+    "O2"
+   ],
+   "car_n_channels": 62,
+   "common_mode_removed_sd_uV": [
+    0.26
+   ],
+   "bad_channel_rule": "median imagined-epoch SD < 0.5 uV or > 8x the median channel, or ptp > 1000 uV in > 15% of stage windows (and > 5x the median channel's rate + 0.01); assessed before and after re-referencing to the average of good EEG channels",
+   "chan_sd_uV_before_reref": {
+    "FP1": 9.7,
+    "FPZ": 9.09,
+    "FP2": 8.57,
+    "AF3": 7.44,
+    "AF4": 7.44,
+    "F7": 10.09,
+    "F5": 8.02,
+    "F3": 6.88,
+    "F1": 7.24,
+    "FZ": 6.96,
+    "F2": 6.88,
+    "F4": 6.74,
+    "F6": 6.97,
+    "F8": 8.27,
+    "FT7": 7.96,
+    "FC5": 7.32,
+    "FC3": 5.99,
+    "FC1": 6.03,
+    "FCZ": 5.98,
+    "FC2": 7.0,
+    "FC4": 8.0,
+    "FC6": 5.78,
+    "FT8": 16.65,
+    "T7": 25.65,
+    "C5": 7.6,
+    "C3": 5.69,
+    "C1": 5.15,
+    "CZ": 6.34,
+    "C2": 5.46,
+    "C4": 7.82,
+    "C6": 7.56,
+    "T8": 11.63,
+    "M1": 11.72,
+    "TP7": 21.76,
+    "CP5": 7.3,
+    "CP3": 6.37,
+    "CP1": 5.78,
+    "CPZ": 6.24,
+    "CP2": 6.18,
+    "CP4": 5.9,
+    "CP6": 5.24,
+    "TP8": 10.35,
+    "M2": 10.86,
+    "P7": 17.19,
+    "P5": 8.74,
+    "P3": 10.14,
+    "P1": 5.95,
+    "PZ": 8.23,
+    "P2": 10.72,
+    "P4": 7.18,
+    "P6": 6.47,
+    "P8": 10.46,
+    "PO7": 24.86,
+    "PO5": 10.71,
+    "PO3": 7.14,
+    "POZ": 7.96,
+    "PO4": 8.41,
+    "PO6": 7.84,
+    "PO8": 11.58,
+    "CB1": 10.85,
+    "O1": 15.27,
+    "OZ": 8.65,
+    "O2": 15.66,
+    "CB2": 24.45
+   },
+   "chan_sd_uV": {
+    "FP1": 6.84,
+    "FPZ": 6.12,
+    "FP2": 6.16,
+    "AF3": 6.02,
+    "AF4": 6.01,
+    "F7": 7.58,
+    "F5": 6.51,
+    "F3": 5.97,
+    "F1": 5.67,
+    "FZ": 5.66,
+    "F2": 5.9,
+    "F4": 5.66,
+    "F6": 5.83,
+    "F8": 7.34,
+    "FT7": 6.67,
+    "FC5": 6.32,
+    "FC3": 4.96,
+    "FC1": 5.21,
+    "FCZ": 5.21,
+    "FC2": 5.78,
+    "FC4": 5.9,
+    "FC6": 4.99,
+    "FT8": 13.91,
+    "T7": 21.51,
+    "C5": 6.55,
+    "C3": 4.6,
+    "C1": 4.44,
+    "CZ": 5.65,
+    "C2": 4.77,
+    "C4": 6.53,
+    "C6": 7.23,
+    "T8": 8.77,
+    "M1": 10.12,
+    "TP7": 20.41,
+    "CP5": 5.08,
+    "CP3": 4.75,
+    "CP1": 5.3,
+    "CPZ": 5.5,
+    "CP2": 5.37,
+    "CP4": 5.18,
+    "CP6": 4.53,
+    "TP8": 7.19,
+    "M2": 10.05,
+    "P7": 9.55,
+    "P5": 5.29,
+    "P3": 9.36,
+    "P1": 5.05,
+    "PZ": 6.86,
+    "P2": 9.07,
+    "P4": 6.16,
+    "P6": 5.79,
+    "P8": 8.21,
+    "PO7": 10.53,
+    "PO5": 10.0,
+    "PO3": 6.21,
+    "POZ": 6.67,
+    "PO4": 7.66,
+    "PO6": 7.12,
+    "PO8": 7.42,
+    "CB1": 9.29,
+    "O1": 8.02,
+    "OZ": 7.07,
+    "O2": 15.19,
+    "CB2": 17.28
+   },
+   "chan_frac_windows_ptp_gt1000uV_top5": [
+    [
+     0.285,
+     "M2"
+    ],
+    [
+     0.188,
+     "O2"
+    ],
+    [
+     0.005,
+     "PO7"
+    ],
+    [
+     0.002,
+     "PO8"
+    ],
+    [
+     0.0,
+     "TP8"
+    ]
+   ],
+   "bad_fraction": 0.006060606060606061,
+   "bad_timing_fraction": 0.0,
+   "bad_artifact_fraction": 0.006060606060606061,
+   "bad_by_condition": {
+    "imagined": 0.0,
+    "overt": 0.0242,
+    "perceived": 0.0,
+    "rest": 0.0
+   },
+   "extra_files": {
+    "P02.txt": "/piy/ pea\n/piy/ pea\n/piy/ pea\n/diy/ dee\n/iy/ ee\n/m/ mmm\n/diy/ dee\n/piy/ pea\n/diy/ dee\n/n/ nnn\n/piy/ pea\n/tiy/ tee\n/tiy/ tee\n/uw/ ooh\n/n/ nnn\n/uw/ ooh\n/diy/ dee\n/uw/ ooh\n/uw/ ooh\n/iy/ ee\n/iy/ ee\n/n/ nnn\n/tiy/ tee\n/tiy/ tee\n/tiy/ tee\n/iy/ ee\n/n/ nnn\n/n/ nnn\n/n/ nnn\n/uw/ ooh\n/n/ nnn\n/diy/ dee\n/uw/ ooh\n/n/ nnn\n/n/ nnn\n/piy/ pea\n/tiy/ tee\n/piy/ pea\n/piy/ pea\n/tiy/ tee\n/piy/ pea\n/uw/ ooh\n/tiy/ tee\n/n/ nnn\n/m/ mmm\n/piy/ pea\n/diy/ dee\n/uw/ ooh\n/tiy/ tee\n/diy/ dee\n/diy/ dee\n/m/ mmm\n/m/ mmm\n/tiy/ tee\n/m/ mmm\n/iy/ ee\n/uw/ ooh\n/m/ mmm\n/iy/ ee\n/m/ mmm\n/uw/ ooh\n/m/ mmm\n/n/ nnn\n/piy/ pea\n/iy/ ee\n/piy/ pea\n/n/ nnn\n/diy/ dee\n/tiy/ tee\n/iy/ ee\n/diy/ dee\n/m/ mmm\n/iy/ ee\n/n/ nnn\n/tiy/ tee\n/uw/ ooh\n/uw/ ooh\n/m/ mmm\n/piy/ pea\n/m/ mmm\n/n/ nnn\n/n/ nnn\n/iy/ ee\n/m/ mmm\n/m/ mmm\n/tiy/ tee\n/uw/ ooh\n/iy/ ee\n/piy/ pea\n/iy/ ee\n/iy/ ee\n/uw/ ooh\n/m/ mmm\n/diy/ dee\n/m/ mmm\n/piy/ pea\n/tiy/ tee\n/diy/ dee\n/diy/ dee\n/tiy/ tee\n/iy/ ee\n/uw/ ooh\n/diy/ dee\n/diy/ dee\n/iy/ ee\npat\npot\npot\npot\npot\ngnaw\npat\ngnaw\nknew\nknew\ngnaw\ngnaw\npot\ngnaw\npot\npot\npat\ngnaw\npat\nknew\ngnaw\nknew\nknew\ngnaw\npat\nknew\npot\ngnaw\npat\nknew\ngnaw\npot\ngnaw\npat\npat\npat\ngnaw\npat\nknew\npot\npat\ngnaw\npat\npat\nknew\npot\nknew\nknew\npot\npat\nknew\npat\nknew\ngnaw\nknew\npot\npot\npot\ngnaw\nknew\n",
+    "P02_p.txt": "/piy/\n/piy/\n/piy/\n/diy/\n/iy/\n/m/\n/diy/\n/piy/\n/diy/\n/n/\n/piy/\n/tiy/\n/tiy/\n/uw/\n/n/\n/uw/\n/diy/\n/uw/\n/uw/\n/iy/\n/iy/\n/n/\n/tiy/\n/tiy/\n/tiy/\n/iy/\n/n/\n/n/\n/n/\n/uw/\n/n/\n/diy/\n/uw/\n/n/\n/n/\n/piy/\n/tiy/\n/piy/\n/piy/\n/tiy/\n/piy/\n/uw/\n/tiy/\n/n/\n/m/\n/piy/\n/diy/\n/uw/\n/tiy/\n/diy/\n/diy/\n/m/\n/m/\n/tiy/\n/m/\n/iy/\n/uw/\n/m/\n/iy/\n/m/\n/uw/\n/m/\n/n/\n/piy/\n/iy/\n/piy/\n/n/\n/diy/\n/tiy/\n/iy/\n/diy/\n/m/\n/iy/\n/n/\n/tiy/\n/uw/\n/uw/\n/m/\n/piy/\n/m/\n/n/\n/n/\n/iy/\n/m/\n/m/\n/tiy/\n/uw/\n/iy/\n/piy/\n/iy/\n/iy/\n/uw/\n/m/\n/diy/\n/m/\n/piy/\n/tiy/\n/diy/\n/diy/\n/tiy/\n/iy/\n/uw/\n/diy/\n/diy/\n/iy/\npat\npot\npot\npot\npot\ngnaw\npat\ngnaw\nknew\nknew\ngnaw\ngnaw\npot\ngnaw\npot\npot\npat\ngnaw\npat\nknew\ngnaw\nknew\nknew\ngnaw\npat\nknew\npot\ngnaw\npat\nknew\ngnaw\npot\ngnaw\npat\npat\npat\ngnaw\npat\nknew\npot\npat\ngnaw\npat\npat\nknew\npot\nknew\nknew\npot\npat\nknew\npat\nknew\ngnaw\nknew\npot\npot\npot\ngnaw\nknew\n",
+    "P02_ind.txt": "164\n"
+   }
+  }
+ ]
+}

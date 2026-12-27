@@ -1,0 +1,1043 @@
+[
+ {
+  "subject": "01",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": 0.0002632297311739862,
+    "acc": 0.12582781456953643,
+    "shuffle_null_mean": 5.755503531925754e-05,
+    "excess_over_null": 0.00020567469585472864,
+    "p_shuffle": 0.1936127744510978
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -4.3244906980710596e-05,
+    "acc": 0.06622516556291391,
+    "shuffle_null_mean": 1.4683216862986016e-05,
+    "excess_over_null": -5.7928123843696615e-05,
+    "p_shuffle": 0.718562874251497
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": 0.0006597512079191681,
+    "acc": 0.046357615894039736,
+    "shuffle_null_mean": 1.3781226749904007e-05,
+    "excess_over_null": 0.000645969981169264,
+    "p_shuffle": 0.10778443113772455
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.019186816175914778,
+    "acc": 0.08609271523178808,
+    "shuffle_null_mean": -0.13837310248959114,
+    "excess_over_null": 0.11918628631367637,
+    "p_shuffle": 0.003992015968063872
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.0009214177086560582,
+    "acc": 0.057971014492753624,
+    "shuffle_null_mean": -0.0007735564046382857,
+    "excess_over_null": -0.00014786130401777254,
+    "p_shuffle": 0.7065868263473054
+   }
+  ]
+ },
+ {
+  "subject": "02",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.05154495935888903,
+    "acc": 0.04,
+    "shuffle_null_mean": -0.045787446002900294,
+    "excess_over_null": -0.005757513355988737,
+    "p_shuffle": 0.7145708582834331
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.05323501201812242,
+    "acc": 0.05333333333333334,
+    "shuffle_null_mean": -0.0523222099640359,
+    "excess_over_null": -0.0009128020540865173,
+    "p_shuffle": 0.7644710578842315
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.05358290228036644,
+    "acc": 0.05333333333333334,
+    "shuffle_null_mean": -0.09534850498535508,
+    "excess_over_null": 0.041765602704988636,
+    "p_shuffle": 0.001996007984031936
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.15938862615830107,
+    "acc": 0.04,
+    "shuffle_null_mean": -0.12878881168900225,
+    "excess_over_null": -0.030599814469298825,
+    "p_shuffle": 0.7365269461077845
+   }
+  ]
+ },
+ {
+  "subject": "03",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -1.6777787788413434e-05,
+    "acc": 0.07643312101910828,
+    "shuffle_null_mean": -2.4023478682024367e-05,
+    "excess_over_null": 7.245690893610933e-06,
+    "p_shuffle": 0.5109780439121756
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": 0.00035003349398232686,
+    "acc": 0.07643312101910828,
+    "shuffle_null_mean": -0.003549225167510641,
+    "excess_over_null": 0.0038992586614929677,
+    "p_shuffle": 0.2934131736526946
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.007603201946811744,
+    "acc": 0.10191082802547771,
+    "shuffle_null_mean": -0.012689841142093301,
+    "excess_over_null": 0.005086639195281557,
+    "p_shuffle": 0.34331337325349304
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.13744731097664786,
+    "acc": 0.06369426751592357,
+    "shuffle_null_mean": -0.13805011042341112,
+    "excess_over_null": 0.0006027994467632525,
+    "p_shuffle": 0.4550898203592814
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.00017498857231768028,
+    "acc": 0.04285714285714286,
+    "shuffle_null_mean": -0.00016156072451772285,
+    "excess_over_null": -1.3427847799957427e-05,
+    "p_shuffle": 0.5329341317365269
+   }
+  ]
+ },
+ {
+  "subject": "04",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.004402210054272437,
+    "acc": 0.022388059701492536,
+    "shuffle_null_mean": -0.004367419202796072,
+    "excess_over_null": -3.47908514763658e-05,
+    "p_shuffle": 0.8163672654690619
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.004535097584249748,
+    "acc": 0.022388059701492536,
+    "shuffle_null_mean": -0.006472598354176974,
+    "excess_over_null": 0.0019375007699272261,
+    "p_shuffle": 0.13972055888223553
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.004317857607202491,
+    "acc": 0.029850746268656716,
+    "shuffle_null_mean": -0.004415147356632679,
+    "excess_over_null": 9.728974943018758e-05,
+    "p_shuffle": 0.45109780439121755
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.16444987291351065,
+    "acc": 0.04477611940298507,
+    "shuffle_null_mean": -0.15777430852275984,
+    "excess_over_null": -0.0066755643907508155,
+    "p_shuffle": 0.5249500998003992
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.013947703545156287,
+    "acc": 0.07407407407407407,
+    "shuffle_null_mean": -0.013775685994262944,
+    "excess_over_null": -0.0001720175508933431,
+    "p_shuffle": 0.7405189620758483
+   }
+  ]
+ },
+ {
+  "subject": "05",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.0013847807365081621,
+    "acc": 0.06535947712418301,
+    "shuffle_null_mean": -0.0013828027974889102,
+    "excess_over_null": -1.977939019251907e-06,
+    "p_shuffle": 0.5169660678642715
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.002158144793808603,
+    "acc": 0.0784313725490196,
+    "shuffle_null_mean": -0.0022102648309722914,
+    "excess_over_null": 5.212003716368848e-05,
+    "p_shuffle": 0.47904191616766467
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.001620612044868075,
+    "acc": 0.0784313725490196,
+    "shuffle_null_mean": -0.0015651444348198317,
+    "excess_over_null": -5.5467610048243274e-05,
+    "p_shuffle": 0.5389221556886228
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.17837056816234664,
+    "acc": 0.0392156862745098,
+    "shuffle_null_mean": -0.1428943676415235,
+    "excess_over_null": -0.03547620052082315,
+    "p_shuffle": 0.7884231536926147
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.00288062868656791,
+    "acc": 0.05384615384615385,
+    "shuffle_null_mean": -0.002538821364088854,
+    "excess_over_null": -0.000341807322479056,
+    "p_shuffle": 0.8962075848303394
+   }
+  ]
+ },
+ {
+  "subject": "06",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.001158069397190431,
+    "acc": 0.044585987261146494,
+    "shuffle_null_mean": -0.001100848119390518,
+    "excess_over_null": -5.722127779991294e-05,
+    "p_shuffle": 0.9401197604790419
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0010927032716301355,
+    "acc": 0.03821656050955414,
+    "shuffle_null_mean": -0.0010859300025348642,
+    "excess_over_null": -6.773269095271305e-06,
+    "p_shuffle": 0.7145708582834331
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.001106269623358358,
+    "acc": 0.03184713375796178,
+    "shuffle_null_mean": -0.0010897238189902171,
+    "excess_over_null": -1.654580436814086e-05,
+    "p_shuffle": 0.654690618762475
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -6.530438734575483e-05,
+    "acc": 0.12101910828025478,
+    "shuffle_null_mean": -0.14453871315629488,
+    "excess_over_null": 0.14447340876894912,
+    "p_shuffle": 0.003992015968063872
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.004690735960340753,
+    "acc": 0.014925373134328358,
+    "shuffle_null_mean": -0.004663170504751081,
+    "excess_over_null": -2.756545558967212e-05,
+    "p_shuffle": 0.5409181636726547
+   }
+  ]
+ },
+ {
+  "subject": "07",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": 0.0034321614952865787,
+    "acc": 0.0641025641025641,
+    "shuffle_null_mean": -0.0038805935359933113,
+    "excess_over_null": 0.00731275503127989,
+    "p_shuffle": 0.059880239520958084
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0010606961970713868,
+    "acc": 0.07051282051282051,
+    "shuffle_null_mean": -0.003151071855576902,
+    "excess_over_null": 0.002090375658505515,
+    "p_shuffle": 0.033932135728542916
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": 0.0007348359741330412,
+    "acc": 0.0641025641025641,
+    "shuffle_null_mean": -0.006869945321598647,
+    "excess_over_null": 0.007604781295731688,
+    "p_shuffle": 0.059880239520958084
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.13476861123454853,
+    "acc": 0.07051282051282051,
+    "shuffle_null_mean": -0.1499166124604536,
+    "excess_over_null": 0.015148001225905067,
+    "p_shuffle": 0.3473053892215569
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.004268907258489385,
+    "acc": 0.03546099290780142,
+    "shuffle_null_mean": -0.004245446946523101,
+    "excess_over_null": -2.3460311966283856e-05,
+    "p_shuffle": 0.6706586826347305
+   }
+  ]
+ },
+ {
+  "subject": "08",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": 0.001007161714951188,
+    "acc": 0.08387096774193549,
+    "shuffle_null_mean": 0.00015061842507935096,
+    "excess_over_null": 0.000856543289871837,
+    "p_shuffle": 0.043912175648702596
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": 0.018092399024197015,
+    "acc": 0.08387096774193549,
+    "shuffle_null_mean": -0.00928647077615856,
+    "excess_over_null": 0.027378869800355574,
+    "p_shuffle": 0.013972055888223553
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": 0.01913882527256039,
+    "acc": 0.08387096774193549,
+    "shuffle_null_mean": -0.016513395026067936,
+    "excess_over_null": 0.03565222029862833,
+    "p_shuffle": 0.015968063872255488
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.07866678515046033,
+    "acc": 0.05806451612903226,
+    "shuffle_null_mean": -0.13908520944327335,
+    "excess_over_null": 0.06041842429281302,
+    "p_shuffle": 0.08183632734530938
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -2.8190512112225008e-05,
+    "acc": 0.034482758620689655,
+    "shuffle_null_mean": 8.040963347480368e-05,
+    "excess_over_null": -0.00010860014558702869,
+    "p_shuffle": 0.998003992015968
+   }
+  ]
+ },
+ {
+  "subject": "09",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": 0.0003356426225953335,
+    "acc": 0.07096774193548387,
+    "shuffle_null_mean": -0.0007202740364259305,
+    "excess_over_null": 0.001055916659021264,
+    "p_shuffle": 0.013972055888223553
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.00863899219892339,
+    "acc": 0.09032258064516129,
+    "shuffle_null_mean": -0.004697339892916707,
+    "excess_over_null": -0.003941652306006683,
+    "p_shuffle": 0.8363273453093812
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0013871379660441718,
+    "acc": 0.09032258064516129,
+    "shuffle_null_mean": -0.0006677506114927896,
+    "excess_over_null": -0.0007193873545513822,
+    "p_shuffle": 0.9401197604790419
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.09269821480231677,
+    "acc": 0.08387096774193549,
+    "shuffle_null_mean": -0.14736584518987206,
+    "excess_over_null": 0.05466763038755529,
+    "p_shuffle": 0.09181636726546906
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.006118506368544274,
+    "acc": 0.0847457627118644,
+    "shuffle_null_mean": -0.005827476408086319,
+    "excess_over_null": -0.0002910299604579553,
+    "p_shuffle": 0.7425149700598802
+   }
+  ]
+ },
+ {
+  "subject": "10",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.0005932093064222599,
+    "acc": 0.05161290322580645,
+    "shuffle_null_mean": -0.0005231967983065822,
+    "excess_over_null": -7.001250811567773e-05,
+    "p_shuffle": 0.9540918163672655
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0005403588442964846,
+    "acc": 0.04516129032258064,
+    "shuffle_null_mean": -0.0005211430575378575,
+    "excess_over_null": -1.9215786758627158e-05,
+    "p_shuffle": 0.8183632734530938
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0006481823633270878,
+    "acc": 0.07096774193548387,
+    "shuffle_null_mean": -0.0005185368514506959,
+    "excess_over_null": -0.00012964551187639192,
+    "p_shuffle": 0.9900199600798403
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.1648832830128777,
+    "acc": 0.03870967741935484,
+    "shuffle_null_mean": -0.1419102021073265,
+    "excess_over_null": -0.022973080905551196,
+    "p_shuffle": 0.6926147704590818
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.001779617536693756,
+    "acc": 0.04081632653061224,
+    "shuffle_null_mean": -0.0017091097446674866,
+    "excess_over_null": -7.050779202626947e-05,
+    "p_shuffle": 0.8682634730538922
+   }
+  ]
+ },
+ {
+  "subject": "11",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.0015591846272284826,
+    "acc": 0.04929577464788732,
+    "shuffle_null_mean": -0.0018318416074478545,
+    "excess_over_null": 0.00027265698021937184,
+    "p_shuffle": 0.17964071856287425
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0018713539301842275,
+    "acc": 0.04225352112676056,
+    "shuffle_null_mean": -0.001801952571487579,
+    "excess_over_null": -6.940135869664852e-05,
+    "p_shuffle": 0.7924151696606786
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0018528185962267685,
+    "acc": 0.04225352112676056,
+    "shuffle_null_mean": -0.0018092429380630328,
+    "excess_over_null": -4.357565816373566e-05,
+    "p_shuffle": 0.8782435129740519
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.14858593870447834,
+    "acc": 0.06338028169014084,
+    "shuffle_null_mean": -0.1342537907785745,
+    "excess_over_null": -0.014332147925903843,
+    "p_shuffle": 0.6007984031936128
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.0030739581970786745,
+    "acc": 0.064,
+    "shuffle_null_mean": -0.003332452503931318,
+    "excess_over_null": 0.0002584943068526437,
+    "p_shuffle": 0.1536926147704591
+   }
+  ]
+ },
+ {
+  "subject": "12",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.005182667325570378,
+    "acc": 0.05555555555555555,
+    "shuffle_null_mean": -0.0054410383748786624,
+    "excess_over_null": 0.0002583710493082843,
+    "p_shuffle": 0.09381237524950099
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.005051592233254354,
+    "acc": 0.05555555555555555,
+    "shuffle_null_mean": -0.00491879317323777,
+    "excess_over_null": -0.000132799060016584,
+    "p_shuffle": 1.0
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.005028883715216814,
+    "acc": 0.05555555555555555,
+    "shuffle_null_mean": -0.004971928425474676,
+    "excess_over_null": -5.6955289742138294e-05,
+    "p_shuffle": 0.7764471057884231
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.09388333464787113,
+    "acc": 0.07777777777777778,
+    "shuffle_null_mean": -0.14843976267643819,
+    "excess_over_null": 0.054556428028567056,
+    "p_shuffle": 0.12574850299401197
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": 0.0012951494402653196,
+    "acc": 0.06666666666666667,
+    "shuffle_null_mean": 0.0009660371516443548,
+    "excess_over_null": 0.0003291122886209648,
+    "p_shuffle": 0.1377245508982036
+   }
+  ]
+ },
+ {
+  "subject": "13",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.0013704058366617033,
+    "acc": 0.0410958904109589,
+    "shuffle_null_mean": -0.0015092926879317617,
+    "excess_over_null": 0.0001388868512700583,
+    "p_shuffle": 0.4151696606786427
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.00339934438482814,
+    "acc": 0.07534246575342465,
+    "shuffle_null_mean": -0.0019269627661605568,
+    "excess_over_null": -0.0014723816186675833,
+    "p_shuffle": 0.9660678642714571
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0013591996805928375,
+    "acc": 0.03424657534246575,
+    "shuffle_null_mean": -0.001249130246899922,
+    "excess_over_null": -0.00011006943369291553,
+    "p_shuffle": 0.7744510978043913
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.23947025226854368,
+    "acc": 0.03424657534246575,
+    "shuffle_null_mean": -0.15742945727308613,
+    "excess_over_null": -0.08204079499545755,
+    "p_shuffle": 0.9720558882235529
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.003471930995432082,
+    "acc": 0.06862745098039216,
+    "shuffle_null_mean": -0.0033583035411563138,
+    "excess_over_null": -0.0001136274542757683,
+    "p_shuffle": 0.6467065868263473
+   }
+  ]
+ },
+ {
+  "subject": "14",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.006180889600738482,
+    "acc": 0.038461538461538464,
+    "shuffle_null_mean": -0.006329052493961969,
+    "excess_over_null": 0.00014816289322348766,
+    "p_shuffle": 0.2694610778443114
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0057565660335843205,
+    "acc": 0.04807692307692308,
+    "shuffle_null_mean": -0.00579636894364933,
+    "excess_over_null": 3.98029100650097e-05,
+    "p_shuffle": 0.15568862275449102
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.005812031613141144,
+    "acc": 0.04807692307692308,
+    "shuffle_null_mean": -0.0057679666148977874,
+    "excess_over_null": -4.406499824335681e-05,
+    "p_shuffle": 0.8882235528942116
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.24946965363786955,
+    "acc": 0.009615384615384616,
+    "shuffle_null_mean": -0.14289538090119225,
+    "excess_over_null": -0.1065742727366773,
+    "p_shuffle": 0.9920159680638723
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.0076429852509569685,
+    "acc": 0.037037037037037035,
+    "shuffle_null_mean": -0.007757457924445539,
+    "excess_over_null": 0.00011447267348857048,
+    "p_shuffle": 0.38323353293413176
+   }
+  ]
+ },
+ {
+  "subject": "15",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.003572295041676554,
+    "acc": 0.10869565217391304,
+    "shuffle_null_mean": -0.006855614265859137,
+    "excess_over_null": 0.003283319224182583,
+    "p_shuffle": 0.13572854291417166
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.004412562244523244,
+    "acc": 0.08695652173913043,
+    "shuffle_null_mean": -0.004333939579551723,
+    "excess_over_null": -7.862266497152097e-05,
+    "p_shuffle": 0.8802395209580839
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.004363961733386823,
+    "acc": 0.09782608695652174,
+    "shuffle_null_mean": -0.004298045174874309,
+    "excess_over_null": -6.591655851251408e-05,
+    "p_shuffle": 0.9520958083832335
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.14249054823551877,
+    "acc": 0.06521739130434782,
+    "shuffle_null_mean": -0.1497553998954857,
+    "excess_over_null": 0.007264851659966931,
+    "p_shuffle": 0.4171656686626746
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.08522263573070799,
+    "acc": 0.018867924528301886,
+    "shuffle_null_mean": -0.08587014581783901,
+    "excess_over_null": 0.0006475100871310285,
+    "p_shuffle": 0.34331337325349304
+   }
+  ]
+ },
+ {
+  "subject": "16",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.0029966086045050133,
+    "acc": 0.05223880597014925,
+    "shuffle_null_mean": -0.0030210726301978194,
+    "excess_over_null": 2.446402569280604e-05,
+    "p_shuffle": 0.4491017964071856
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.003285292570667231,
+    "acc": 0.06716417910447761,
+    "shuffle_null_mean": -0.00399172537458959,
+    "excess_over_null": 0.0007064328039223591,
+    "p_shuffle": 0.041916167664670656
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0025181402168783507,
+    "acc": 0.06716417910447761,
+    "shuffle_null_mean": -0.0041099809158801235,
+    "excess_over_null": 0.0015918406990017729,
+    "p_shuffle": 0.001996007984031936
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.2104302125915689,
+    "acc": 0.029850746268656716,
+    "shuffle_null_mean": -0.14798221979418014,
+    "excess_over_null": -0.062447992797388774,
+    "p_shuffle": 0.9341317365269461
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.010806944908071436,
+    "acc": 0.056179775280898875,
+    "shuffle_null_mean": -0.011269781959575278,
+    "excess_over_null": 0.0004628370515038418,
+    "p_shuffle": 0.13972055888223553
+   }
+  ]
+ },
+ {
+  "subject": "17",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.00958694785870673,
+    "acc": 0.07142857142857142,
+    "shuffle_null_mean": -0.009786247753814948,
+    "excess_over_null": 0.00019929989510821845,
+    "p_shuffle": 0.49500998003992014
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.003117993975518374,
+    "acc": 0.05714285714285714,
+    "shuffle_null_mean": -0.003848729018620806,
+    "excess_over_null": 0.0007307350431024319,
+    "p_shuffle": 0.37924151696606784
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.001371990723344929,
+    "acc": 0.02142857142857143,
+    "shuffle_null_mean": -0.010964773277370896,
+    "excess_over_null": 0.009592782554025967,
+    "p_shuffle": 0.1497005988023952
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.13143875896550483,
+    "acc": 0.06428571428571428,
+    "shuffle_null_mean": -0.13584689115032303,
+    "excess_over_null": 0.004408132184818198,
+    "p_shuffle": 0.4630738522954092
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.001404129811228394,
+    "acc": 0.09259259259259259,
+    "shuffle_null_mean": -0.003575285819213136,
+    "excess_over_null": 0.002171156007984742,
+    "p_shuffle": 0.26746506986027946
+   }
+  ]
+ },
+ {
+  "subject": "18",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.0013032353310125089,
+    "acc": 0.05555555555555555,
+    "shuffle_null_mean": -0.0012891885540353006,
+    "excess_over_null": -1.4046776977208247e-05,
+    "p_shuffle": 0.6307385229540918
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0014600951961023512,
+    "acc": 0.04861111111111111,
+    "shuffle_null_mean": -0.0013674122875671202,
+    "excess_over_null": -9.268290853523095e-05,
+    "p_shuffle": 0.7025948103792415
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0015347880800256064,
+    "acc": 0.041666666666666664,
+    "shuffle_null_mean": -0.001427839578537938,
+    "excess_over_null": -0.00010694850148766839,
+    "p_shuffle": 0.6067864271457086
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.13114033826956462,
+    "acc": 0.06944444444444445,
+    "shuffle_null_mean": -0.14722089768196026,
+    "excess_over_null": 0.01608055941239564,
+    "p_shuffle": 0.34530938123752497
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.004330085155721974,
+    "acc": 0.05405405405405406,
+    "shuffle_null_mean": -0.004602310330229326,
+    "excess_over_null": 0.00027222517450735135,
+    "p_shuffle": 0.1996007984031936
+   }
+  ]
+ },
+ {
+  "subject": "19",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": 0.08997491237513922,
+    "acc": 0.15492957746478872,
+    "shuffle_null_mean": -0.08091146113595747,
+    "excess_over_null": 0.1708863735110967,
+    "p_shuffle": 0.001996007984031936
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0031804818109044675,
+    "acc": 0.056338028169014086,
+    "shuffle_null_mean": -0.0014592819017265858,
+    "excess_over_null": -0.0017211999091778817,
+    "p_shuffle": 0.7025948103792415
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": 0.0012850750015891421,
+    "acc": 0.04225352112676056,
+    "shuffle_null_mean": 0.0013183572865255152,
+    "excess_over_null": -3.328228493637304e-05,
+    "p_shuffle": 0.5588822355289421
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.1177206670945612,
+    "acc": 0.07042253521126761,
+    "shuffle_null_mean": -0.12971178239988373,
+    "excess_over_null": 0.011991115305322542,
+    "p_shuffle": 0.37924151696606784
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.004413008537044405,
+    "acc": 0.04807692307692308,
+    "shuffle_null_mean": -0.004059057139115204,
+    "excess_over_null": -0.0003539513979292008,
+    "p_shuffle": 0.8622754491017964
+   }
+  ]
+ },
+ {
+  "subject": "20",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.015372062484620308,
+    "acc": 0.0410958904109589,
+    "shuffle_null_mean": -0.011010063146441419,
+    "excess_over_null": -0.0043619993381788895,
+    "p_shuffle": 0.7145708582834331
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.004443032199229258,
+    "acc": 0.0410958904109589,
+    "shuffle_null_mean": -0.003433010958402704,
+    "excess_over_null": -0.0010100212408265534,
+    "p_shuffle": 0.7265469061876247
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.018479221043166127,
+    "acc": 0.0547945205479452,
+    "shuffle_null_mean": -0.011910839428577956,
+    "excess_over_null": -0.006568381614588172,
+    "p_shuffle": 0.7125748502994012
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.17474037306082657,
+    "acc": 0.04794520547945205,
+    "shuffle_null_mean": -0.14140286307572536,
+    "excess_over_null": -0.03333750998510121,
+    "p_shuffle": 0.7884231536926147
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.0035098501826427153,
+    "acc": 0.06015037593984962,
+    "shuffle_null_mean": -0.003474376567357755,
+    "excess_over_null": -3.547361528496041e-05,
+    "p_shuffle": 0.6906187624750499
+   }
+  ]
+ },
+ {
+  "subject": "21",
+  "cells": [
+   {
+    "cell": "imagined_1to5_riemann",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.0012408557329797176,
+    "acc": 0.08666666666666667,
+    "shuffle_null_mean": -0.00125049603301318,
+    "excess_over_null": 9.640300033462263e-06,
+    "p_shuffle": 0.4930139720558882
+   },
+   {
+    "cell": "imagined_1to5_bp_30_43",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.0012946413780277055,
+    "acc": 0.06,
+    "shuffle_null_mean": -0.0012703226342899825,
+    "excess_over_null": -2.4318743737723053e-05,
+    "p_shuffle": 0.6447105788423154
+   },
+   {
+    "cell": "imagined_1to5_bp_4band",
+    "decoder": "bandpower_lr",
+    "info_unif": -0.001590243017426829,
+    "acc": 0.06,
+    "shuffle_null_mean": -0.001455224590020121,
+    "excess_over_null": -0.00013501842740670789,
+    "p_shuffle": 0.8063872255489022
+   },
+   {
+    "cell": "imagined_1to5_erp8",
+    "decoder": "erp_slda",
+    "info_unif": -0.09679426313480732,
+    "acc": 0.05333333333333334,
+    "shuffle_null_mean": -0.13486747570811336,
+    "excess_over_null": 0.03807321257330604,
+    "p_shuffle": 0.19560878243512975
+   },
+   {
+    "cell": "prev_rest_riemann_NULLCTRL",
+    "decoder": "riemann_ts_lr",
+    "info_unif": -0.004834362802589531,
+    "acc": 0.03968253968253968,
+    "shuffle_null_mean": -0.008744305132509353,
+    "excess_over_null": 0.003909942329919822,
+    "p_shuffle": 0.1656686626746507
+   }
+  ]
+ }
+]

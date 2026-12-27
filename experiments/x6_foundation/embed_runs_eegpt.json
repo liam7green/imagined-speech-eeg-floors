@@ -1,0 +1,21 @@
+[
+ {
+  "model": "eegpt",
+  "montage": "m8",
+  "device": "cpu",
+  "n_epochs": 2249,
+  "n_chans": 8,
+  "n_times_model": 1024,
+  "load_s": 3.4,
+  "embed_s": 178.79,
+  "s_per_1000": 79.5,
+  "prep_s_per_1000": 0.25,
+  "peak_rss_mb": 4594.0,
+  "gpu_peak_mb": null,
+  "params_m": 25.32,
+  "loaded_pct": 99.86856078263067,
+  "dim_mean": 512,
+  "dim_concat": 2048,
+  "torch_threads": 2
+ }
+]

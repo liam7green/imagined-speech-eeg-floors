@@ -1,0 +1,49 @@
+model,corpus,msg_id,target,sample,match
+smollm2-135m,dd,dd0000,"Oh, thanks, professor Donald. This is really very nice of you.",Of course I will.,False
+smollm2-135m,dd,dd0000,"Oh, thanks, professor Donald. This is really very nice of you.",You've done my biological class and I've had an excellent job after my law.,False
+smollm2-135m,dd,dd0000,"Oh, thanks, professor Donald. This is really very nice of you.","Hi, I'm Bob Noyes.",False
+smollm2-135m,dd,dd0008,Banana pie.,Yum! Very decent! Please let me ask for a dairy.,False
+smollm2-135m,dd,dd0008,Banana pie.,Mad Crayola. They're what I like to snack on. Beautiful.,False
+smollm2-135m,dd,dd0008,Banana pie.,I want that carrot cake.,False
+smollm2-135m,dd,dd0016,Have you ever tried it? Or are you just going to believe the sales lady?,So food grown in a long transport truck?,False
+smollm2-135m,dd,dd0016,Have you ever tried it? Or are you just going to believe the sales lady?,"Ensk (customer)! You have sixty free hours here! You get to experiment with raw meat, honey and prickly pears!",False
+smollm2-135m,dd,dd0016,Have you ever tried it? Or are you just going to believe the sales lady?,No. Get yourself a vitamin supplement capsule.,False
+smollm2-135m,dd,dd0024,"Of course we will need proof, originals and duplicate of everything. As soon as you bring in the proof and we assess it, it should be very quick indeed.","No, nah. If you calculate the average well over one year and then tell people that they are wrong, that's very wrong.",False
+smollm2-135m,dd,dd0024,"Of course we will need proof, originals and duplicate of everything. As soon as you bring in the proof and we assess it, it should be very quick indeed.","I think so. We qualify in the way that Gillen and I, as well as the Gamasutra author as well, think that business is an excellent area and will not do damage to",False
+smollm2-135m,dd,dd0024,"Of course we will need proof, originals and duplicate of everything. As soon as you bring in the proof and we assess it, it should be very quick indeed.","Those questions, you mean?",False
+smollm2-135m,dd,dd0032,Do you know where that memo about office procedures is? I want to give my secretary a copy.,A new and necessary discovery. I think we should get out of Johnson Street.,False
+smollm2-135m,dd,dd0032,Do you know where that memo about office procedures is? I want to give my secretary a copy.,"Ah, I'm Mrs. Booth, five-year-old, from Home River Middle School in Cedar Hills. You know, up to this November like fifty years ago when my grandmother died.",False
+smollm2-135m,dd,dd0032,Do you know where that memo about office procedures is? I want to give my secretary a copy.,"Uh, oh, sorry about the phone call? It isn't your fault.",False
+smollm2-135m,dd,dd0040,All right. That sounds like fun.,"If there is somebody running, that is very nice of you to do.",False
+smollm2-135m,dd,dd0040,All right. That sounds like fun.,Okay. let's run around.,False
+smollm2-135m,dd,dd0040,All right. That sounds like fun.,"So, you don't?",False
+smollm2-135m,dd,dd0048,"If you cant study everything, then that is probably the best way to go.","Yeah, I bet I will see about Lincoln, and he is the most interesting guy in the history.",False
+smollm2-135m,dd,dd0048,"If you cant study everything, then that is probably the best way to go.","You know, I dont like whole subjects at school and I dont know if Im good at solving problems and getting big questions right or doi need help on stuff. Which do you suggest I do?",False
+smollm2-135m,dd,dd0048,"If you cant study everything, then that is probably the best way to go.",Luc KB: What are your answers to each question then?,False
+smollm2-135m,dd,dd0056,I would prefer next Thursday.,Monday,False
+smollm2-135m,dd,dd0056,I would prefer next Thursday.,There's this late date for mine.,False
+smollm2-135m,dd,dd0056,I would prefer next Thursday.,My appointment is to the senior strength gymnast today. She is working a course you are going to see tomorrow!,False
+qwen2.5-0.5b,dd,dd0000,"Oh, thanks, professor Donald. This is really very nice of you.","Sure, I'd like to take it. How much time will it take you for me to finish it?",False
+qwen2.5-0.5b,dd,dd0000,"Oh, thanks, professor Donald. This is really very nice of you.",Thanks. How do I get our grades up to 90?,False
+qwen2.5-0.5b,dd,dd0000,"Oh, thanks, professor Donald. This is really very nice of you.","Let's see, I think I'll have to miss class and I want to be there in full force.",False
+qwen2.5-0.5b,dd,dd0012,It must have taught you a lesson this time.,Hope he will be released soon.,False
+qwen2.5-0.5b,dd,dd0012,It must have taught you a lesson this time.,____ took you to IHOP?,False
+qwen2.5-0.5b,dd,dd0012,It must have taught you a lesson this time.,What did you say?,False
+qwen2.5-0.5b,dd,dd0024,"Of course we will need proof, originals and duplicate of everything. As soon as you bring in the proof and we assess it, it should be very quick indeed.","If my discretion, I view that rate as an accurate guide.",False
+qwen2.5-0.5b,dd,dd0024,"Of course we will need proof, originals and duplicate of everything. As soon as you bring in the proof and we assess it, it should be very quick indeed.",Explain.,False
+qwen2.5-0.5b,dd,dd0024,"Of course we will need proof, originals and duplicate of everything. As soon as you bring in the proof and we assess it, it should be very quick indeed.","Yes, the additional income after handcounting.",False
+qwen2.5-0.5b,dd,dd0036,Have you asked Santa?,"( ) you have done so well,",False
+qwen2.5-0.5b,dd,dd0036,Have you asked Santa?,I would like to go to a dance，but I would rather stay at home.,False
+qwen2.5-0.5b,dd,dd0036,Have you asked Santa?,Which one would you like?,False
+qwen2.5-0.5b,dd,dd0048,"If you cant study everything, then that is probably the best way to go.","Well, your history exams are harder and heavier than once, so your prep is going to be a little harder as well.",False
+qwen2.5-0.5b,dd,dd0048,"If you cant study everything, then that is probably the best way to go.","Okay. So in general, what is the biggest takeaway from tonight’s unit?",False
+qwen2.5-0.5b,dd,dd0048,"If you cant study everything, then that is probably the best way to go.",He actually did a piece of work in his class. I dont know if he still loves history. He or others like him quit because they didnt want to change. I am willing to read anything.,False
+qwen2.5-0.5b,dd,dd0060,Around six pm.,"You'd better to dress in good costume, like Mary Poppins. You can have a nice photo here, no? OK! Ann Nisse, you're first to go.",False
+qwen2.5-0.5b,dd,dd0060,Around six pm.,"Good night, bye.",False
+qwen2.5-0.5b,dd,dd0060,Around six pm.,You're welcome. The arrangements are ready and all you need to do is bring some food.,False
+qwen2.5-0.5b,dd,dd0072,A man came into the bank with a gun.,There was a high speed thief going up the stairs. I s-------by security when I didn't want to leave their house. I tried to push him but he was ____66 ____to be,False
+qwen2.5-0.5b,dd,dd0072,A man came into the bank with a gun.,The person you saw with the car was the robber.,False
+qwen2.5-0.5b,dd,dd0072,A man came into the bank with a gun.,The bullies attacked me.,False
+qwen2.5-0.5b,dd,dd0084,Go right ahead.,"Maybe if you get some kind of interior décor books and ask at stores for them. I'd pay a lot of money to know instructional books with plain language, and paying nothing upfront. But still,",False
+qwen2.5-0.5b,dd,dd0084,Go right ahead.,"Well, I have some ideas for a bathroom. You could fit in mud flaps to keep the water baseboards stopped up.",False
+qwen2.5-0.5b,dd,dd0084,Go right ahead.,Ah! Sounds like you know where to start. I do the decorating myself.,False

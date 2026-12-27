@@ -1,0 +1,9 @@
+label,bits_per_s,wpm,kind
+"This project: EEG inner speech 4-class 27%, 4.5 s",0.0003,,eeg
+"EEG imagined words, best review entry 4-class 49% (4 s assumed)",0.048,,eeg
+P300 checkerboard 23 bits/min (Townsend 2010),0.3833,,eeg
+SSVEP free spelling 199 bits/min (Nakanishi 2018),3.3112,,eeg
+SSVEP cued 325 bits/min 75 char/min (Nakanishi 2018),5.4222,15.0,eeg
+"Card 2024 intracortical 32 WPM, 97.5% acc",,32.0,implant
+"Willett 2023 intracortical 62 WPM, 23.8% WER",,62.0,implant
+"Conversational speech ~150 WPM, ~39 bits/s (Coupé 2019)",39.0,150.0,speech

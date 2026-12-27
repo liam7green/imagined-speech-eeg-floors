@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
+*.pkl
+*.npy
+*.npz
+*.edf
+*.fif
+research/paper/latex/*.aux
+research/paper/latex/*.log
+research/paper/latex/*.out
+research/paper/latex/*.bbl
+research/paper/latex/*.blg
+research/paper/latex/*.pdf

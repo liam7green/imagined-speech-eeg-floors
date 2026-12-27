@@ -1,0 +1,572 @@
+{
+ "sub-01/paired": [
+  {
+   "subject": "sub-01",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_length",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.051974860463147414,
+   "ci_low": -0.09428671492544376,
+   "ci_high": -0.012390065059417862,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_timing",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.06054848783447883,
+   "ci_low": -0.09316454418513656,
+   "ci_high": -0.03254645673528176,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_eog",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.026272821037151877,
+   "ci_low": -0.05255472715502376,
+   "ci_high": 0.0010870763715181114,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_misc",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.04342434959504296,
+   "ci_low": -0.06917524194926666,
+   "ci_high": -0.021203142847166623,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_hf30",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.026612126287843173,
+   "ci_low": -0.05704596105855869,
+   "ci_high": 0.0011868292517198125,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F3_lodo_post_ts",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.0302913573740644,
+   "ci_low": -0.050950472010809225,
+   "ci_high": -0.012600349641613348,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "F3_lodo_authimg_ts",
+   "b": "F2_length",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.04222168459674912,
+   "ci_low": -0.08110868941989495,
+   "ci_high": -0.004492135261891009,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "F3_lodo_authimg_ts",
+   "b": "F2_timing",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.05079531196808053,
+   "ci_low": -0.0776700334638434,
+   "ci_high": -0.026873195178224084,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "F3_lodo_authimg_ts",
+   "b": "D_lodo_authimg_eog",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.016540411083586032,
+   "ci_low": -0.038646243878023796,
+   "ci_high": 0.005598986159061863,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "F3_lodo_authimg_ts",
+   "b": "F1_lodo_imagery_ts",
+   "n": 6633,
+   "same_labels": true,
+   "mean": 0.009753175866398305,
+   "ci_low": -0.004445929720225458,
+   "ci_high": 0.024692261159811605,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "F3_lodo_authimg_ts_ynext",
+   "b": "F3_lodo_authimg_ts",
+   "n": 6588,
+   "same_labels": false,
+   "mean": -0.013301252477939727,
+   "ci_low": -0.026428884844894602,
+   "ci_high": -0.0008209438417380612
+  },
+  {
+   "subject": "sub-01",
+   "a": "F3_lodo_reading_ts",
+   "b": "F1_lodo_imagery_ts",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.01990867444441173,
+   "ci_low": -0.040829060084146454,
+   "ci_high": 0.0013432715426133434,
+   "n_clusters": 45
+  }
+ ],
+ "sub-01/paired_lr": [
+  {
+   "subject": "sub-01",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F2_length",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.010532959295069621,
+   "ci_low": -0.04466584657680088,
+   "ci_high": 0.022091961797915744,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F2_timing",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.019106586666401037,
+   "ci_low": -0.03770019304260765,
+   "ci_high": -0.0033077615637175867,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F2_eog",
+   "n": 6633,
+   "same_labels": true,
+   "mean": 0.015169080130925919,
+   "ci_low": 0.0005184328361133754,
+   "ci_high": 0.03337087209240963,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "S_lodo_post_ts_lr",
+   "n": 6633,
+   "same_labels": true,
+   "mean": -0.0035858436243868396,
+   "ci_low": -0.010248514333474287,
+   "ci_high": 0.0024319272774362827,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-01",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F1_lodo_imagery_ts",
+   "n": 6633,
+   "same_labels": true,
+   "mean": 0.04144190116807779,
+   "ci_low": 0.02601407118325306,
+   "ci_high": 0.058417789004030586,
+   "n_clusters": 45
+  }
+ ],
+ "sub-02/paired": [
+  {
+   "subject": "sub-02",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_length",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.01654121476625967,
+   "ci_low": -0.0605333826214484,
+   "ci_high": 0.025797101412033115,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_timing",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.0469935195057343,
+   "ci_low": -0.07305079989423009,
+   "ci_high": -0.022462790787537767,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_eog",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.030318637990077755,
+   "ci_low": -0.05323903610983193,
+   "ci_high": -0.010346949281477046,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_misc",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.03659309533360416,
+   "ci_low": -0.05518973205045159,
+   "ci_high": -0.017972049624923752,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_hf30",
+   "n": 5631,
+   "same_labels": true,
+   "mean": 0.003000559250814865,
+   "ci_low": -0.017642989384134673,
+   "ci_high": 0.023398624723648193,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F3_lodo_post_ts",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.02238891135266408,
+   "ci_low": -0.04220038642535094,
+   "ci_high": -0.004127931202899812,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "F3_lodo_authimg_ts",
+   "b": "F2_length",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.04011502422284118,
+   "ci_low": -0.0780929176025221,
+   "ci_high": -0.002363108440552499,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "F3_lodo_authimg_ts",
+   "b": "F2_timing",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.07056732896231581,
+   "ci_low": -0.09381891612731728,
+   "ci_high": -0.04615756710430673,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "F3_lodo_authimg_ts",
+   "b": "D_lodo_authimg_eog",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.05290613910447718,
+   "ci_low": -0.07131018680311307,
+   "ci_high": -0.0347140273637899,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "F3_lodo_authimg_ts",
+   "b": "F1_lodo_imagery_ts",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.023573809456581503,
+   "ci_low": -0.041286389918774265,
+   "ci_high": -0.005408067890031623,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "F3_lodo_authimg_ts_ynext",
+   "b": "F3_lodo_authimg_ts",
+   "n": 5595,
+   "same_labels": false,
+   "mean": 0.012930830823961972,
+   "ci_low": -0.0036304287785486854,
+   "ci_high": 0.029157877494321874
+  },
+  {
+   "subject": "sub-02",
+   "a": "F3_lodo_reading_ts",
+   "b": "F1_lodo_imagery_ts",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.004943418153496806,
+   "ci_low": -0.02995292045683864,
+   "ci_high": 0.019892001320407294,
+   "n_clusters": 45
+  }
+ ],
+ "sub-02/paired_lr": [
+  {
+   "subject": "sub-02",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F2_length",
+   "n": 5631,
+   "same_labels": true,
+   "mean": 0.015642648919280234,
+   "ci_low": -0.028462378764034027,
+   "ci_high": 0.057898371803044246,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F2_timing",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.014809655820194386,
+   "ci_low": -0.03493094577390513,
+   "ci_high": 0.003059372927071855,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F2_eog",
+   "n": 5631,
+   "same_labels": true,
+   "mean": 0.0018652256954621534,
+   "ci_low": -0.010821060982849908,
+   "ci_high": 0.012973058589496267,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "S_lodo_post_ts_lr",
+   "n": 5631,
+   "same_labels": true,
+   "mean": -0.007223042145961349,
+   "ci_low": -0.014077801681441715,
+   "ci_high": -0.0015332106121470112,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-02",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F1_lodo_imagery_ts",
+   "n": 5631,
+   "same_labels": true,
+   "mean": 0.03218386368553991,
+   "ci_low": 0.014628284333189067,
+   "ci_high": 0.04934144030076889,
+   "n_clusters": 45
+  }
+ ],
+ "sub-03/paired": [
+  {
+   "subject": "sub-03",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_length",
+   "n": 6681,
+   "same_labels": true,
+   "mean": 0.004401063221343169,
+   "ci_low": -0.033798671109521956,
+   "ci_high": 0.04340234319927812,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_timing",
+   "n": 6681,
+   "same_labels": true,
+   "mean": -0.019779537458094933,
+   "ci_low": -0.038643407583622946,
+   "ci_high": -0.0001999392854901604,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_eog",
+   "n": 6681,
+   "same_labels": true,
+   "mean": -0.0016685125395422416,
+   "ci_low": -0.02171181135604064,
+   "ci_high": 0.021202502693917366,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_misc",
+   "n": 6681,
+   "same_labels": true,
+   "mean": -0.013770389259669233,
+   "ci_low": -0.03496205876761569,
+   "ci_high": 0.010040850797659314,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F2_hf30",
+   "n": 6681,
+   "same_labels": true,
+   "mean": 0.00026205224738268175,
+   "ci_low": -0.02222073885455965,
+   "ci_high": 0.024502661040545475,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "F1_lodo_imagery_ts",
+   "b": "F3_lodo_post_ts",
+   "n": 6681,
+   "same_labels": true,
+   "mean": 0.020348898662921562,
+   "ci_low": 0.0028207423017845776,
+   "ci_high": 0.038675777861162774,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "F3_lodo_authimg_ts",
+   "b": "F2_length",
+   "n": 6681,
+   "same_labels": true,
+   "mean": -0.01222706050225487,
+   "ci_low": -0.05056174850043492,
+   "ci_high": 0.02609838145543921,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "F3_lodo_authimg_ts",
+   "b": "F2_timing",
+   "n": 6681,
+   "same_labels": true,
+   "mean": -0.03640766118169296,
+   "ci_low": -0.05431088454268399,
+   "ci_high": -0.019156807182647343,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "F3_lodo_authimg_ts",
+   "b": "D_lodo_authimg_eog",
+   "n": 6681,
+   "same_labels": true,
+   "mean": -0.030476232049293412,
+   "ci_low": -0.05006841113374991,
+   "ci_high": -0.011506630738049922,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "F3_lodo_authimg_ts",
+   "b": "F1_lodo_imagery_ts",
+   "n": 6681,
+   "same_labels": true,
+   "mean": -0.016628123723598034,
+   "ci_low": -0.03539837380301128,
+   "ci_high": 0.0014996239423595524,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "F3_lodo_authimg_ts_ynext",
+   "b": "F3_lodo_authimg_ts",
+   "n": 6636,
+   "same_labels": false,
+   "mean": -0.014497471679166854,
+   "ci_low": -0.03081068603820149,
+   "ci_high": 0.0015677733717149908
+  },
+  {
+   "subject": "sub-03",
+   "a": "F3_lodo_reading_ts",
+   "b": "F1_lodo_imagery_ts",
+   "n": 6681,
+   "same_labels": true,
+   "mean": -0.009544846768200946,
+   "ci_low": -0.027520482310421906,
+   "ci_high": 0.009482004699506105,
+   "n_clusters": 45
+  }
+ ],
+ "sub-03/paired_lr": [
+  {
+   "subject": "sub-03",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F2_length",
+   "n": 6681,
+   "same_labels": true,
+   "mean": 0.03270526340210472,
+   "ci_low": -0.00020130362476212006,
+   "ci_high": 0.0648402264924561,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F2_timing",
+   "n": 6681,
+   "same_labels": true,
+   "mean": 0.008524662722666627,
+   "ci_low": -0.0023450407185305216,
+   "ci_high": 0.018439289961350153,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F2_eog",
+   "n": 6681,
+   "same_labels": true,
+   "mean": 0.026635687641219322,
+   "ci_low": 0.017386241717154857,
+   "ci_high": 0.037317706586428204,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "S_lodo_post_ts_lr",
+   "n": 6681,
+   "same_labels": true,
+   "mean": 0.009712179796445819,
+   "ci_low": 0.003396279686406007,
+   "ci_high": 0.016162211527032105,
+   "n_clusters": 45
+  },
+  {
+   "subject": "sub-03",
+   "a": "S_lodo_imagery_ts_lr",
+   "b": "F1_lodo_imagery_ts",
+   "n": 6681,
+   "same_labels": true,
+   "mean": 0.028304200180761564,
+   "ci_low": 0.011438978418521034,
+   "ci_high": 0.04476446128108037,
+   "n_clusters": 45
+  }
+ ]
+}

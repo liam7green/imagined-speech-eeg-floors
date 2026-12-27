@@ -1,0 +1,91 @@
+{
+ "white_check_psd2": 1.9998421669006348,
+ "magnitudes": {
+  "eeg8": {
+   "precentral_crown_L_10nAm": 2.153200626373291,
+   "precentral_sulcal_L_10nAm": 1.3021230697631836,
+   "heschl_L_10nAm": 0.8196607828140259,
+   "heschl_R_10nAm": 0.7076599597930908,
+   "N100_bilateral_30nAm": 4.118350028991699,
+   "N100_Cz_minus_ears_30nAm": 3.4046781063079834,
+   "transfer_r1.5mm": 0.00718271170228773,
+   "transfer_r4mm": 0.01122728587269269,
+   "transfer_r10mm": 0.023867164494488197,
+   "transfer_r20mm": 0.05729645750145655,
+   "transfer_r25mm": 0.10551364903756233
+  },
+  "eeg64": {
+   "precentral_crown_L_10nAm": 2.0197720527648926,
+   "precentral_sulcal_L_10nAm": 1.5551186800003052,
+   "heschl_L_10nAm": 1.5615060329437256,
+   "heschl_R_10nAm": 1.4562658071517944,
+   "N100_bilateral_30nAm": 4.6863694190979,
+   "transfer_r1.5mm": 0.00622768126198686,
+   "transfer_r4mm": 0.010086280685479641,
+   "transfer_r10mm": 0.02164131603578269,
+   "transfer_r20mm": 0.04671226773414795,
+   "transfer_r25mm": 0.08830453395810256
+  },
+  "eeg128": {
+   "precentral_crown_L_10nAm": 2.7300238609313965,
+   "precentral_sulcal_L_10nAm": 1.6264519691467285,
+   "heschl_L_10nAm": 1.5667901039123535,
+   "heschl_R_10nAm": 1.4505665302276611,
+   "N100_bilateral_30nAm": 4.76589298248291,
+   "transfer_r1.5mm": 0.008241852884013925,
+   "transfer_r4mm": 0.012600133040810948,
+   "transfer_r10mm": 0.026512991174821036,
+   "transfer_r20mm": 0.05289751297183987,
+   "transfer_r25mm": 0.09720797626483209
+  },
+  "squid102": {
+   "precentral_crown_L_10nAm": 11.900192260742188,
+   "precentral_sulcal_L_10nAm": 119.2072982788086,
+   "heschl_L_10nAm": 42.416839599609375,
+   "heschl_R_10nAm": 34.085384368896484,
+   "N100_bilateral_30nAm": 117.44164276123047,
+   "transfer_r1.5mm": 0.10576771339529793,
+   "transfer_r4mm": 0.18469000540499347,
+   "transfer_r10mm": 0.1872739023568154,
+   "transfer_r20mm": 0.4047329292729176,
+   "transfer_r25mm": 0.944551352472141
+  },
+  "opm128": {
+   "precentral_crown_L_10nAm": 30.704771041870117,
+   "precentral_sulcal_L_10nAm": 323.8751220703125,
+   "heschl_L_10nAm": 93.35038757324219,
+   "heschl_R_10nAm": 70.15455627441406,
+   "N100_bilateral_30nAm": 274.9460754394531,
+   "transfer_r1.5mm": 0.2501572251845126,
+   "transfer_r4mm": 0.42706692660791207,
+   "transfer_r10mm": 0.44968448296073243,
+   "transfer_r20mm": 0.9316482951331814,
+   "transfer_r25mm": 2.1898804678797146
+  },
+  "opm128x3": {
+   "precentral_crown_L_10nAm": 30.704771041870117,
+   "precentral_sulcal_L_10nAm": 342.3653869628906,
+   "heschl_L_10nAm": 99.66786193847656,
+   "heschl_R_10nAm": 81.53215026855469,
+   "N100_bilateral_30nAm": 274.9460754394531,
+   "transfer_r1.5mm": 0.2501572251845126,
+   "transfer_r4mm": 0.42706692660791207,
+   "transfer_r10mm": 0.44968448296073243,
+   "transfer_r20mm": 0.9316482951331814,
+   "transfer_r25mm": 2.1898804678797146
+  }
+ },
+ "mne_sample": {
+  "t_peak": 0.08990784592127454,
+  "mag_max_fT": 454.4549936841021,
+  "eeg_max_uV": 7.072573356304107,
+  "Q_fit_nAm": {
+   "Left": 48.69253968678712,
+   "Right": 54.70199547231876
+  },
+  "pred_template": {
+   "eeg64": 8.071545600891113,
+   "squid102": 188.65286254882812
+  }
+ }
+}

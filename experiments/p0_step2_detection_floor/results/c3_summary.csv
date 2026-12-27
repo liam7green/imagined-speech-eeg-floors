@@ -1,0 +1,16 @@
+part,decoder,amp,50,100,200,400
+i_d3_code,erp_flat_lr,0.0,-0.034,-0.002,-0.004,-0.003
+i_d3_code,erp_flat_lr,4.0,-0.029,0.0,0.05,0.168
+i_d3_code,erp_flat_lr,8.0,0.02,0.171,0.478,0.853
+ii_ours_same_data,oracle,0.0,0.0,0.0,0.0,0.0
+ii_ours_same_data,oracle,4.0,0.739,0.859,1.008,1.182
+ii_ours_same_data,oracle,8.0,1.398,1.529,1.688,1.783
+ii_ours_same_data,stlda,0.0,-0.015,-0.001,-0.003,-0.001
+ii_ours_same_data,stlda,4.0,0.029,0.19,0.336,0.612
+ii_ours_same_data,stlda,8.0,0.469,0.886,1.221,1.585
+iii_substituted,erp_flat_lr,0.0,,-0.016,-0.001,
+iii_substituted,erp_flat_lr,4.0,,0.018,0.091,
+iii_substituted,erp_flat_lr,8.0,,0.245,0.617,
+iii_substituted,stlda,0.0,,-0.013,-0.007,-0.002
+iii_substituted,stlda,4.0,,0.141,0.298,0.452
+iii_substituted,stlda,8.0,,0.76,0.944,1.065

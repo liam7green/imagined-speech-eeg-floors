@@ -1,0 +1,1184 @@
+{
+ "labram/m8": {
+  "repo": "braindecode/labram-pretrained",
+  "load_warnings": [],
+  "load_s": 3.1,
+  "loaded_pct": 99.9,
+  "new_modules": [
+   "fc_norm"
+  ],
+  "n_params": 5819936,
+  "card_datasets": [
+   "BCIC-IV-1",
+   "Emobrain",
+   "WAY-EEG-GAL",
+   "Inria-BCI-Challenge",
+   "on004362",
+   "Trujillo2020",
+   "Trujillo2017",
+   "SEED",
+   "SEED-IV",
+   "SEED-GER",
+   "SEED-FRA",
+   "nm000385",
+   "SPIS-Resting-State",
+   "nm000216",
+   "TUAR",
+   "TUEP",
+   "TUSZ",
+   "TUSL"
+  ],
+  "fwd_ms_per_epoch": 8.1,
+  "out_shapes": {
+   "features": [
+    4,
+    32,
+    200
+   ],
+   "cls_token": [
+    4,
+    200
+   ],
+   "tokens": [
+    4,
+    8,
+    4,
+    200
+   ],
+   "embedding": [
+    4,
+    200
+   ]
+  },
+  "emb_std_across_batch": 0.07782420516014099,
+  "ok": true
+ },
+ "labram/m5": {
+  "repo": "braindecode/labram-pretrained",
+  "load_warnings": [],
+  "load_s": 0.2,
+  "loaded_pct": 99.9,
+  "new_modules": [
+   "fc_norm"
+  ],
+  "n_params": 5819936,
+  "card_datasets": [
+   "BCIC-IV-1",
+   "Emobrain",
+   "WAY-EEG-GAL",
+   "Inria-BCI-Challenge",
+   "on004362",
+   "Trujillo2020",
+   "Trujillo2017",
+   "SEED",
+   "SEED-IV",
+   "SEED-GER",
+   "SEED-FRA",
+   "nm000385",
+   "SPIS-Resting-State",
+   "nm000216",
+   "TUAR",
+   "TUEP",
+   "TUSZ",
+   "TUSL"
+  ],
+  "fwd_ms_per_epoch": 11.3,
+  "out_shapes": {
+   "features": [
+    4,
+    20,
+    200
+   ],
+   "cls_token": [
+    4,
+    200
+   ],
+   "tokens": [
+    4,
+    5,
+    4,
+    200
+   ],
+   "embedding": [
+    4,
+    200
+   ]
+  },
+  "emb_std_across_batch": 0.10126587003469467,
+  "ok": true
+ },
+ "biot_six18/m8": {
+  "repo": "braindecode/biot-pretrained-six-datasets-18chs",
+  "load_warnings": [
+   "Strategy 'spline': reconstructed row gain |w|_1 = 3.81 > 2; the map amplifies noise. Supply more channels or a smoother strategy."
+  ],
+  "load_s": 1.6,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 3187202,
+  "card_datasets": [
+   "SHHS",
+   "PREST",
+   "nm000110",
+   "IIIC",
+   "TUAB",
+   "TUEV"
+  ],
+  "fwd_ms_per_epoch": 7.4,
+  "out_shapes": {
+   "features": [
+    4,
+    256
+   ],
+   "cls_token": null,
+   "tokens": [
+    4,
+    18,
+    7,
+    256
+   ],
+   "logits": [
+    4,
+    2
+   ],
+   "embedding": [
+    4,
+    256
+   ]
+  },
+  "emb_std_across_batch": 6.7637834548950195,
+  "ok": true
+ },
+ "biot_six18/m5": {
+  "repo": "braindecode/biot-pretrained-six-datasets-18chs",
+  "load_warnings": [
+   "Strategy 'spline': reconstructed row gain |w|_1 = 3.45 > 2; the map amplifies noise. Supply more channels or a smoother strategy."
+  ],
+  "load_s": 0.1,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 3187202,
+  "card_datasets": [
+   "SHHS",
+   "PREST",
+   "nm000110",
+   "IIIC",
+   "TUAB",
+   "TUEV"
+  ],
+  "fwd_ms_per_epoch": 7.4,
+  "out_shapes": {
+   "features": [
+    4,
+    256
+   ],
+   "cls_token": null,
+   "tokens": [
+    4,
+    18,
+    7,
+    256
+   ],
+   "logits": [
+    4,
+    2
+   ],
+   "embedding": [
+    4,
+    256
+   ]
+  },
+  "emb_std_across_batch": 9.366007804870605,
+  "ok": true
+ },
+ "luna_base/m8": {
+  "repo": "PulpBio/LUNA",
+  "load_warnings": [
+   "Time dimension (1024) is not divisible by patch_size (40). Input will be padded.",
+   "enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True"
+  ],
+  "load_s": 1.0,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 6572857,
+  "card_datasets": [
+   "TUEG",
+   "Siena",
+   "TUAB",
+   "TUAR",
+   "TUSL",
+   "SEED-V"
+  ],
+  "fwd_ms_per_epoch": 10.9,
+  "out_shapes": {
+   "features": [
+    4,
+    26,
+    256
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    256
+   ]
+  },
+  "emb_std_across_batch": 0.04387310519814491,
+  "ok": true
+ },
+ "luna_base/m5": {
+  "repo": "PulpBio/LUNA",
+  "load_warnings": [
+   "Time dimension (1024) is not divisible by patch_size (40). Input will be padded.",
+   "enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True"
+  ],
+  "load_s": 0.2,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 6572857,
+  "card_datasets": [
+   "TUEG",
+   "Siena",
+   "TUAB",
+   "TUAR",
+   "TUSL",
+   "SEED-V"
+  ],
+  "fwd_ms_per_epoch": 8.4,
+  "out_shapes": {
+   "features": [
+    4,
+    26,
+    256
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    256
+   ]
+  },
+  "emb_std_across_batch": 0.04881826788187027,
+  "ok": true
+ },
+ "axon/m8": {
+  "repo": "MannasAI/axon-eeg",
+  "load_warnings": [],
+  "load_s": 3.7,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 118629850,
+  "card_datasets": [],
+  "fwd_ms_per_epoch": 122.0,
+  "out_shapes": {
+   "features": [
+    4,
+    512
+   ],
+   "tokens": [
+    4,
+    8,
+    4,
+    512
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 0.06697011739015579,
+  "ok": true
+ },
+ "axon/m5": {
+  "repo": "MannasAI/axon-eeg",
+  "load_warnings": [],
+  "load_s": 1.5,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 118629850,
+  "card_datasets": [],
+  "fwd_ms_per_epoch": 63.8,
+  "out_shapes": {
+   "features": [
+    4,
+    512
+   ],
+   "tokens": [
+    4,
+    5,
+    4,
+    512
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 0.07718139886856079,
+  "ok": true
+ },
+ "neurorvq/m8": {
+  "repo": "braindecode/neurorvq-eeg-pretrained",
+  "load_warnings": [],
+  "load_s": 1.1,
+  "loaded_pct": 98.3,
+  "new_modules": [
+   "fc_norm",
+   "final_layer"
+  ],
+  "n_params": 5971490,
+  "card_datasets": [
+   "BCIC-IV-1",
+   "WAY-EEG-GAL",
+   "on004362",
+   "nm000216",
+   "Inria-BCI-Challenge",
+   "Trujillo2020",
+   "Trujillo2017",
+   "SPIS-Resting-State",
+   "TUAR",
+   "nm000385",
+   "TUEP",
+   "TUSZ"
+  ],
+  "fwd_ms_per_epoch": 30.4,
+  "out_shapes": {
+   "features": [
+    4,
+    25600
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    25600
+   ]
+  },
+  "emb_std_across_batch": 0.20659713447093964,
+  "ok": true
+ },
+ "neurorvq/m5": {
+  "repo": "braindecode/neurorvq-eeg-pretrained",
+  "load_warnings": [],
+  "load_s": 0.2,
+  "loaded_pct": 98.9,
+  "new_modules": [
+   "fc_norm",
+   "final_layer"
+  ],
+  "n_params": 5933090,
+  "card_datasets": [
+   "BCIC-IV-1",
+   "WAY-EEG-GAL",
+   "on004362",
+   "nm000216",
+   "Inria-BCI-Challenge",
+   "Trujillo2020",
+   "Trujillo2017",
+   "SPIS-Resting-State",
+   "TUAR",
+   "nm000385",
+   "TUEP",
+   "TUSZ"
+  ],
+  "fwd_ms_per_epoch": 30.7,
+  "out_shapes": {
+   "features": [
+    4,
+    16000
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    16000
+   ]
+  },
+  "emb_std_across_batch": 0.2304716259241104,
+  "ok": true
+ },
+ "cbramod/m8": {
+  "repo": "braindecode/cbramod-pretrained",
+  "load_warnings": [],
+  "load_s": 14.6,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 4924000,
+  "card_datasets": [
+   "TUEG"
+  ],
+  "fwd_ms_per_epoch": 6.0,
+  "out_shapes": {
+   "features": [
+    4,
+    8,
+    4,
+    200
+   ],
+   "cls_token": null,
+   "tokens": [
+    4,
+    8,
+    4,
+    200
+   ],
+   "embedding": [
+    4,
+    200
+   ]
+  },
+  "emb_std_across_batch": 0.016017716377973557,
+  "ok": true
+ },
+ "cbramod/m5": {
+  "repo": "braindecode/cbramod-pretrained",
+  "load_warnings": [],
+  "load_s": 0.4,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 4924000,
+  "card_datasets": [
+   "TUEG"
+  ],
+  "fwd_ms_per_epoch": 6.7,
+  "out_shapes": {
+   "features": [
+    4,
+    5,
+    4,
+    200
+   ],
+   "cls_token": null,
+   "tokens": [
+    4,
+    5,
+    4,
+    200
+   ],
+   "embedding": [
+    4,
+    200
+   ]
+  },
+  "emb_std_across_batch": 0.026644716039299965,
+  "ok": true
+ },
+ "biot_prest16_slots/m8": {
+  "repo": "braindecode/biot-pretrained-prest-16chs",
+  "ok": false,
+  "error": "RuntimeError: Error(s) in loading state_dict for BIOT:\n\tsize mismatch for encoder.channel_tokens.weight: copying a param with shape torch.Size([16, 256]) from checkpoint, the shape in current model is torch.Size([8, 256]).",
+  "tb": "2/site-packages/braindecode/models/base.py\", line 2460, in _from_pretrained\n    model = super()._from_pretrained(  # type: ignore\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 786, in _from_pretrained\n    return cls._load_as_safetensor(model, model_file, map_location, strict)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 824, in _load_as_safetensor\n    safetensors.torch.load_model(cast(Any, model), model_file, strict=strict, device=map_location)\n  File \"/usr/local/lib/python3.12/site-packages/safetensors/torch.py\", line 233, in load_model\n    missing, unexpected = model.load_state_dict(state_dict, strict=False)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/braindecode/models/base.py\", line 1886, in load_state_dict\n    result = super().load_state_dict(new_state_dict, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 2648, in load_state_dict\n    raise RuntimeError(\nRuntimeError: Error(s) in loading state_dict for BIOT:\n\tsize mismatch for encoder.channel_tokens.weight: copying a param with shape torch.Size([16, 256]) from checkpoint, the shape in current model is torch.Size([8, 256]).\n"
+ },
+ "biot_prest16_slots/m5": {
+  "repo": "braindecode/biot-pretrained-prest-16chs",
+  "ok": false,
+  "error": "RuntimeError: Error(s) in loading state_dict for BIOT:\n\tsize mismatch for encoder.channel_tokens.weight: copying a param with shape torch.Size([16, 256]) from checkpoint, the shape in current model is torch.Size([5, 256]).",
+  "tb": "2/site-packages/braindecode/models/base.py\", line 2460, in _from_pretrained\n    model = super()._from_pretrained(  # type: ignore\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 786, in _from_pretrained\n    return cls._load_as_safetensor(model, model_file, map_location, strict)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 824, in _load_as_safetensor\n    safetensors.torch.load_model(cast(Any, model), model_file, strict=strict, device=map_location)\n  File \"/usr/local/lib/python3.12/site-packages/safetensors/torch.py\", line 233, in load_model\n    missing, unexpected = model.load_state_dict(state_dict, strict=False)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/braindecode/models/base.py\", line 1886, in load_state_dict\n    result = super().load_state_dict(new_state_dict, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 2648, in load_state_dict\n    raise RuntimeError(\nRuntimeError: Error(s) in loading state_dict for BIOT:\n\tsize mismatch for encoder.channel_tokens.weight: copying a param with shape torch.Size([16, 256]) from checkpoint, the shape in current model is torch.Size([5, 256]).\n"
+ },
+ "eegdino_small/m8": {
+  "repo": "braindecode/eegdino-small-pretrained",
+  "load_warnings": [],
+  "load_s": 2.2,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 4539596,
+  "card_datasets": [
+   "TUEG"
+  ],
+  "fwd_ms_per_epoch": 6.8,
+  "out_shapes": {
+   "features": [
+    4,
+    32,
+    200
+   ],
+   "cls_token": [
+    4,
+    200
+   ],
+   "embedding": [
+    4,
+    200
+   ]
+  },
+  "emb_std_across_batch": 0.048266492784023285,
+  "ok": true
+ },
+ "eegdino_small/m5": {
+  "repo": "braindecode/eegdino-small-pretrained",
+  "load_warnings": [],
+  "load_s": 0.4,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 4539596,
+  "card_datasets": [
+   "TUEG"
+  ],
+  "fwd_ms_per_epoch": 5.2,
+  "out_shapes": {
+   "features": [
+    4,
+    20,
+    200
+   ],
+   "cls_token": [
+    4,
+    200
+   ],
+   "embedding": [
+    4,
+    200
+   ]
+  },
+  "emb_std_across_batch": 0.048087771981954575,
+  "ok": true
+ },
+ "pratibha2/m8": {
+  "repo": "braindecode/pratibha2-pretrained",
+  "load_warnings": [],
+  "load_s": 5.0,
+  "loaded_pct": 99.9,
+  "new_modules": [
+   "final_layer.0",
+   "final_layer.3"
+  ],
+  "n_params": 92879746,
+  "card_datasets": [
+   "TUH",
+   "I-CARE"
+  ],
+  "fwd_ms_per_epoch": 90.2,
+  "out_shapes": {
+   "features": [
+    4,
+    512
+   ],
+   "tokens": [
+    4,
+    8,
+    4,
+    512
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 0.06912045925855637,
+  "ok": true
+ },
+ "pratibha2/m5": {
+  "repo": "braindecode/pratibha2-pretrained",
+  "load_warnings": [],
+  "load_s": 1.3,
+  "loaded_pct": 99.9,
+  "new_modules": [
+   "final_layer.0",
+   "final_layer.3"
+  ],
+  "n_params": 92879746,
+  "card_datasets": [
+   "TUH",
+   "I-CARE"
+  ],
+  "fwd_ms_per_epoch": 75.8,
+  "out_shapes": {
+   "features": [
+    4,
+    512
+   ],
+   "tokens": [
+    4,
+    5,
+    4,
+    512
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 0.08459559082984924,
+  "ok": true
+ },
+ "brainomni_tiny/m8": {
+  "repo": "braindecode/brainomni-tiny-pretrained",
+  "load_warnings": [],
+  "load_s": 2.9,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 13997796,
+  "card_datasets": [
+   "nm000229",
+   "Armeni2022",
+   "OMEGA",
+   "CamCAN",
+   "on002680",
+   "on002721",
+   "on003555",
+   "on003682",
+   "on003775",
+   "on004107",
+   "on004148",
+   "on004078",
+   "ds004186",
+   "ds004212",
+   "on004276",
+   "ds004330",
+   "on004357",
+   "on004796",
+   "on005241",
+   "Kymata-SOTO",
+   "on005505",
+   "on005506",
+   "on005507",
+   "on005508",
+   "on005509",
+   "on005510",
+   "on005511",
+   "on005512",
+   "on005620"
+  ],
+  "fwd_ms_per_epoch": 151.1,
+  "out_shapes": {
+   "features": [
+    4,
+    4096
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    4096
+   ]
+  },
+  "emb_std_across_batch": 0.007725054398179054,
+  "ok": true
+ },
+ "brainomni_tiny/m5": {
+  "repo": "braindecode/brainomni-tiny-pretrained",
+  "load_warnings": [],
+  "load_s": 0.6,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 13997796,
+  "card_datasets": [
+   "nm000229",
+   "Armeni2022",
+   "OMEGA",
+   "CamCAN",
+   "on002680",
+   "on002721",
+   "on003555",
+   "on003682",
+   "on003775",
+   "on004107",
+   "on004148",
+   "on004078",
+   "ds004186",
+   "ds004212",
+   "on004276",
+   "ds004330",
+   "on004357",
+   "on004796",
+   "on005241",
+   "Kymata-SOTO",
+   "on005505",
+   "on005506",
+   "on005507",
+   "on005508",
+   "on005509",
+   "on005510",
+   "on005511",
+   "on005512",
+   "on005620"
+  ],
+  "fwd_ms_per_epoch": 154.6,
+  "out_shapes": {
+   "features": [
+    4,
+    4096
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    4096
+   ]
+  },
+  "emb_std_across_batch": 0.00827742088586092,
+  "ok": true
+ },
+ "eegpt/m8": {
+  "repo": "braindecode/eegpt-pretrained",
+  "load_warnings": [],
+  "load_s": 3.9,
+  "loaded_pct": 99.9,
+  "new_modules": [
+   "final_layer.probe1",
+   "final_layer.probe1.parametrizations.weight",
+   "final_layer.probe2",
+   "final_layer.probe2.parametrizations.weight"
+  ],
+  "n_params": 25320449,
+  "card_datasets": [
+   "on004362",
+   "nm000172",
+   "nm000126",
+   "SEED",
+   "nm000166"
+  ],
+  "fwd_ms_per_epoch": 246.0,
+  "out_shapes": {
+   "features": [
+    4,
+    31,
+    2048
+   ],
+   "cls_token": null,
+   "tokens": [
+    4,
+    31,
+    4,
+    512
+   ],
+   "embedding": [
+    4,
+    2048
+   ]
+  },
+  "emb_std_across_batch": 0.14730164408683777,
+  "ok": true
+ },
+ "eegpt/m5": {
+  "repo": "braindecode/eegpt-pretrained",
+  "load_warnings": [],
+  "load_s": 0.6,
+  "loaded_pct": 99.9,
+  "new_modules": [
+   "final_layer.probe1",
+   "final_layer.probe1.parametrizations.weight",
+   "final_layer.probe2",
+   "final_layer.probe2.parametrizations.weight"
+  ],
+  "n_params": 25320449,
+  "card_datasets": [
+   "on004362",
+   "nm000172",
+   "nm000126",
+   "SEED",
+   "nm000166"
+  ],
+  "fwd_ms_per_epoch": 130.1,
+  "out_shapes": {
+   "features": [
+    4,
+    31,
+    2048
+   ],
+   "cls_token": null,
+   "tokens": [
+    4,
+    31,
+    4,
+    512
+   ],
+   "embedding": [
+    4,
+    2048
+   ]
+  },
+  "emb_std_across_batch": 0.15463437139987946,
+  "ok": true
+ },
+ "reve_base/m8": {
+  "repo": "brain-bzh/reve-base",
+  "load_warnings": [
+   "REVE's patches do not tile 800 samples: the input will be padded."
+  ],
+  "load_s": 2.2,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 69189120,
+  "card_datasets": [],
+  "fwd_ms_per_epoch": 83.4,
+  "out_shapes": {
+   "features": [
+    4,
+    8,
+    5,
+    512
+   ],
+   "cls_token": null,
+   "tokens": [
+    4,
+    8,
+    5,
+    512
+   ],
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 1.9089343547821045,
+  "ok": true
+ },
+ "reve_base/m5": {
+  "repo": "brain-bzh/reve-base",
+  "load_warnings": [
+   "REVE's patches do not tile 800 samples: the input will be padded."
+  ],
+  "load_s": 0.6,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 69189120,
+  "card_datasets": [],
+  "fwd_ms_per_epoch": 43.1,
+  "out_shapes": {
+   "features": [
+    4,
+    5,
+    5,
+    512
+   ],
+   "cls_token": null,
+   "tokens": [
+    4,
+    5,
+    5,
+    512
+   ],
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 2.121907949447632,
+  "ok": true
+ },
+ "signaljepa/m8": {
+  "repo": "braindecode/signal-jepa",
+  "load_warnings": [],
+  "load_s": 0.8,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 3456852,
+  "card_datasets": [
+   "nm000338",
+   "nm000323",
+   "nm000273"
+  ],
+  "fwd_ms_per_epoch": 2.6,
+  "out_shapes": {
+   "features": [
+    4,
+    24,
+    64
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    64
+   ]
+  },
+  "emb_std_across_batch": 1.7462114101363113e-06,
+  "ok": true
+ },
+ "signaljepa/m5": {
+  "repo": "braindecode/signal-jepa",
+  "load_warnings": [],
+  "load_s": 0.1,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 3456852,
+  "card_datasets": [
+   "nm000338",
+   "nm000323",
+   "nm000273"
+  ],
+  "fwd_ms_per_epoch": 2.3,
+  "out_shapes": {
+   "features": [
+    4,
+    15,
+    64
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    64
+   ]
+  },
+  "emb_std_across_batch": 3.0484138733299915e-06,
+  "ok": true
+ },
+ "guetschel2026/m8": {
+  "repo": "PierreGtch/eeg-fm-masking_jepa_r9cm_L2",
+  "load_warnings": [],
+  "load_s": 1.0,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 12687872,
+  "card_datasets": [],
+  "fwd_ms_per_epoch": 8.7,
+  "out_shapes": {
+   "features": [
+    4,
+    8,
+    4,
+    512
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 0.10118023306131363,
+  "ok": true
+ },
+ "guetschel2026/m5": {
+  "repo": "PierreGtch/eeg-fm-masking_jepa_r9cm_L2",
+  "load_warnings": [],
+  "load_s": 0.1,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 12687872,
+  "card_datasets": [],
+  "fwd_ms_per_epoch": 7.2,
+  "out_shapes": {
+   "features": [
+    4,
+    5,
+    4,
+    512
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 0.15291503071784973,
+  "ok": true
+ },
+ "mirepnet/m8": {
+  "repo": "braindecode/mirepnet-pretrained",
+  "ok": false,
+  "error": "RuntimeError: Error(s) in loading state_dict for MIRepNet:\n\tsize mismatch for embedding.conv2.weight: copying a param with shape torch.Size([128, 64, 45, 1]) from checkpoint, the shape in current model is torch.Size([128, 64, 8, 1]).",
+  "tb": "ages/braindecode/models/base.py\", line 2460, in _from_pretrained\n    model = super()._from_pretrained(  # type: ignore\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 786, in _from_pretrained\n    return cls._load_as_safetensor(model, model_file, map_location, strict)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 824, in _load_as_safetensor\n    safetensors.torch.load_model(cast(Any, model), model_file, strict=strict, device=map_location)\n  File \"/usr/local/lib/python3.12/site-packages/safetensors/torch.py\", line 233, in load_model\n    missing, unexpected = model.load_state_dict(state_dict, strict=False)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/braindecode/models/base.py\", line 1886, in load_state_dict\n    result = super().load_state_dict(new_state_dict, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 2648, in load_state_dict\n    raise RuntimeError(\nRuntimeError: Error(s) in loading state_dict for MIRepNet:\n\tsize mismatch for embedding.conv2.weight: copying a param with shape torch.Size([128, 64, 45, 1]) from checkpoint, the shape in current model is torch.Size([128, 64, 8, 1]).\n"
+ },
+ "mirepnet/m5": {
+  "repo": "braindecode/mirepnet-pretrained",
+  "ok": false,
+  "error": "RuntimeError: Error(s) in loading state_dict for MIRepNet:\n\tsize mismatch for embedding.conv2.weight: copying a param with shape torch.Size([128, 64, 45, 1]) from checkpoint, the shape in current model is torch.Size([128, 64, 5, 1]).",
+  "tb": "ages/braindecode/models/base.py\", line 2460, in _from_pretrained\n    model = super()._from_pretrained(  # type: ignore\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 786, in _from_pretrained\n    return cls._load_as_safetensor(model, model_file, map_location, strict)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 824, in _load_as_safetensor\n    safetensors.torch.load_model(cast(Any, model), model_file, strict=strict, device=map_location)\n  File \"/usr/local/lib/python3.12/site-packages/safetensors/torch.py\", line 233, in load_model\n    missing, unexpected = model.load_state_dict(state_dict, strict=False)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/braindecode/models/base.py\", line 1886, in load_state_dict\n    result = super().load_state_dict(new_state_dict, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 2648, in load_state_dict\n    raise RuntimeError(\nRuntimeError: Error(s) in loading state_dict for MIRepNet:\n\tsize mismatch for embedding.conv2.weight: copying a param with shape torch.Size([128, 64, 45, 1]) from checkpoint, the shape in current model is torch.Size([128, 64, 5, 1]).\n"
+ },
+ "biot_prest16/m8": {
+  "repo": "braindecode/biot-pretrained-prest-16chs",
+  "ok": false,
+  "error": "RuntimeError: Error(s) in loading state_dict for BIOT:\n\tsize mismatch for encoder.channel_tokens.weight: copying a param with shape torch.Size([16, 256]) from checkpoint, the shape in current model is torch.Size([18, 256]).",
+  "tb": "/site-packages/braindecode/models/base.py\", line 2460, in _from_pretrained\n    model = super()._from_pretrained(  # type: ignore\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 786, in _from_pretrained\n    return cls._load_as_safetensor(model, model_file, map_location, strict)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 824, in _load_as_safetensor\n    safetensors.torch.load_model(cast(Any, model), model_file, strict=strict, device=map_location)\n  File \"/usr/local/lib/python3.12/site-packages/safetensors/torch.py\", line 233, in load_model\n    missing, unexpected = model.load_state_dict(state_dict, strict=False)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/braindecode/models/base.py\", line 1886, in load_state_dict\n    result = super().load_state_dict(new_state_dict, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 2648, in load_state_dict\n    raise RuntimeError(\nRuntimeError: Error(s) in loading state_dict for BIOT:\n\tsize mismatch for encoder.channel_tokens.weight: copying a param with shape torch.Size([16, 256]) from checkpoint, the shape in current model is torch.Size([18, 256]).\n"
+ },
+ "biot_prest16/m5": {
+  "repo": "braindecode/biot-pretrained-prest-16chs",
+  "ok": false,
+  "error": "RuntimeError: Error(s) in loading state_dict for BIOT:\n\tsize mismatch for encoder.channel_tokens.weight: copying a param with shape torch.Size([16, 256]) from checkpoint, the shape in current model is torch.Size([18, 256]).",
+  "tb": "/site-packages/braindecode/models/base.py\", line 2460, in _from_pretrained\n    model = super()._from_pretrained(  # type: ignore\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 786, in _from_pretrained\n    return cls._load_as_safetensor(model, model_file, map_location, strict)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 824, in _load_as_safetensor\n    safetensors.torch.load_model(cast(Any, model), model_file, strict=strict, device=map_location)\n  File \"/usr/local/lib/python3.12/site-packages/safetensors/torch.py\", line 233, in load_model\n    missing, unexpected = model.load_state_dict(state_dict, strict=False)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/braindecode/models/base.py\", line 1886, in load_state_dict\n    result = super().load_state_dict(new_state_dict, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 2648, in load_state_dict\n    raise RuntimeError(\nRuntimeError: Error(s) in loading state_dict for BIOT:\n\tsize mismatch for encoder.channel_tokens.weight: copying a param with shape torch.Size([16, 256]) from checkpoint, the shape in current model is torch.Size([18, 256]).\n"
+ },
+ "zuna/m8": {
+  "repo": "braindecode/ZUNA",
+  "load_warnings": [],
+  "load_s": 5.4,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 172101664,
+  "card_datasets": [
+   "TUEG"
+  ],
+  "fwd_ms_per_epoch": 1302.9,
+  "out_shapes": {
+   "features": [
+    4,
+    8,
+    32
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    32
+   ]
+  },
+  "emb_std_across_batch": 0.18161579966545105,
+  "ok": true
+ },
+ "zuna/m5": {
+  "repo": "braindecode/ZUNA",
+  "load_warnings": [],
+  "load_s": 1.5,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 172101664,
+  "card_datasets": [
+   "TUEG"
+  ],
+  "fwd_ms_per_epoch": 790.0,
+  "out_shapes": {
+   "features": [
+    4,
+    5,
+    32
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    32
+   ]
+  },
+  "emb_std_across_batch": 0.28616127371788025,
+  "ok": true
+ },
+ "steegformer_small/m8": {
+  "repo": "braindecode/STEEGFormer-small",
+  "load_warnings": [],
+  "load_s": 3.2,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 25305604,
+  "card_datasets": [
+   "nm000245",
+   "nm000172",
+   "nm000139",
+   "nm000135",
+   "nm000137",
+   "Won2022",
+   "nm000129",
+   "nm000339",
+   "nm000238",
+   "SEED-V"
+  ],
+  "fwd_ms_per_epoch": 98.2,
+  "out_shapes": {
+   "features": [
+    4,
+    256,
+    512
+   ],
+   "cls_token": [
+    4,
+    512
+   ],
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 0.03418762609362602,
+  "ok": true
+ },
+ "steegformer_small/m5": {
+  "repo": "braindecode/STEEGFormer-small",
+  "load_warnings": [],
+  "load_s": 0.6,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 25305604,
+  "card_datasets": [
+   "nm000245",
+   "nm000172",
+   "nm000139",
+   "nm000135",
+   "nm000137",
+   "Won2022",
+   "nm000129",
+   "nm000339",
+   "nm000238",
+   "SEED-V"
+  ],
+  "fwd_ms_per_epoch": 67.9,
+  "out_shapes": {
+   "features": [
+    4,
+    160,
+    512
+   ],
+   "cls_token": [
+    4,
+    512
+   ],
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 0.04276098310947418,
+  "ok": true
+ },
+ "codebrain/m8": {
+  "repo": "braindecode/codebrain-pretrained",
+  "ok": false,
+  "error": "RuntimeError: Error(s) in loading state_dict for CodeBrain:\n\tsize mismatch for final_layer.1.weight: copying a param with shape torch.Size([800, 114000]) from checkpoint, the shape in current model is torch.Size([800, 6400]).",
+  "tb": "gface_hub/hub_mixin.py\", line 786, in _from_pretrained\n    return cls._load_as_safetensor(model, model_file, map_location, strict)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 824, in _load_as_safetensor\n    safetensors.torch.load_model(cast(Any, model), model_file, strict=strict, device=map_location)\n  File \"/usr/local/lib/python3.12/site-packages/safetensors/torch.py\", line 233, in load_model\n    missing, unexpected = model.load_state_dict(state_dict, strict=False)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/braindecode/models/codebrain.py\", line 278, in load_state_dict\n    return super().load_state_dict(remapped, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/braindecode/models/base.py\", line 1886, in load_state_dict\n    result = super().load_state_dict(new_state_dict, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 2648, in load_state_dict\n    raise RuntimeError(\nRuntimeError: Error(s) in loading state_dict for CodeBrain:\n\tsize mismatch for final_layer.1.weight: copying a param with shape torch.Size([800, 114000]) from checkpoint, the shape in current model is torch.Size([800, 6400]).\n"
+ },
+ "codebrain/m5": {
+  "repo": "braindecode/codebrain-pretrained",
+  "ok": false,
+  "error": "RuntimeError: Error(s) in loading state_dict for CodeBrain:\n\tsize mismatch for final_layer.1.weight: copying a param with shape torch.Size([800, 114000]) from checkpoint, the shape in current model is torch.Size([800, 4000]).",
+  "tb": "gface_hub/hub_mixin.py\", line 786, in _from_pretrained\n    return cls._load_as_safetensor(model, model_file, map_location, strict)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/huggingface_hub/hub_mixin.py\", line 824, in _load_as_safetensor\n    safetensors.torch.load_model(cast(Any, model), model_file, strict=strict, device=map_location)\n  File \"/usr/local/lib/python3.12/site-packages/safetensors/torch.py\", line 233, in load_model\n    missing, unexpected = model.load_state_dict(state_dict, strict=False)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/braindecode/models/codebrain.py\", line 278, in load_state_dict\n    return super().load_state_dict(remapped, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/braindecode/models/base.py\", line 1886, in load_state_dict\n    result = super().load_state_dict(new_state_dict, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 2648, in load_state_dict\n    raise RuntimeError(\nRuntimeError: Error(s) in loading state_dict for CodeBrain:\n\tsize mismatch for final_layer.1.weight: copying a param with shape torch.Size([800, 114000]) from checkpoint, the shape in current model is torch.Size([800, 4000]).\n"
+ },
+ "bendr/m8": {
+  "repo": "braindecode/braindecode-bendr",
+  "load_warnings": [
+   "Target channels ['SCALE'] are not in the input montage and have no position to reconstruct them from; they are zero-filled.",
+   "Strategy 'spline': reconstructed row gain |w|_1 = 3.81 > 2; the map amplifies noise. Supply more channels or a smoother strategy."
+  ],
+  "load_s": 4.7,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 157142075,
+  "card_datasets": [
+   "TUEG"
+  ],
+  "fwd_ms_per_epoch": 51.8,
+  "out_shapes": {
+   "features": [
+    4,
+    512
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 1.5278548062269692e-06,
+  "ok": true
+ },
+ "bendr/m5": {
+  "repo": "braindecode/braindecode-bendr",
+  "load_warnings": [
+   "Target channels ['SCALE'] are not in the input montage and have no position to reconstruct them from; they are zero-filled.",
+   "Strategy 'spline': reconstructed row gain |w|_1 = 3.45 > 2; the map amplifies noise. Supply more channels or a smoother strategy."
+  ],
+  "load_s": 1.3,
+  "loaded_pct": 100.0,
+  "new_modules": [],
+  "n_params": 157142075,
+  "card_datasets": [
+   "TUEG"
+  ],
+  "fwd_ms_per_epoch": 72.4,
+  "out_shapes": {
+   "features": [
+    4,
+    512
+   ],
+   "cls_token": null,
+   "embedding": [
+    4,
+    512
+   ]
+  },
+  "emb_std_across_batch": 2.300804908372811e-06,
+  "ok": true
+ }
+}

@@ -1,0 +1,17 @@
+dataset,contrast,chset,metric,n,mean,n_above,p_signflip_one_sided
+ugr_mindvoice,imagined_vs_silence,all,info_bits,15,-0.0023097041765180125,6,0.572052001953125
+ugr_mindvoice,imagined_vs_silence,all,auc,15,0.5656301833776989,11,0.016632080078125
+ugr_mindvoice,imagined_vs_silence,all,auc_fold,15,0.606129292929293,12,0.003265380859375
+ugr_mindvoice,imagined_vs_silence,all,bal_acc,15,0.5651643005028099,11,0.0086669921875
+ugr_mindvoice,imagined_vs_silence,speech8,info_bits,15,-0.029327146730154803,2,0.9932861328125
+ugr_mindvoice,imagined_vs_silence,speech8,auc,15,0.5173090239574091,8,0.17828369140625
+ugr_mindvoice,imagined_vs_silence,speech8,auc_fold,15,0.5763278713056491,14,0.003448486328125
+ugr_mindvoice,imagined_vs_silence,speech8,bal_acc,15,0.5230831115054718,10,0.081085205078125
+ugr_mindvoice,imagined_vs_silence,np4,info_bits,15,-0.00840270177868206,6,0.71875
+ugr_mindvoice,imagined_vs_silence,np4,auc,15,0.4947016464556837,9,0.569244384765625
+ugr_mindvoice,imagined_vs_silence,np4,auc_fold,15,0.5280548073325851,9,0.22296142578125
+ugr_mindvoice,imagined_vs_silence,np4,bal_acc,15,0.5155583900226758,7,0.29595947265625
+ugr_mindvoice,imagined_vs_silence,eog,info_bits,15,-0.020785275153258263,5,0.951416015625
+ugr_mindvoice,imagined_vs_silence,eog,auc,15,0.5034258444247264,7,0.424560546875
+ugr_mindvoice,imagined_vs_silence,eog,auc_fold,15,0.5188907220351665,8,0.2086181640625
+ugr_mindvoice,imagined_vs_silence,eog,bal_acc,15,0.5197004830917874,10,0.09002685546875

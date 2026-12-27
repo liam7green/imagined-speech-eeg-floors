@@ -1,0 +1,323 @@
+{
+ "dataset_id": "ugr_mindvoice",
+ "std_dir": "/vol/std/ugr_mindvoice",
+ "valid": true,
+ "n_subjects": 15,
+ "n_sessions": 22,
+ "n_trials": 19813,
+ "n_channels": 65,
+ "sfreq": 500.0,
+ "tmin": -1.5,
+ "n_times": 3500,
+ "time_zero": "cue onset (StartStimulus)",
+ "trials_per_session": {
+  "sub-01_ses-01": 940,
+  "sub-02_ses-01": 940,
+  "sub-03_ses-01": 940,
+  "sub-04_ses-01": 940,
+  "sub-04_ses-02": 910,
+  "sub-05_ses-01": 940,
+  "sub-05_ses-02": 910,
+  "sub-06_ses-01": 940,
+  "sub-06_ses-02": 910,
+  "sub-07_ses-01": 930,
+  "sub-08_ses-01": 940,
+  "sub-09_ses-01": 940,
+  "sub-09_ses-02": 910,
+  "sub-10_ses-01": 940,
+  "sub-11_ses-01": 940,
+  "sub-12_ses-01": 940,
+  "sub-12_ses-02": 910,
+  "sub-13_ses-01": 940,
+  "sub-13_ses-02": 910,
+  "sub-14_ses-01": 940,
+  "sub-15_ses-01": 940,
+  "sub-15_ses-02": 263
+ },
+ "by_condition": {
+  "overt": 9318,
+  "imagined": 9309,
+  "rest": 1186
+ },
+ "by_stimset_condition_cue": {
+  "syllables|imagined|audio": 2020,
+  "syllables|imagined|text": 2019,
+  "syllables|overt|audio": 2018,
+  "syllables|overt|text": 2021,
+  "syllables|rest|audio": 230,
+  "syllables|rest|text": 232,
+  "words|imagined|audio": 1980,
+  "words|imagined|picture": 1316,
+  "words|imagined|text": 1974,
+  "words|overt|audio": 1982,
+  "words|overt|picture": 1314,
+  "words|overt|text": 1983,
+  "words|rest|audio": 242,
+  "words|rest|picture": 241,
+  "words|rest|text": 241
+ },
+ "n_labels": {
+  "syllables": 99,
+  "words": 98
+ },
+ "imagined_PTBD": 840,
+ "bad": {
+  "n": 278,
+  "reasons": {
+   "session_common_mode_fault_all_channels_bad": 248,
+   "session_note_overt_speech_in_last_covert_block;session_common_mode_fault_all_channels_bad": 15,
+   "audio_cue_inaudible_speakers_off": 10,
+   "session_note_interruption_someone_spoke": 5
+  }
+ },
+ "median_eeg_sd_uV": {
+  "X/sub-01.npy": 85.41553497314453,
+  "X/sub-02.npy": 131.2012176513672,
+  "X/sub-03.npy": 94.86993408203125,
+  "X/sub-04.npy": 130.0430908203125,
+  "X/sub-05.npy": 262.38592529296875,
+  "X/sub-06.npy": 71.49906921386719,
+  "X/sub-07.npy": 51.723941802978516,
+  "X/sub-08.npy": 28.506750106811523,
+  "X/sub-09.npy": 72.59197998046875,
+  "X/sub-10.npy": 232.52828979492188,
+  "X/sub-11.npy": 54.86612319946289,
+  "X/sub-12.npy": 72.87481689453125,
+  "X/sub-13.npy": 50.79356384277344,
+  "X/sub-14.npy": 103.71306610107422,
+  "X/sub-15.npy": 55.20233154296875
+ },
+ "research_csv_crosscheck": {
+  "n_csv": 840,
+  "n_exactly_one": 840,
+  "n_zero": 0,
+  "n_multi": 0,
+  "all_ok": true,
+  "max_abs_onset_diff_ms": 0.0,
+  "matched_conditions": {
+   "imagined": 840
+  },
+  "phonetic_columns_agree": 840,
+  "events_row_go_agree": 840,
+  "matched_on": "go_onset_s (CSV onset = StartSpeech marker)",
+  "n_std_imagined_ptbd": 840,
+  "n_std_imagined_ptbd_in_csv_sessions": 840
+ },
+ "cue_evoked_grand": {
+  "audio_syllables": {
+   "n_sessions": 21,
+   "n_trials": 4190,
+   "fc_n1_latency_s_amp_uV": [
+    0.144,
+    -2.829267706303876
+   ],
+   "fc_p2_latency_s_amp_uV": [
+    0.222,
+    4.1415567008816465
+   ],
+   "occ_p1_latency_s_amp_uV": [
+    0.152,
+    2.848587189856473
+   ],
+   "occ_n1_latency_s_amp_uV": [
+    0.22,
+    -3.61502967769463
+   ]
+  },
+  "audio_words": {
+   "n_sessions": 21,
+   "n_trials": 3987,
+   "fc_n1_latency_s_amp_uV": [
+    0.14,
+    -3.0941168165886075
+   ],
+   "fc_p2_latency_s_amp_uV": [
+    0.224,
+    3.0866145431032392
+   ],
+   "occ_p1_latency_s_amp_uV": [
+    0.15,
+    0.39789443436477867
+   ],
+   "occ_n1_latency_s_amp_uV": [
+    0.222,
+    -5.2939023101214495
+   ]
+  },
+  "text_syllables": {
+   "n_sessions": 21,
+   "n_trials": 4200,
+   "fc_n1_latency_s_amp_uV": [
+    0.136,
+    -1.1614939178511197
+   ],
+   "fc_p2_latency_s_amp_uV": [
+    0.234,
+    2.8403275430101123
+   ],
+   "occ_p1_latency_s_amp_uV": [
+    0.136,
+    2.756978923138896
+   ],
+   "occ_n1_latency_s_amp_uV": [
+    0.23,
+    -2.063155902660496
+   ]
+  },
+  "text_words": {
+   "n_sessions": 21,
+   "n_trials": 3988,
+   "fc_n1_latency_s_amp_uV": [
+    0.136,
+    -1.3408520617047135
+   ],
+   "fc_p2_latency_s_amp_uV": [
+    0.224,
+    1.5940714425084244
+   ],
+   "occ_p1_latency_s_amp_uV": [
+    0.134,
+    3.3499484148622805
+   ],
+   "occ_n1_latency_s_amp_uV": [
+    0.204,
+    -0.29272733675315976
+   ]
+  },
+  "picture_words": {
+   "n_sessions": 21,
+   "n_trials": 2730,
+   "fc_n1_latency_s_amp_uV": [
+    0.158,
+    -3.422322282859055
+   ],
+   "fc_p2_latency_s_amp_uV": [
+    0.208,
+    -2.144591871496974
+   ],
+   "occ_p1_latency_s_amp_uV": [
+    0.16,
+    7.555361793509552
+   ],
+   "occ_n1_latency_s_amp_uV": [
+    0.12,
+    5.051696373061056
+   ]
+  }
+ },
+ "audio_vs_text": {
+  "syllables": {
+   "audio_minus_text_fc_peak": [
+    0.154,
+    -1.9239962697029114
+   ],
+   "text_minus_audio_occ_peak_pos": [
+    0.22,
+    1.5917105674743652
+   ],
+   "text_minus_audio_occ_peak_neg": [
+    0.28,
+    -1.4902395606040955
+   ],
+   "sessions_audio_fc_more_negative_80_160ms": "14/21"
+  },
+  "words": {
+   "audio_minus_text_fc_peak": [
+    0.152,
+    -1.9182345867156982
+   ],
+   "text_minus_audio_occ_peak_pos": [
+    0.224,
+    5.155694045126438
+   ],
+   "text_minus_audio_occ_peak_neg": [
+    0.164,
+    1.4965377151966095
+   ],
+   "sessions_audio_fc_more_negative_80_160ms": "15/21"
+  }
+ },
+ "hf_emg_overt_over_imagined": {
+  "syllables": {
+   "n_sessions": 21,
+   "median_ratio": 1.7342772203225238,
+   "min_ratio": 1.0266044514102741,
+   "max_ratio": 3.8918806418759258,
+   "n_ratio_gt_2": 7,
+   "n_ratio_gt_1": 21,
+   "median_session_voice_rate": {
+    "overt": 0.9842105263157894,
+    "imagined": 0.03684210526315789,
+    "silence_overt_block": 0.0,
+    "silence_imagined_block": 0.0
+   },
+   "median_session_voice_onset_s": {
+    "overt": 0.421,
+    "silence_overt_block": 0.43600000000000005
+   },
+   "median_session_voice_dur_s": {
+    "overt": 0.268,
+    "silence_overt_block": 0.0
+   },
+   "median_ratio_fine_quant": 1.9205765675504411,
+   "median_ratio_coarse_quant": 1.6676717414402389
+  },
+  "words": {
+   "n_sessions": 21,
+   "median_ratio": 2.4167754845614047,
+   "min_ratio": 1.3015765981702665,
+   "max_ratio": 5.392028136024537,
+   "n_ratio_gt_2": 15,
+   "n_ratio_gt_1": 21,
+   "median_session_voice_rate": {
+    "overt": 0.9916666666666667,
+    "imagined": 0.07083333333333333,
+    "silence_overt_block": 0.06666666666666667,
+    "silence_imagined_block": 0.06666666666666667
+   },
+   "median_session_voice_onset_s": {
+    "overt": 0.353,
+    "silence_overt_block": 0.888
+   },
+   "median_session_voice_dur_s": {
+    "overt": 0.529,
+    "silence_overt_block": 0.0
+   },
+   "median_ratio_fine_quant": 2.890685408543338,
+   "median_ratio_coarse_quant": 1.8965793301141955
+  }
+ },
+ "label_order": {
+  "syllables_imagined": {
+   "within_block_repeat_rate": 0.007396247972873359,
+   "expected_random": 0.058156072892104727
+  },
+  "syllables_overt": {
+   "within_block_repeat_rate": 0.006668632365226792,
+   "expected_random": 0.05763314648282804
+  },
+  "words_imagined": {
+   "within_block_repeat_rate": 0.00667001449702688,
+   "expected_random": 0.06174531328936785
+  },
+  "words_overt": {
+   "within_block_repeat_rate": 0.00959872899902201,
+   "expected_random": 0.06206841177752594
+  },
+  "imagined_PTBD_place_repeat_rate": 0.4847374847374848
+ },
+ "label_repeat_rate_mean": 0.007498247066462952,
+ "label_repeat_expected_mean": 0.005943213230339417,
+ "sessions_excluded_from_grand_averages": [
+  "sub-15_ses-02"
+ ],
+ "ch_std_vs_captrak": {
+  "n_eeg": 62,
+  "n_with_position": 62,
+  "n_nearest_equals_label": 62,
+  "mismatches": {},
+  "median_dist_to_own_label_mm": 2.5490750698568578e-14,
+  "similarity_scale": 0.9999999999999998,
+  "raw_rms_dist_mm_before_alignment": 8.052628061202768e-15
+ }
+}

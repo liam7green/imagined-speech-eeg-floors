@@ -1,0 +1,2079 @@
+{
+ "validate_std": {
+  "dataset_id": "feis",
+  "n_subjects": 21,
+  "n_trials": 16560,
+  "n_channels": 14,
+  "sfreq": 256.0,
+  "trials_by_condition_label": {
+   "fixation|ae": 207,
+   "fixation|ao": 207,
+   "fixation|f": 207,
+   "fixation|iy": 207,
+   "fixation|k": 207,
+   "fixation|m": 207,
+   "fixation|n": 207,
+   "fixation|ng": 207,
+   "fixation|p": 207,
+   "fixation|s": 207,
+   "fixation|sh": 207,
+   "fixation|t": 207,
+   "fixation|uw": 207,
+   "fixation|v": 207,
+   "fixation|z": 207,
+   "fixation|zh": 207,
+   "imagined|ae": 207,
+   "imagined|ao": 207,
+   "imagined|f": 207,
+   "imagined|iy": 207,
+   "imagined|k": 207,
+   "imagined|m": 207,
+   "imagined|n": 207,
+   "imagined|ng": 207,
+   "imagined|p": 207,
+   "imagined|s": 207,
+   "imagined|sh": 207,
+   "imagined|t": 207,
+   "imagined|uw": 207,
+   "imagined|v": 207,
+   "imagined|z": 207,
+   "imagined|zh": 207,
+   "overt|ae": 207,
+   "overt|ao": 207,
+   "overt|f": 207,
+   "overt|iy": 207,
+   "overt|k": 207,
+   "overt|m": 207,
+   "overt|n": 207,
+   "overt|ng": 207,
+   "overt|p": 207,
+   "overt|s": 207,
+   "overt|sh": 207,
+   "overt|t": 207,
+   "overt|uw": 207,
+   "overt|v": 207,
+   "overt|z": 207,
+   "overt|zh": 207,
+   "perceived|ae": 207,
+   "perceived|ao": 207,
+   "perceived|f": 207,
+   "perceived|iy": 207,
+   "perceived|k": 207,
+   "perceived|m": 207,
+   "perceived|n": 207,
+   "perceived|ng": 207,
+   "perceived|p": 207,
+   "perceived|s": 207,
+   "perceived|sh": 207,
+   "perceived|t": 207,
+   "perceived|uw": 207,
+   "perceived|v": 207,
+   "perceived|z": 207,
+   "perceived|zh": 207,
+   "rest|": 3312
+  },
+  "bad_fraction": 0.1492753623188406,
+  "median_eeg_sd_uV": {
+   "X/01.npy": 29.200992584228516,
+   "X/02.npy": 38.780059814453125,
+   "X/03.npy": 18.41899871826172,
+   "X/04.npy": 31.06671142578125,
+   "X/05.npy": 30.314271926879883,
+   "X/06.npy": 17.81906509399414,
+   "X/07.npy": 14.4349365234375,
+   "X/08.npy": 13.254003524780273,
+   "X/09.npy": 32.02735137939453,
+   "X/10.npy": 16.664474487304688,
+   "X/11.npy": 16.902725219726562,
+   "X/12.npy": 62.47264862060547,
+   "X/13.npy": 17.958349227905273,
+   "X/14.npy": 22.389053344726562,
+   "X/15.npy": 18.360546112060547,
+   "X/16.npy": 94.21322631835938,
+   "X/17.npy": 20.441951751708984,
+   "X/18.npy": 14.692581176757812,
+   "X/19.npy": 15.679887771606445,
+   "X/20.npy": 57.302635192871094,
+   "X/21.npy": 13.733237266540527
+  },
+  "label_repeat_rate_mean": 0.0064188177395724565,
+  "label_repeat_expected_mean": 0.0625
+ },
+ "verification": {
+  "erp": {
+   "channels": [
+    "FC5",
+    "FC6",
+    "F3",
+    "F4"
+   ],
+   "filter": "1-30 Hz zero-phase Butterworth on valid samples (verification only)",
+   "time_lock": "acoustic onsets k + stim_audio_onset_s; reps k=1..4 baseline [-0.2, 0] s; rep k=0 baseline-free (P2-N1)",
+   "control": "imagined epochs of the same trials at the same latencies (no sound)",
+   "windows_s": {
+    "N1": [
+     0.08,
+     0.16
+    ],
+    "P2": [
+     0.16,
+     0.28
+    ]
+   },
+   "n_subjects": 21,
+   "median_sweeps_per_subject": 560.0,
+   "grand_avg_min_latency_s": 0.24609375,
+   "grand_avg_min_uV": -0.24287029921456577,
+   "grand_avg_max_latency_s": 0.3046875,
+   "grand_avg_max_uV": 0.11986104478422555,
+   "N1_mean_uV": -0.08296485176291571,
+   "N1_vs_0": {
+    "t": -0.36364348550410297,
+    "p": 0.7199399033837685
+   },
+   "P2_mean_uV": -0.029952947504861743,
+   "P2_vs_0": {
+    "t": -0.22335791159520144,
+    "p": 0.8255225204772836
+   },
+   "P2_minus_N1_uV": 0.05301190425805397,
+   "P2_minus_N1_ctrl_uV": 0.07990730920965677,
+   "P2_minus_N1_vs_ctrl": {
+    "t": -0.15768821421199622,
+    "p": 0.8762836676680692
+   },
+   "subjects_P2_minus_N1_gt_ctrl": 12,
+   "rep0_P2_minus_N1_uV": 0.34847393120294917,
+   "rep0_ctrl_uV": -0.0338478109604714,
+   "rep0_vs_ctrl": {
+    "t": 1.1531434450814018,
+    "p": 0.2624474777093932
+   },
+   "gfp_post_over_pre": 1.5826354450104614,
+   "gfp_post_over_pre_ctrl": 1.7384174367107543,
+   "gfp_vs_ctrl": {
+    "t": -1.3057387736507289,
+    "p": 0.20646205496134531
+   },
+   "grand_avg_fc_uV_every_20ms": {
+    "-0.199": 0.004798098392222932,
+    "-0.180": -0.1788625153729484,
+    "-0.160": 0.15532946727910912,
+    "-0.141": 0.1905445395918614,
+    "-0.121": 0.08845156363063705,
+    "-0.102": -0.0033737781481262895,
+    "-0.082": 0.1295935796316393,
+    "-0.062": -0.02315448975756662,
+    "-0.043": 0.023082174923303597,
+    "-0.023": -0.23062934834796286,
+    "-0.004": -0.3065553551875403,
+    "0.016": -0.31737432346954403,
+    "0.035": -0.3055462922603076,
+    "0.055": -0.165150282142498,
+    "0.074": -0.22914852328389607,
+    "0.094": -0.09299694168853338,
+    "0.113": -0.14560278528239334,
+    "0.133": 0.0504020362856724,
+    "0.152": -0.10506652184414329,
+    "0.172": 0.054297408864221894,
+    "0.191": 0.021363009044661263,
+    "0.211": 0.039370727572996866,
+    "0.230": -0.07774989915384996,
+    "0.250": -0.24021266211201697,
+    "0.270": 0.03709127678658491,
+    "0.289": -0.009191982643405441,
+    "0.309": 0.11730347765046222,
+    "0.328": -0.16022142664174424,
+    "0.348": -0.21255903604707244,
+    "0.367": -0.20562499333251022,
+    "0.387": -0.2390031149554847,
+    "0.406": -0.13479637751229362,
+    "0.426": -0.22533579635181897,
+    "0.445": -0.10817565409032535,
+    "0.465": -0.2658529689616688,
+    "0.484": -0.10039297718567494
+   },
+   "grand_avg_ctrl_uV_every_20ms": {
+    "-0.199": 0.02830378244456131,
+    "-0.180": -0.13149880869943273,
+    "-0.160": -0.26245034327302763,
+    "-0.141": -0.00152865679977866,
+    "-0.121": -0.11594713247076067,
+    "-0.102": 0.031220233408950172,
+    "-0.082": 0.12767073596931428,
+    "-0.062": 0.12328561410196304,
+    "-0.043": 0.10703225739781094,
+    "-0.023": 0.03787883897214184,
+    "-0.004": 0.24848378611160418,
+    "0.016": 0.20093201054852244,
+    "0.035": 0.4784018571419943,
+    "0.055": 0.28283405203285594,
+    "0.074": 0.3457796739120198,
+    "0.094": 0.23448754391727386,
+    "0.113": 0.1613887314013817,
+    "0.133": 0.09953232037784784,
+    "0.152": 0.2720596266293685,
+    "0.172": 0.4296115209216136,
+    "0.191": 0.4074909478056843,
+    "0.211": 0.3053462429678797,
+    "0.230": 0.2338315361219279,
+    "0.250": 0.2482030768608479,
+    "0.270": 0.04453538652637954,
+    "0.289": 0.2589527823542159,
+    "0.309": 0.10527777317516282,
+    "0.328": 0.09613971646413011,
+    "0.348": -0.0065567817300293445,
+    "0.367": 0.03331442962148069,
+    "0.387": 0.05064732145431007,
+    "0.406": 0.11987919244289749,
+    "0.426": 0.244536208696236,
+    "0.445": 0.0931026368691346,
+    "0.465": 0.051962252070477846,
+    "0.484": -0.163240191058437
+   },
+   "drift_check_P2_minus_N1_first16_vs_last16_trials_of_run_uV": [
+    -0.2629570959799733,
+    0.28635753746023723
+   ]
+  },
+  "hf_power": {
+   "all": {
+    "band_hz": [
+     30,
+     45
+    ],
+    "window_s": [
+     0.5,
+     4.5
+    ],
+    "channels": [
+     "T7",
+     "T8"
+    ],
+    "epochs": "all epochs (bad included)",
+    "mean_log10_ratio_overt_minus_imagined": 0.13800724062540903,
+    "ratio": 1.374064883445819,
+    "n_subjects_overt_gt_imagined": 20,
+    "n_subjects": 21,
+    "t": 7.360481706695891,
+    "p": 4.11928490470713e-07,
+    "wilcoxon_p": 2.86102294921875e-06,
+    "per_channel_log10_ratio": {
+     "F3": 0.07164578465128069,
+     "FC5": 0.07483681408953705,
+     "AF3": 0.09830367511089877,
+     "F7": 0.1111154557658339,
+     "T7": 0.12736497999632262,
+     "P7": 0.0846066357606588,
+     "O1": 0.0842662202002396,
+     "O2": 0.11145449673589798,
+     "P8": 0.12920891356655517,
+     "T8": 0.14864950125449541,
+     "F8": 0.14132052969331627,
+     "AF4": 0.10604404682040422,
+     "FC6": 0.10447553777237563,
+     "F4": 0.07878783534233988
+    }
+   },
+   "good": {
+    "band_hz": [
+     30,
+     45
+    ],
+    "window_s": [
+     0.5,
+     4.5
+    ],
+    "channels": [
+     "T7",
+     "T8"
+    ],
+    "epochs": "bad == False only",
+    "mean_log10_ratio_overt_minus_imagined": 0.132705346629557,
+    "ratio": 1.3573921917449743,
+    "n_subjects_overt_gt_imagined": 21,
+    "n_subjects": 21,
+    "t": 7.418422167549925,
+    "p": 3.6657830341170336e-07,
+    "wilcoxon_p": 9.5367431640625e-07,
+    "per_channel_log10_ratio": {
+     "F3": 0.05226978610640658,
+     "FC5": 0.06632357831970699,
+     "AF3": 0.08730423068397968,
+     "F7": 0.10110682521342852,
+     "T7": 0.11857907440612053,
+     "P7": 0.07914250666412828,
+     "O1": 0.07832817647595648,
+     "O2": 0.10457883615354413,
+     "P8": 0.1242616363422989,
+     "T8": 0.1468316188529935,
+     "F8": 0.1339037276198592,
+     "AF4": 0.09027232693289651,
+     "FC6": 0.09731016657251836,
+     "F4": 0.06398554070544427
+    }
+   }
+  },
+  "label_order": {
+   "blocks_are_permutations_fraction": 1.0,
+   "n_blocks": 207,
+   "imagined_repeat_rate_mean": 0.0064188177395724565,
+   "expected_iid_mean": 0.0625,
+   "max_repeat_rate": 0.009009009009009009,
+   "note": "repeats only possible across the boundary of two 16-trial permutation blocks (expected 1/16 per boundary)"
+  },
+  "stage_order": {
+   "n_trials": 3312,
+   "fixed_order_fraction": 1.0,
+   "same_phoneme_all_stages_fraction": 1.0,
+   "imagined_preceded_by_perceived_same_phoneme_fraction": 1.0,
+   "gap_perceived_end_to_imagined_onset_s": 1.0,
+   "previous_trial_same_phoneme_fraction": 0.006381039197812215
+  },
+  "bad_fraction_by_condition": {
+   "fixation": 0.0477,
+   "imagined": 0.131,
+   "overt": 0.1564,
+   "perceived": 0.1775,
+   "rest": 0.2337
+  },
+  "bad_fraction_by_subject": {
+   "01": 0.055,
+   "02": 0.5337,
+   "03": 0.0462,
+   "04": 0.24,
+   "05": 0.0762,
+   "06": 0.0362,
+   "07": 0.04,
+   "08": 0.035,
+   "09": 0.085,
+   "10": 0.0213,
+   "11": 0.11,
+   "12": 0.2232,
+   "13": 0.1425,
+   "14": 0.3675,
+   "15": 0.385,
+   "16": 0.2162,
+   "17": 0.1438,
+   "18": 0.115,
+   "19": 0.1288,
+   "20": 0.0562,
+   "21": 0.1
+  },
+  "per_subject_erp": [
+   {
+    "subject": "01",
+    "P2_minus_N1_uV": -0.4656737136458632,
+    "ctrl_uV": -0.5866057730604498,
+    "gfp_ratio": 2.980589526898644,
+    "gfp_ratio_ctrl": 2.7609859948164446
+   },
+   {
+    "subject": "02",
+    "P2_minus_N1_uV": 0.8376069927811547,
+    "ctrl_uV": 0.3773827436658639,
+    "gfp_ratio": 1.124107581687947,
+    "gfp_ratio_ctrl": 1.2866084893135008
+   },
+   {
+    "subject": "03",
+    "P2_minus_N1_uV": 0.524505127695621,
+    "ctrl_uV": -0.293659650267854,
+    "gfp_ratio": 1.65160282872423,
+    "gfp_ratio_ctrl": 1.2278144009170713
+   },
+   {
+    "subject": "04",
+    "P2_minus_N1_uV": 0.29241906270383156,
+    "ctrl_uV": -0.41465841281230004,
+    "gfp_ratio": 1.682572930126748,
+    "gfp_ratio_ctrl": 2.7888433958073997
+   },
+   {
+    "subject": "05",
+    "P2_minus_N1_uV": 0.04730746252606388,
+    "ctrl_uV": -0.37898167855765375,
+    "gfp_ratio": 1.622662253054025,
+    "gfp_ratio_ctrl": 1.6272247862329796
+   },
+   {
+    "subject": "06",
+    "P2_minus_N1_uV": 0.5751057490418608,
+    "ctrl_uV": 0.15132355214996007,
+    "gfp_ratio": 1.169752144865067,
+    "gfp_ratio_ctrl": 1.7634148079712535
+   },
+   {
+    "subject": "07",
+    "P2_minus_N1_uV": 0.34926092170639367,
+    "ctrl_uV": 0.12529834017958819,
+    "gfp_ratio": 1.0436750585771644,
+    "gfp_ratio_ctrl": 1.1239499727381619
+   },
+   {
+    "subject": "08",
+    "P2_minus_N1_uV": -0.1474534808745849,
+    "ctrl_uV": 0.32039594052352777,
+    "gfp_ratio": 1.8626404904755414,
+    "gfp_ratio_ctrl": 1.8349930992500496
+   },
+   {
+    "subject": "09",
+    "P2_minus_N1_uV": -0.8261368716647782,
+    "ctrl_uV": -0.11931582991247652,
+    "gfp_ratio": 1.6274428536881076,
+    "gfp_ratio_ctrl": 1.521685283265091
+   },
+   {
+    "subject": "10",
+    "P2_minus_N1_uV": -0.19827201174504666,
+    "ctrl_uV": -0.07261909227391136,
+    "gfp_ratio": 2.045660858854199,
+    "gfp_ratio_ctrl": 1.5951491142241074
+   },
+   {
+    "subject": "11",
+    "P2_minus_N1_uV": 0.25562487519540444,
+    "ctrl_uV": 0.07961788261783925,
+    "gfp_ratio": 2.0368469287331297,
+    "gfp_ratio_ctrl": 1.9646449649947764
+   },
+   {
+    "subject": "12",
+    "P2_minus_N1_uV": -1.4258848854605266,
+    "ctrl_uV": 0.258061792792311,
+    "gfp_ratio": 1.0025581231146246,
+    "gfp_ratio_ctrl": 1.8175447052622822
+   },
+   {
+    "subject": "13",
+    "P2_minus_N1_uV": -0.07499273395404463,
+    "ctrl_uV": 1.7307637838007115,
+    "gfp_ratio": 1.3808247026944571,
+    "gfp_ratio_ctrl": 1.7399309426724705
+   },
+   {
+    "subject": "14",
+    "P2_minus_N1_uV": 1.8193612773877497,
+    "ctrl_uV": 0.3870565401924312,
+    "gfp_ratio": 1.6347718520178334,
+    "gfp_ratio_ctrl": 1.2479313914417502
+   },
+   {
+    "subject": "15",
+    "P2_minus_N1_uV": -0.18177599484533136,
+    "ctrl_uV": 0.5409478538988111,
+    "gfp_ratio": 1.364073681303975,
+    "gfp_ratio_ctrl": 1.9889646061440691
+   },
+   {
+    "subject": "16",
+    "P2_minus_N1_uV": 0.08284336079323425,
+    "ctrl_uV": -0.09770201029375603,
+    "gfp_ratio": 0.6982435342970165,
+    "gfp_ratio_ctrl": 1.9038892378884036
+   },
+   {
+    "subject": "17",
+    "P2_minus_N1_uV": -0.03314238346215853,
+    "ctrl_uV": 0.06533843824428387,
+    "gfp_ratio": 1.6012161544215129,
+    "gfp_ratio_ctrl": 2.1614919563511226
+   },
+   {
+    "subject": "18",
+    "P2_minus_N1_uV": -0.1746819080592073,
+    "ctrl_uV": 0.4149284068988881,
+    "gfp_ratio": 1.2322280070147011,
+    "gfp_ratio_ctrl": 2.0185325945690895
+   },
+   {
+    "subject": "19",
+    "P2_minus_N1_uV": -0.06800460720065726,
+    "ctrl_uV": 0.12492507047404988,
+    "gfp_ratio": 1.7624499807844485,
+    "gfp_ratio_ctrl": 1.5187764626680789
+   },
+   {
+    "subject": "20",
+    "P2_minus_N1_uV": 0.09922203276703431,
+    "ctrl_uV": -0.6420183608229931,
+    "gfp_ratio": 1.9037793605622197,
+    "gfp_ratio_ctrl": 1.1962448089655664
+   },
+   {
+    "subject": "21",
+    "P2_minus_N1_uV": -0.1739882822670165,
+    "ctrl_uV": -0.29242604403407924,
+    "gfp_ratio": 1.8076454933240973,
+    "gfp_ratio_ctrl": 1.418145155432176
+   }
+  ],
+  "per_subject_hf_log10_ratio_T7T8": {
+   "01": 0.10661420700675502,
+   "02": 0.15661200845962614,
+   "03": 0.06894052203200318,
+   "04": 0.18163128449535038,
+   "05": 0.020701650129040905,
+   "06": 0.27176077958433864,
+   "07": 0.061528704947926754,
+   "08": 0.07315003439809589,
+   "09": 0.1734936183159519,
+   "10": 0.25806259456098024,
+   "11": 0.2362070990320671,
+   "12": 0.08146973082499731,
+   "13": 0.28386223585069065,
+   "14": -0.031819602855663584,
+   "15": 0.1129883691954259,
+   "16": 0.1836910886966014,
+   "17": 0.09417239112613782,
+   "18": 0.2381260668241691,
+   "19": 0.10273363178796119,
+   "20": 0.1442907870266178,
+   "21": 0.07993485169451608
+  },
+  "stage_onset_visual": {
+   "method": "GFP (all 14 ch, 1-30 Hz, baseline [-0.2,0] s) averaged 60-300 ms after each stage onset vs a pseudo-onset at t=2.5 s inside imagined epochs (no screen change); perceived evaluated at rep 0 without baseline (no pre-stimulus data). Posterior (O1/O2/P7/P8) waveforms show slow shifts, no sharp P1/N1.",
+   "conditions": {
+    "fixation": {
+     "gfp_post_60_300ms_uV": 1.5706957044533412,
+     "vs_pseudo_t": 4.361189267139417,
+     "vs_pseudo_p": 0.00030240809101370796,
+     "n_subjects_gt_pseudo": 18,
+     "posterior_wave_uV_every_20ms": {
+      "-0.199": 0.204,
+      "-0.180": -0.41,
+      "-0.160": 0.076,
+      "-0.141": -0.108,
+      "-0.121": 0.033,
+      "-0.102": -0.365,
+      "-0.082": 0.328,
+      "-0.062": 0.1,
+      "-0.043": 0.354,
+      "-0.023": -0.083,
+      "-0.004": -0.172,
+      "0.016": -0.277,
+      "0.035": -0.881,
+      "0.055": -0.181,
+      "0.074": -0.63,
+      "0.094": -0.095,
+      "0.113": -0.662,
+      "0.133": -0.565,
+      "0.152": -0.256,
+      "0.172": 0.002,
+      "0.191": 0.052,
+      "0.211": -0.174,
+      "0.230": 0.083,
+      "0.250": -0.234,
+      "0.270": 0.169,
+      "0.289": -0.071,
+      "0.309": 0.198,
+      "0.328": 0.107,
+      "0.348": 0.288,
+      "0.367": 0.148,
+      "0.387": 0.247,
+      "0.406": 0.351,
+      "0.426": 0.308,
+      "0.445": 0.274,
+      "0.465": 0.367,
+      "0.484": 0.716
+     },
+     "gfp_first16_vs_last16_of_run": [
+      2.8432251743625714,
+      2.3882863106690033
+     ]
+    },
+    "imagined": {
+     "gfp_post_60_300ms_uV": 1.3908716582421823,
+     "vs_pseudo_t": 2.6897950566769837,
+     "vs_pseudo_p": 0.014088952558340188,
+     "n_subjects_gt_pseudo": 16,
+     "posterior_wave_uV_every_20ms": {
+      "-0.199": 0.43,
+      "-0.180": 0.092,
+      "-0.160": 1.266,
+      "-0.141": 0.068,
+      "-0.121": -0.153,
+      "-0.102": -0.352,
+      "-0.082": -0.282,
+      "-0.062": -0.119,
+      "-0.043": -0.356,
+      "-0.023": -0.188,
+      "-0.004": -0.388,
+      "0.016": -0.103,
+      "0.035": -0.364,
+      "0.055": -0.142,
+      "0.074": -0.558,
+      "0.094": -0.353,
+      "0.113": -0.136,
+      "0.133": -0.309,
+      "0.152": -0.022,
+      "0.172": -0.337,
+      "0.191": -0.002,
+      "0.211": -0.353,
+      "0.230": 0.399,
+      "0.250": 0.239,
+      "0.270": 0.299,
+      "0.289": 0.413,
+      "0.309": 0.469,
+      "0.328": 0.235,
+      "0.348": -0.202,
+      "0.367": -0.11,
+      "0.387": -0.235,
+      "0.406": 0.271,
+      "0.426": 0.007,
+      "0.445": -0.043,
+      "0.465": -0.233,
+      "0.484": -0.158
+     },
+     "gfp_first16_vs_last16_of_run": [
+      2.8466886388724477,
+      2.2097784721979217
+     ]
+    },
+    "overt": {
+     "gfp_post_60_300ms_uV": 1.4385397040484125,
+     "vs_pseudo_t": 2.6569933378355834,
+     "vs_pseudo_p": 0.015134192117099208,
+     "n_subjects_gt_pseudo": 16,
+     "posterior_wave_uV_every_20ms": {
+      "-0.199": 0.078,
+      "-0.180": 0.211,
+      "-0.160": 0.764,
+      "-0.141": -0.38,
+      "-0.121": -0.497,
+      "-0.102": -0.044,
+      "-0.082": -0.372,
+      "-0.062": 0.114,
+      "-0.043": -0.469,
+      "-0.023": 0.44,
+      "-0.004": 0.42,
+      "0.016": 0.381,
+      "0.035": 0.446,
+      "0.055": 0.913,
+      "0.074": 0.499,
+      "0.094": 0.43,
+      "0.113": 0.421,
+      "0.133": 0.061,
+      "0.152": 0.135,
+      "0.172": 0.076,
+      "0.191": 0.017,
+      "0.211": -0.328,
+      "0.230": -0.152,
+      "0.250": -0.209,
+      "0.270": -0.071,
+      "0.289": -0.095,
+      "0.309": -0.115,
+      "0.328": -0.292,
+      "0.348": -0.11,
+      "0.367": -0.096,
+      "0.387": -0.644,
+      "0.406": -0.071,
+      "0.426": -0.104,
+      "0.445": 0.066,
+      "0.465": 0.058,
+      "0.484": 0.142
+     },
+     "gfp_first16_vs_last16_of_run": [
+      2.59121291440072,
+      2.2805377146446397
+     ]
+    },
+    "rest": {
+     "gfp_post_60_300ms_uV": 1.8812202813499126,
+     "vs_pseudo_t": 5.662277357026642,
+     "vs_pseudo_p": 1.5303836411755173e-05,
+     "n_subjects_gt_pseudo": 20,
+     "posterior_wave_uV_every_20ms": {
+      "-0.199": -0.368,
+      "-0.180": 0.045,
+      "-0.160": -0.127,
+      "-0.141": -0.275,
+      "-0.121": -0.442,
+      "-0.102": -0.417,
+      "-0.082": 0.223,
+      "-0.062": 0.474,
+      "-0.043": 0.314,
+      "-0.023": 0.25,
+      "-0.004": -0.06,
+      "0.016": -0.099,
+      "0.035": -0.29,
+      "0.055": -0.08,
+      "0.074": -0.485,
+      "0.094": -0.086,
+      "0.113": -0.346,
+      "0.133": -0.302,
+      "0.152": -0.325,
+      "0.172": -0.47,
+      "0.191": -0.561,
+      "0.211": -0.639,
+      "0.230": -0.489,
+      "0.250": -0.796,
+      "0.270": -0.978,
+      "0.289": -1.056,
+      "0.309": -0.794,
+      "0.328": -0.939,
+      "0.348": -0.521,
+      "0.367": -0.657,
+      "0.387": -0.907,
+      "0.406": -0.786,
+      "0.426": -0.307,
+      "0.445": -0.57,
+      "0.465": -0.626,
+      "0.484": -0.449
+     },
+     "gfp_first16_vs_last16_of_run": [
+      3.4761518317483557,
+      3.07059031707587
+     ]
+    },
+    "pseudo_imagined_2.5s": {
+     "gfp_post_60_300ms_uV": 1.0794371934756526,
+     "vs_pseudo_t": null,
+     "vs_pseudo_p": null,
+     "n_subjects_gt_pseudo": 0,
+     "posterior_wave_uV_every_20ms": {
+      "-0.199": 0.313,
+      "-0.180": 0.082,
+      "-0.160": -0.003,
+      "-0.141": 0.191,
+      "-0.121": -0.131,
+      "-0.102": 0.237,
+      "-0.082": 0.119,
+      "-0.062": 0.183,
+      "-0.043": -0.508,
+      "-0.023": -0.118,
+      "-0.004": -0.182,
+      "0.016": -0.03,
+      "0.035": -0.075,
+      "0.055": -0.06,
+      "0.074": 0.04,
+      "0.094": -0.073,
+      "0.113": 0.135,
+      "0.133": 0.03,
+      "0.152": 0.739,
+      "0.172": 0.472,
+      "0.191": 0.615,
+      "0.211": 0.066,
+      "0.230": 0.435,
+      "0.250": 0.121,
+      "0.270": -0.128,
+      "0.289": 0.372,
+      "0.309": 0.007,
+      "0.328": 0.01,
+      "0.348": -0.32,
+      "0.367": 0.045,
+      "0.387": -0.177,
+      "0.406": -0.06,
+      "0.426": 0.103,
+      "0.445": 0.004,
+      "0.465": 0.182,
+      "0.484": 0.199
+     }
+    },
+    "perceived_rep0_nobaseline": {
+     "gfp_post_60_300ms_uV": 1.1762752030869041,
+     "vs_pseudo_t": 0.8502651773213368,
+     "vs_pseudo_p": 0.40524210415728695,
+     "n_subjects_gt_pseudo": 13,
+     "posterior_wave_uV_every_20ms": {
+      "-0.199": 0.0,
+      "-0.180": 0.0,
+      "-0.160": 0.0,
+      "-0.141": 0.0,
+      "-0.121": 0.0,
+      "-0.102": 0.0,
+      "-0.082": 0.0,
+      "-0.062": 0.0,
+      "-0.043": 0.0,
+      "-0.023": 0.0,
+      "-0.004": 0.0,
+      "0.016": 0.137,
+      "0.035": 0.327,
+      "0.055": 0.433,
+      "0.074": 0.368,
+      "0.094": 0.495,
+      "0.113": 0.359,
+      "0.133": 0.024,
+      "0.152": -0.078,
+      "0.172": 0.147,
+      "0.191": 0.066,
+      "0.211": -0.312,
+      "0.230": -0.166,
+      "0.250": 0.019,
+      "0.270": -0.388,
+      "0.289": -0.058,
+      "0.309": -0.089,
+      "0.328": -0.19,
+      "0.348": -0.001,
+      "0.367": -0.084,
+      "0.387": -0.261,
+      "0.406": -0.152,
+      "0.426": 0.318,
+      "0.445": 0.078,
+      "0.465": 0.25,
+      "0.484": 0.368
+     }
+    }
+   }
+  },
+  "stimulus_1hz_periodicity": {
+   "harmonics_hz": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "per_subject": {},
+   "evoked": {
+    "perceived_mean_by_harmonic": [
+     0.35,
+     1.012,
+     0.851,
+     1.33,
+     0.67,
+     1.026
+    ],
+    "imagined_mean_by_harmonic": [
+     0.219,
+     0.734,
+     0.974,
+     1.08,
+     1.295,
+     1.344
+    ],
+    "perceived_vs_imagined_t": -0.6383398874782436,
+    "p": 0.5304946953185685,
+    "n_subjects_perceived_gt": 11
+   },
+   "itc": {
+    "perceived_mean_by_harmonic": [
+     0.085,
+     0.084,
+     0.071,
+     0.082,
+     0.067,
+     0.079
+    ],
+    "imagined_mean_by_harmonic": [
+     0.074,
+     0.076,
+     0.079,
+     0.08,
+     0.081,
+     0.075
+    ],
+    "perceived_vs_imagined_t": 0.14131086132273027,
+    "p": 0.8890380461318044,
+    "n_subjects_perceived_gt": 12
+   },
+   "total": {
+    "perceived_mean_by_harmonic": [
+     0.381,
+     0.767,
+     0.905,
+     0.963,
+     0.947,
+     1.03
+    ],
+    "imagined_mean_by_harmonic": [
+     0.335,
+     0.724,
+     0.897,
+     0.961,
+     0.923,
+     1.007
+    ],
+    "perceived_vs_imagined_t": 2.218465182334384,
+    "p": 0.03825918411982909,
+    "n_subjects_perceived_gt": 15
+   },
+   "note": "evoked/total = power at harmonic / mean power at +-0.4-0.8 Hz neighbours (F3 F4 FC5 FC6, good epochs, stage window [0, 5] s); itc = inter-trial phase coherence at the harmonic"
+  },
+  "interpretation": [
+   "No auditory ERP detectable at the acoustic onsets of the 5 stimulus repetitions (N1/P2 n.s.; rep-0 P2-N1 n.s.); no 1-Hz evoked/phase-locked response (ITC at chance). Possible causes: Emotiv electrode set lacks Cz/FCz, CMS/DRL reference at P3/P4, unknown/jittered audio playback latency, low amplitude own-voice clips.",
+   "Stage onsets produce a modest GFP increase vs pseudo-onsets (fixation/imagined/overt/rest p<0.02), so the event schedule is not grossly misaligned, but ms-level timing precision could not be confirmed.",
+   "Overt vs imagined 30-45 Hz power is robustly higher (x1.37, 20/21 subjects; broad, largest at T8/F8/P8/T7): speech-related EMG/movement leaks into all channels; any overt-speech decoding is EMG-confounded.",
+   "Label order: each 16-trial block is a random permutation (207/207); repeats only at block boundaries (0.64% vs 6.25% iid) - label sequence is anti-correlated with itself; carry-over: imagined always follows perceiving the same phoneme 1 s earlier."
+  ]
+ },
+ "qc_per_subject": [
+  {
+   "subject": "01",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00029418604651162793,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4244.8715820313,
+   "bad_fraction": 0.055,
+   "bad_by_condition": {
+    "fixation": 0.0125,
+    "imagined": 0.0562,
+    "overt": 0.0812,
+    "perceived": 0.0438,
+    "rest": 0.0812
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    2.348911830378516,
+    8.924072265624934
+   ],
+   "offset_jump_median_uV": 3.383754185275003,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "02",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00027209302325581394,
+   "amplitude_step_uV": 0.1284179686999778,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4244.2309570313,
+   "bad_fraction": 0.53375,
+   "bad_by_condition": {
+    "fixation": 0.3312,
+    "imagined": 0.5312,
+    "overt": 0.5875,
+    "perceived": 0.6125,
+    "rest": 0.6062
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    6.030308314742927,
+    5.274780273450038
+   ],
+   "offset_jump_median_uV": 3.942295619421397,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "03",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00026511627906976743,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4244.4873046875,
+   "bad_fraction": 0.04625,
+   "bad_by_condition": {
+    "fixation": 0.0,
+    "imagined": 0.0188,
+    "overt": 0.0062,
+    "perceived": 0.1062,
+    "rest": 0.1
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    5.1236397879392825,
+    24.336129324782114
+   ],
+   "offset_jump_median_uV": 3.489013671878573,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "04",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 7.500000265281415e-07,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.0003430232558139535,
+   "amplitude_step_uV": 0.12792999999965105,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4245.1284179688,
+   "bad_fraction": 0.24,
+   "bad_by_condition": {
+    "fixation": 0.0562,
+    "imagined": 0.1625,
+    "overt": 0.2562,
+    "perceived": 0.3188,
+    "rest": 0.4062
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    4.343039927442858,
+    10.320539202003472
+   ],
+   "offset_jump_median_uV": 5.668474469857107,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "05",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00016627906976744185,
+   "amplitude_step_uV": 0.1284179686999778,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4244.4873046875,
+   "bad_fraction": 0.07625,
+   "bad_by_condition": {
+    "fixation": 0.025,
+    "imagined": 0.0438,
+    "overt": 0.0312,
+    "perceived": 0.1062,
+    "rest": 0.175
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    7.060477120542861,
+    2.152099609371362
+   ],
+   "offset_jump_median_uV": 4.084280831457169,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "06",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00017325581395348838,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4243.205078125,
+   "bad_fraction": 0.03625,
+   "bad_by_condition": {
+    "fixation": 0.0,
+    "imagined": 0.0188,
+    "overt": 0.0125,
+    "perceived": 0.0125,
+    "rest": 0.1375
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    2.467947823653568,
+    4.532958984371427
+   ],
+   "offset_jump_median_uV": 2.5182582310249666,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "07",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00031046511627906976,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4244.2309570313,
+   "bad_fraction": 0.04,
+   "bad_by_condition": {
+    "fixation": 0.0062,
+    "imagined": 0.025,
+    "overt": 0.0312,
+    "perceived": 0.0438,
+    "rest": 0.0938
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    6.639229910721432,
+    5.348057338167824
+   ],
+   "offset_jump_median_uV": 1.900146484375,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "08",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00021046511627906977,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4244.2309570313,
+   "bad_fraction": 0.035,
+   "bad_by_condition": {
+    "fixation": 0.0062,
+    "imagined": 0.0312,
+    "overt": 0.0438,
+    "perceived": 0.0312,
+    "rest": 0.0625
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    1.639160156246362,
+    4.262869698671433
+   ],
+   "offset_jump_median_uV": 1.707885742189319,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "09",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00026046511627906974,
+   "amplitude_step_uV": 0.1284179688000222,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4243.58984375,
+   "bad_fraction": 0.085,
+   "bad_by_condition": {
+    "fixation": 0.0188,
+    "imagined": 0.0312,
+    "overt": 0.05,
+    "perceived": 0.0875,
+    "rest": 0.2375
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    5.032034737728542,
+    6.808471679667881
+   ],
+   "offset_jump_median_uV": 2.989955357142857,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "10",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00026046511627906974,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4244.1025390625,
+   "bad_fraction": 0.02125,
+   "bad_by_condition": {
+    "fixation": 0.0,
+    "imagined": 0.0312,
+    "overt": 0.0188,
+    "perceived": 0.0125,
+    "rest": 0.0438
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    1.4056570870535714,
+    1.5017961774571762
+   ],
+   "offset_jump_median_uV": 2.1199951171786,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "11",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00025930232558139533,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4241.6665039063,
+   "bad_fraction": 0.11,
+   "bad_by_condition": {
+    "fixation": 0.025,
+    "imagined": 0.1125,
+    "overt": 0.1312,
+    "perceived": 0.1625,
+    "rest": 0.1188
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    4.418526785714286,
+    14.990862165171425
+   ],
+   "offset_jump_median_uV": 2.9990931919678587,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "12",
+   "full_rows": 602112,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 112,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00029235880398671097,
+   "amplitude_step_uV": 0.2563476561999778,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 143360,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 28672,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 143360,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 143360,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 143360,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4241.762817382825,
+   "bad_fraction": 0.22321428571428573,
+   "bad_by_condition": {
+    "fixation": 0.0536,
+    "imagined": 0.1964,
+    "overt": 0.2321,
+    "perceived": 0.2946,
+    "rest": 0.3393
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    21.634626116075
+   ],
+   "offset_jump_median_uV": 10.627284458703603,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "13",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.0001686046511627907,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4242.5639648438,
+   "bad_fraction": 0.1425,
+   "bad_by_condition": {
+    "fixation": 0.0,
+    "imagined": 0.0875,
+    "overt": 0.1438,
+    "perceived": 0.1938,
+    "rest": 0.2875
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    3.5804966517928603,
+    8.98350306919292
+   ],
+   "offset_jump_median_uV": 4.3909563336999655,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "14",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00022325581395348838,
+   "amplitude_step_uV": 0.1284179686999778,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4241.6665039063,
+   "bad_fraction": 0.3675,
+   "bad_by_condition": {
+    "fixation": 0.175,
+    "imagined": 0.35,
+    "overt": 0.4438,
+    "perceived": 0.4188,
+    "rest": 0.45
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    19.954223632832118,
+    30.210658482146364
+   ],
+   "offset_jump_median_uV": 5.260951450885711,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "15",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00032093023255813955,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4243.7177734375,
+   "bad_fraction": 0.385,
+   "bad_by_condition": {
+    "fixation": 0.1375,
+    "imagined": 0.425,
+    "overt": 0.425,
+    "perceived": 0.4625,
+    "rest": 0.475
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    16.59797014508922,
+    12.674037388410657
+   ],
+   "offset_jump_median_uV": 6.556762695310746,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "16",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00020465116279069767,
+   "amplitude_step_uV": 0.1281738280999889,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4241.6665039063,
+   "bad_fraction": 0.21625,
+   "bad_by_condition": {
+    "fixation": 0.0375,
+    "imagined": 0.1625,
+    "overt": 0.2938,
+    "perceived": 0.225,
+    "rest": 0.3625
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    6.2179129464357175,
+    6.849818638389219
+   ],
+   "offset_jump_median_uV": 4.931274414060681,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "17",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00029534883720930234,
+   "amplitude_step_uV": 0.1284179686999778,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4244.1025390625,
+   "bad_fraction": 0.14375,
+   "bad_by_condition": {
+    "fixation": 0.025,
+    "imagined": 0.125,
+    "overt": 0.1062,
+    "perceived": 0.2188,
+    "rest": 0.2438
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    8.782017299114354,
+    4.098057338160678
+   ],
+   "offset_jump_median_uV": 3.823277064724997,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "18",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00019186046511627906,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4244.1025390625,
+   "bad_fraction": 0.115,
+   "bad_by_condition": {
+    "fixation": 0.05,
+    "imagined": 0.1,
+    "overt": 0.0688,
+    "perceived": 0.1312,
+    "rest": 0.225
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    5.1602434430964035,
+    2.902919224328538
+   ],
+   "offset_jump_median_uV": 2.660278320307108,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "19",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00029418604651162793,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4244.615234375,
+   "bad_fraction": 0.12875,
+   "bad_by_condition": {
+    "fixation": 0.0188,
+    "imagined": 0.1125,
+    "overt": 0.1312,
+    "perceived": 0.1188,
+    "rest": 0.2625
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    3.0494559151785716,
+    1.4468819754500015
+   ],
+   "offset_jump_median_uV": 2.3443080357071397,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "20",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00026511627906976743,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4245.0,
+   "bad_fraction": 0.05625,
+   "bad_by_condition": {
+    "fixation": 0.0062,
+    "imagined": 0.0875,
+    "overt": 0.075,
+    "perceived": 0.0375,
+    "rest": 0.075
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    3.5851876395000937,
+    1.8680594308142904
+   ],
+   "offset_jump_median_uV": 2.4542061942000015,
+   "full_csv": "full_eeg.csv"
+  },
+  {
+   "subject": "21",
+   "full_rows": 860160,
+   "flag_values": [
+    ""
+   ],
+   "n_trials": 160,
+   "max_within_trial_dt_err": 0.0,
+   "between_trial_gap_s": [
+    1.003906
+   ],
+   "trial_onsets_match_schedule": true,
+   "epoch_const_within_trial": true,
+   "epoch_is_trial_index": true,
+   "label_const_within_trial": true,
+   "stage_layout_ok_fraction": 1.0,
+   "repeated_sample_fraction": 0.00027325581395348835,
+   "amplitude_step_uV": 0.1279296875,
+   "stage_file_crosscheck": {
+    "stimuli": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "articulators": {
+     "rows": 40960,
+     "identical_to_full": true
+    },
+    "thinking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "speaking": {
+     "rows": 204800,
+     "identical_to_full": true
+    },
+    "resting": {
+     "rows": 204800,
+     "identical_to_full": true
+    }
+   },
+   "median_offset_uV": 4244.615234375,
+   "bad_fraction": 0.1,
+   "bad_by_condition": {
+    "fixation": 0.0188,
+    "imagined": 0.0625,
+    "overt": 0.1375,
+    "perceived": 0.125,
+    "rest": 0.1562
+   },
+   "offset_jump_at_run_boundaries_uV": [
+    2.124564034599968,
+    2.504603794653576
+   ],
+   "offset_jump_median_uV": 1.7627825055785382,
+   "full_csv": "full_eeg.csv"
+  }
+ ]
+}

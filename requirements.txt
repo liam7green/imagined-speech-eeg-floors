@@ -1,0 +1,25 @@
+# Python 3.12. The cloud image (cloud/common.py) installed these packages unpinned
+# from PyPI during December 2026; exact versions were not recorded.
+numpy
+scipy
+pandas
+pyarrow
+scikit-learn
+statsmodels
+mne
+pyriemann
+torch
+braindecode
+h5py
+matplotlib
+tqdm
+requests
+boto3
+remotezip
+transformers
+huggingface_hub
+safetensors
+einops
+cmudict
+modal>=1.7
+pytest

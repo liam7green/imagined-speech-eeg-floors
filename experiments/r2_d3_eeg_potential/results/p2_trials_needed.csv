@@ -1,0 +1,41 @@
+analysis,montage,jitter_s,amp_uV,trials_for_0.05_bits,how
+planted_evoked,speech8,0.0,0.5,9879.702570729767,extrapolated from 4.0 uV (n*~a^-2)
+planted_evoked,speech8,0.0,1.0,2469.925642682442,extrapolated from 4.0 uV (n*~a^-2)
+planted_evoked,speech8,0.0,2.0,617.4814106706104,extrapolated from 4.0 uV (n*~a^-2)
+planted_evoked,speech8,0.0,4.0,154.3703526676526,interpolated
+planted_evoked,speech8,0.0,8.0,52.592036488427134,interpolated
+planted_evoked,speech8,0.1,0.5,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,speech8,0.1,1.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,speech8,0.1,2.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,speech8,0.1,4.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,speech8,0.1,8.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,speech8,0.3,0.5,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,speech8,0.3,1.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,speech8,0.3,2.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,speech8,0.3,4.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,speech8,0.3,8.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,spread32,0.0,0.5,16784.107694035025,extrapolated from 4.0 uV (n*~a^-2)
+planted_evoked,spread32,0.0,1.0,4196.026923508756,extrapolated from 4.0 uV (n*~a^-2)
+planted_evoked,spread32,0.0,2.0,1049.006730877189,extrapolated from 4.0 uV (n*~a^-2)
+planted_evoked,spread32,0.0,4.0,262.25168271929726,interpolated
+planted_evoked,spread32,0.0,8.0,106.23589575475674,interpolated
+planted_evoked,spread32,0.1,0.5,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,spread32,0.1,1.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,spread32,0.1,2.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,spread32,0.1,4.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,spread32,0.1,8.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,spread32,0.3,0.5,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,spread32,0.3,1.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,spread32,0.3,2.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,spread32,0.3,4.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_evoked,spread32,0.3,8.0,,"not reached at any amplitude <= 8 uV, n <= 400"
+planted_induced,speech8,0.0,0.5,397.3322029844012,extrapolated from 1.0 uV (n*~a^-2)
+planted_induced,speech8,0.0,1.0,99.3330507461003,interpolated
+planted_induced,speech8,0.0,2.0,50.0,interpolated
+planted_induced,speech8,0.0,4.0,50.0,interpolated
+planted_induced,speech8,0.0,8.0,50.0,interpolated
+planted_induced,spread32,0.0,0.5,800.0,extrapolated from 2.0 uV (n*~a^-2)
+planted_induced,spread32,0.0,1.0,200.0,extrapolated from 2.0 uV (n*~a^-2)
+planted_induced,spread32,0.0,2.0,50.0,interpolated
+planted_induced,spread32,0.0,4.0,50.0,interpolated
+planted_induced,spread32,0.0,8.0,50.0,interpolated
