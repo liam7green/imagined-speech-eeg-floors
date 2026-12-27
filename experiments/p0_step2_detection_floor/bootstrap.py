@@ -190,6 +190,10 @@ def main():
                              # (mean of max(R/E, 0)) relative to the untruncated mean of R/E
                              trunc_energy_ratio_unweighted=float(np.mean(np.maximum(R / E, 0)) / np.mean(R / E))
                              if np.mean(R / E) > 0 else np.inf,
+                             # (added in v2 of this script) energy-weighted: mean injected class-difference energy
+                             # with truncation, mean(max(R, 0)), relative to the untruncated mean of R
+                             trunc_energy_ratio_weighted=float(np.mean(np.maximum(R, 0)) / np.mean(R))
+                             if np.mean(R) > 0 else np.inf,
                              rms_s1_mean=float(x.sig_rms_classdiff.mean()), rms_s1_min=float(x.sig_rms_classdiff.min()),
                              rms_s1_max=float(x.sig_rms_classdiff.max()), noise_rms=float(x.noise_rms.mean())))
     LAM = pd.DataFrame(lam_rows)
@@ -277,6 +281,12 @@ def main():
                         r = [x for x in drows if x["dataset"] == name and x["jitter_ms"] == int(jit * 1000) and x["amp"] == a][0]
                         r.update(pred_lo=float(np.percentile(pred, 2.5)), pred_hi=float(np.percentile(pred, 97.5)),
                                  p_below_floor=float(np.mean(pred < floor)))
+                        # (added in v2 of this script) paired ratio: prediction / floor within each resample, so the
+                        # interval and p_below_floor (= fraction of resamples with ratio < 1) use the same draws
+                        ratio = pred / floor
+                        r.update(ratio_point=r["pred"] / r["floor"], ratio_lo=float(np.percentile(ratio, 2.5)),
+                                 ratio_med=float(np.percentile(ratio, 50)), ratio_hi=float(np.percentile(ratio, 97.5)),
+                                 n_ratio_below_1=int(np.sum(ratio < 1)), n_boot=int(len(ratio)))
     pd.DataFrame(drows).to_csv(OUT / "datasets_by_amplitude.csv", index=False)
     print("wrote", OUT)
 
