@@ -14,7 +14,7 @@ No raw recordings are included; all source datasets are public (see below).
 | `experiments/r2_d5_forward_ceiling` | Forward model: intracranial word responses projected to EEG/MEG layouts. | Results (physical ceiling) |
 | `experiments/r2_d3_eeg_potential` | Perceived-speech positive control; planted-signal sensitivity. | Results, Limitations |
 | `experiments/p0_step2_detection_floor` | Detection-floor simulation (projected sources in real EEG noise); `bootstrap.py` re-aggregates the saved rows into participant-bootstrap ranges (`results/bootstrap/`). | Results (detection floors); Table 1; Tables S3, S3b |
-| `experiments/p0_step4_chisco` | Chisco audit (trigger timing, split leakage, leave-one-day-out decoding). | Results (Chisco audit) |
+| `experiments/p0_step4_chisco` | Chisco audit (trigger timing, split leakage, leave-one-day-out decoding); `nested.py` nuisance-vs-EEG nested test; `recheck.py` category clustering of the presentation order and truncated-file check, run locally against OpenNeuro (`results/order_clustering.json`, `results/edf_truncation.csv`). | Results (Chisco audit); Methods (Chisco); Table S2b |
 
 In each experiment folder, `app.py` is the entry point; `results/` holds its outputs.
 
@@ -32,6 +32,8 @@ first the ingestion for the datasets you need, then the experiment, for example
   experiments read from and write to that volume.
 - **Participant-bootstrap re-analysis (local, from the included result rows):**
   `python experiments/p0_step2_detection_floor/bootstrap.py`.
+- **Chisco order clustering and truncated files (local, downloads only the 45 sentence lists
+  and the EDF headers from OpenNeuro):** `python experiments/p0_step4_chisco/recheck.py`.
 
 Some large intermediates (per-epoch features, forward-model matrices) were kept only on
 the cloud volume and are not included; the scripts above regenerate them.

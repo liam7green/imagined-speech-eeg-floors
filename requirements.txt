@@ -4,6 +4,7 @@ numpy
 scipy
 pandas
 pyarrow
+openpyxl  # local Chisco check (experiments/p0_step4_chisco/recheck.py) reads .xlsx
 scikit-learn
 statsmodels
 mne

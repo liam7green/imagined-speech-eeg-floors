@@ -1,0 +1,11 @@
+{
+ "n_blocks": 45,
+ "n_sentences": 6681,
+ "n_categories": 39,
+ "observed_consecutive_same": 0.1989,
+ "within_block_shuffle_exact": 0.0603,
+ "within_block_shuffle_mc_mean": 0.0603,
+ "within_block_shuffle_mc_max": 0.0696,
+ "n_mc": 2000,
+ "seed": 1
+}
