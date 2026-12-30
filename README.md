@@ -1,11 +1,19 @@
 # Code and derived data: imagined-speech EEG detection floors and dataset audits
 
+Code and derived data for the preprint **The loudest signal in imagined-speech EEG is the clock**
+(Liam Green, 2026): [paper (PDF)](paper/the_loudest_signal_in_imagined_speech_eeg_is_the_clock.pdf) ·
+[project page](https://liam7green.github.io/imagined-speech-eeg-floors/) ·
+[archive](https://doi.org/10.5281/zenodo.25771070).
+
 ## Layout
 
 No raw recordings are included; all source datasets are public (see below).
 
 | Path | Contents | Paper |
 |---|---|---|
+| `paper/` | The preprint (PDF, with the supplement). | — |
+| `docs/` | Project page (GitHub Pages), built output. | — |
+| `site/` | Source for the project page (TypeScript + Vite; `cd site && npm install && npm run build` writes `docs/`). | — |
 | `sdx/` | Shared library: dataset loading, leak-safe splits, decoders, calibrated information metrics (bits/trial), permutation statistics, montages, 8-channel headset emulation. Tests in `sdx/tests/`. | Methods |
 | `cloud/` | Cloud-compute setup (Modal): container image, storage volume, resource presets. | — |
 | `datasets/<name>/` | Ingestion scripts converting each public dataset to the standard format. | Methods |
